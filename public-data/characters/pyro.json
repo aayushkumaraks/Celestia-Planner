@@ -681,6 +681,848 @@
           "file": "teams.json"
         }
       ]
+    },
+    "diluc": {
+      "id": "diluc",
+      "name": "Diluc",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Claymore",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Classic Pyro Claymore carry who excels in Vaporize and Plunge (Xianyun) teams.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        100,
+        120
+      ],
+      "talentPriority": [
+        "skill",
+        "normal",
+        "burst"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Resistance",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Everflame Seed",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Beacon of the Reed Sea",
+          "Wolf's Gravestone",
+          "Redhorn Stonethresher"
+        ],
+        "fourStar": [
+          "Serpent Spine",
+          "Rainslasher",
+          "Mailed Flower"
+        ],
+        "f2p": [
+          "Tidal Shadow",
+          "Prototype Archaic"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Crimson Witch of Flames",
+          "4pc Marechaussee Hunter"
+        ],
+        "sands": [
+          "Elemental Mastery",
+          "ATK%"
+        ],
+        "goblet": [
+          "Pyro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Elemental Mastery",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "pyro_dps",
+        "vape_carry"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "klee": {
+      "id": "klee",
+      "name": "Klee",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Catalyst",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Explosive Pyro Catalyst carry used in Mono Pyro and Furina Vaporize teams.",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        110,
+        130
+      ],
+      "talentPriority": [
+        "normal",
+        "skill",
+        "burst"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Freedom",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Everflame Seed",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Lost Prayer to the Sacred Winds",
+          "Kagura’s Verity",
+          "Tome of the Eternal Flow"
+        ],
+        "fourStar": [
+          "The Widsith",
+          "Solar Pearl",
+          "Dodoco Tales"
+        ],
+        "f2p": [
+          "Flowing Purity",
+          "Mappa Mare"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Marechaussee Hunter",
+          "4pc Lavawalker",
+          "2pc Crimson Witch + 2pc ATK%"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "Pyro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "pyro_dps",
+        "mono_pyro"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "yoimiya": {
+      "id": "yoimiya",
+      "name": "Yoimiya",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Bow",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Single-target Pyro Bow Normal Attack carry for Vaporize and Chevreuse Overload.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        100,
+        115
+      ],
+      "talentPriority": [
+        "normal",
+        "skill",
+        "burst"
+      ],
+      "targetTalents": {
+        "normal": 10,
+        "skill": 9,
+        "burst": 6
+      },
+      "talentBook": "Transience",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Smoldering Pearl",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Thundering Pulse",
+          "Aqua Simulacra",
+          "Polar Star"
+        ],
+        "fourStar": [
+          "Rust",
+          "Slingshot (R5)"
+        ],
+        "f2p": [
+          "Slingshot (R5)",
+          "Hamayumi"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Shimenawa's Reminiscence",
+          "4pc Crimson Witch of Flames",
+          "4pc Echoes of an Offering"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Pyro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "pyro_dps",
+        "vape_carry"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        },
+        {
+          "id": "chevreuse_overload",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "lyney": {
+      "id": "lyney",
+      "name": "Lyney",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Bow",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Charged-Shot Pyro carry who thrives in Mono Pyro and Chevreuse Overload teams.",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        110,
+        130
+      ],
+      "talentPriority": [
+        "normal",
+        "burst",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 10,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Equity",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Emperor's Resolution",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "The First Great Magic",
+          "Aqua Simulacra",
+          "Polar Star"
+        ],
+        "fourStar": [
+          "Song of Stillness",
+          "Scion of the Blazing Sun",
+          "Prototype Crescent"
+        ],
+        "f2p": [
+          "Song of Stillness",
+          "Prototype Crescent"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Marechaussee Hunter",
+          "4pc Lavawalker"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "Pyro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT DMG%",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "CRIT DMG%",
+          "CRIT Rate%",
+          "ATK%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "pyro_dps",
+        "mono_pyro"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "chevreuse_overload",
+          "file": "teams.json"
+        },
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "yanfei": {
+      "id": "yanfei",
+      "name": "Yanfei",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Catalyst",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [
+        "shielder"
+      ],
+      "roleSummary": "Accessible Pyro Catalyst carry with Charged Attack Vaporize and C4 Tankfei shielding.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        120,
+        145
+      ],
+      "talentPriority": [
+        "normal",
+        "burst",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Gold",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Juvenile Jade",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Lost Prayer to the Sacred Winds",
+          "Tome of the Eternal Flow",
+          "Skyward Atlas"
+        ],
+        "fourStar": [
+          "The Widsith",
+          "Solar Pearl",
+          "Sacrificial Jade"
+        ],
+        "f2p": [
+          "Flowing Purity",
+          "Mappa Mare"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Crimson Witch of Flames",
+          "4pc Wanderer's Troupe",
+          "4pc Marechaussee Hunter"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Pyro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "pyro_dps",
+        "vape_carry"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "thoma": {
+      "id": "thoma",
+      "name": "Thoma",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Polearm",
+      "primaryRole": "shielder",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Stacking Pyro shielder and premier Burgeon trigger with Elemental Mastery builds.",
+      "scalingStats": [
+        "HP",
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        170,
+        210
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Transience",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Smoldering Pearl",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Engulfing Lightning",
+          "Staff of Homa"
+        ],
+        "fourStar": [
+          "Kitain Cross Spear",
+          "Favonius Lance",
+          "Dragon's Bane"
+        ],
+        "f2p": [
+          "Kitain Cross Spear",
+          "Rightful Reward"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Flower of Paradise Lost",
+          "4pc Gilded Dreams",
+          "2pc Tenacity + 2pc Emblem"
+        ],
+        "sands": [
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Elemental Mastery",
+          "HP%"
+        ],
+        "circlet": [
+          "Elemental Mastery",
+          "HP%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "Elemental Mastery",
+          "HP%"
+        ]
+      },
+      "synergyTags": [
+        "shielder",
+        "burgeon_trigger"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "hyperbloom",
+          "file": "teams.json"
+        },
+        {
+          "id": "chevreuse_overload",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "dehya": {
+      "id": "dehya",
+      "name": "Dehya",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Claymore",
+      "primaryRole": "shielder",
+      "secondaryRoles": [
+        "off_field_dps",
+        "enabler"
+      ],
+      "roleSummary": "Damage-mitigation and interruption-resistance support with off-field Pyro for Burnmelt/Overload.",
+      "scalingStats": [
+        "HP",
+        "ATK"
+      ],
+      "erRequirement": [
+        160,
+        200
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Praxis",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Light Guiding Tetrahedron",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Beacon of the Reed Sea",
+          "Wolf's Gravestone"
+        ],
+        "fourStar": [
+          "Favonius Greatsword",
+          "Sacrificial Greatsword",
+          "Mailed Flower"
+        ],
+        "f2p": [
+          "Favonius Greatsword",
+          "Forest Regalia"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Tenacity of the Millelith",
+          "4pc Emblem of Severed Fate",
+          "4pc Vourukasha’s Glow"
+        ],
+        "sands": [
+          "HP%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "HP%",
+          "Pyro DMG Bonus%"
+        ],
+        "circlet": [
+          "HP%",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "HP%",
+          "CRIT Rate%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "off_field_pyro",
+        "interruption_resist"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "chevreuse_overload",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "amber": {
+      "id": "amber",
+      "name": "Amber",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Bow",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Pyro resonance and Elegy/Instructor support for Hu Tao VV Vape and Melt setups.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        160,
+        200
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 8
+      },
+      "talentBook": "Freedom",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Everflame Seed",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Elegy for the End"
+        ],
+        "fourStar": [
+          "Favonius Warbow",
+          "Sacrificial Bow"
+        ],
+        "f2p": [
+          "Favonius Warbow"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Instructor",
+          "4pc Noblesse Oblige"
+        ],
+        "sands": [
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Pyro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "pyro_enabler",
+        "atk_buffer"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "xinyan": {
+      "id": "xinyan",
+      "name": "Xinyan",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Claymore",
+      "primaryRole": "shielder",
+      "secondaryRoles": [
+        "on_field_dps"
+      ],
+      "roleSummary": "Physical/Pyro Claymore shielder and burst sub-DPS.",
+      "scalingStats": [
+        "DEF",
+        "ATK"
+      ],
+      "erRequirement": [
+        140,
+        170
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 6,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Gold",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Everflame Seed",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Redhorn Stonethresher",
+          "Wolf's Gravestone"
+        ],
+        "fourStar": [
+          "Serpent Spine",
+          "Favonius Greatsword",
+          "Sacrificial Greatsword"
+        ],
+        "f2p": [
+          "Whiteblind",
+          "Snow-Tombed Starsilver"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Tenacity of the Millelith",
+          "4pc Noblesse Oblige",
+          "2pc Pale Flame + 2pc Bloodstained"
+        ],
+        "sands": [
+          "DEF%",
+          "ATK%"
+        ],
+        "goblet": [
+          "DEF%",
+          "Physical DMG Bonus%"
+        ],
+        "circlet": [
+          "DEF%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT DMG%",
+          "Energy Recharge%",
+          "DEF%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "shielder",
+        "pyro_utility"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "chevreuse_overload",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "durin": {
+      "id": "durin",
+      "name": "Durin",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Sword",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Off-field Pyro Sword sub-DPS and reaction enabler for Melt, Vaporize, and Anemo carry teams.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        150,
+        180
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 9
+      },
+      "talentBook": "Ballad",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Everflame Seed",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Mistsplitter Reforged",
+          "Primordial Jade Cutter",
+          "Freedom-Sworn"
+        ],
+        "fourStar": [
+          "Wolf-Fang",
+          "Favonius Sword",
+          "The Alley Flash"
+        ],
+        "f2p": [
+          "Finale of the Deep",
+          "Fleuve Cendre Ferryman"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Emblem of Severed Fate",
+          "4pc Crimson Witch of Flames"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Pyro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Energy Recharge%",
+          "Elemental Mastery",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_pyro",
+        "melt_enabler"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        }
+      ]
     }
   }
 }

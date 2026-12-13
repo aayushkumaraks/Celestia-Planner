@@ -295,7 +295,7 @@
       "weaponType": "Catalyst",
       "primaryRole": "on_field_dps",
       "secondaryRoles": [],
-      "roleSummary": "Premier Dendro carry for Lunar-Bloom teams, capitalizing on Dendro-Hydro Nod Krai reaction scaling.",
+      "roleSummary": "Nod-Krai Dendro Catalyst hypercarry who consumes Seeds of Deceit to deal massive Lunar-Bloom damage.",
       "scalingStats": [
         "EM",
         "ATK"
@@ -310,34 +310,37 @@
         "normal"
       ],
       "targetTalents": {
-        "normal": 8,
-        "skill": 9,
-        "burst": 8
+        "normal": 6,
+        "skill": 10,
+        "burst": 9
       },
-      "talentBook": "Ingenuity",
+      "talentBook": "Elysium",
       "talentDomainDays": "Tue/Fri",
-      "bossMaterial": "Quelled Creeper",
+      "bossMaterial": "Fontemer Unihorn",
       "recommendedWeapons": {
         "fiveStar": [
-          "A Thousand Floating Dreams",
-          "Kagura’s Verity"
+          "Reliquary of Truth",
+          "Nightweaver's Looking Glass",
+          "A Thousand Floating Dreams"
         ],
         "fourStar": [
-          "Sacrificial Fragments",
-          "The Widsith"
+          "Blackmarrow Lantern",
+          "The Widsith",
+          "Sacrificial Fragments"
         ],
         "f2p": [
-          "Mappa Mare",
-          "Magic Guide"
+          "Blackmarrow Lantern",
+          "Mappa Mare"
         ]
       },
       "artifacts": {
         "sets": [
-          "4pc Gilded Dreams",
-          "4pc Flower of Paradise Lost"
+          "4pc Night of the Sky's Unveiling",
+          "4pc Gilded Dreams"
         ],
         "sands": [
-          "Elemental Mastery"
+          "Elemental Mastery",
+          "ATK%"
         ],
         "goblet": [
           "Dendro DMG Bonus%",
@@ -351,12 +354,651 @@
         "substats": [
           "Elemental Mastery",
           "CRIT Rate%",
-          "CRIT DMG%"
+          "CRIT DMG%",
+          "ATK%"
         ]
       },
       "synergyTags": [
         "dendro_dps",
         "lunar_bloom"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "lunar_bloom",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "lauma": {
+      "id": "lauma",
+      "name": "Lauma",
+      "rarity": 5,
+      "element": "Dendro",
+      "weaponType": "Catalyst",
+      "primaryRole": "enabler",
+      "secondaryRoles": [
+        "buffer"
+      ],
+      "roleSummary": "Nod-Krai Dendro Catalyst enabler & EM buffer essential for Lunar-Bloom and Nilou Bloom teams.",
+      "scalingStats": [
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        140,
+        170
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 9
+      },
+      "talentBook": "Moonlight",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Fontemer Unihorn",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Nightweaver's Looking Glass",
+          "A Thousand Floating Dreams"
+        ],
+        "fourStar": [
+          "Etherlight Spindlelute",
+          "Sacrificial Fragments",
+          "Wandering Evenstar"
+        ],
+        "f2p": [
+          "Etherlight Spindlelute",
+          "Mappa Mare"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Deepwood Memories",
+          "4pc Silken Moon's Serenade",
+          "4pc Gilded Dreams"
+        ],
+        "sands": [
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Elemental Mastery"
+        ],
+        "circlet": [
+          "Elemental Mastery"
+        ],
+        "substats": [
+          "Elemental Mastery",
+          "Energy Recharge%",
+          "CRIT Rate%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_dendro",
+        "lunar_bloom",
+        "em_buffer"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "lunar_bloom",
+          "file": "teams.json"
+        },
+        {
+          "id": "hyperbloom",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "tighnari": {
+      "id": "tighnari",
+      "name": "Tighnari",
+      "rarity": 5,
+      "element": "Dendro",
+      "weaponType": "Bow",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Quickswap Charged-Shot Dendro Spread carry.",
+      "scalingStats": [
+        "EM",
+        "ATK"
+      ],
+      "erRequirement": [
+        110,
+        125
+      ],
+      "talentPriority": [
+        "normal",
+        "burst",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 10,
+        "skill": 6,
+        "burst": 9
+      },
+      "talentBook": "Admonition",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Majestic Hooked Beak",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Hunter's Path",
+          "Aqua Simulacra",
+          "The First Great Magic"
+        ],
+        "fourStar": [
+          "Slingshot (R5)",
+          "The Stringless",
+          "Scion of the Blazing Sun"
+        ],
+        "f2p": [
+          "Slingshot (R5)"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Wanderer's Troupe",
+          "4pc Gilded Dreams",
+          "4pc Deepwood Memories"
+        ],
+        "sands": [
+          "Elemental Mastery",
+          "ATK%"
+        ],
+        "goblet": [
+          "Dendro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Elemental Mastery",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "dendro_dps",
+        "spread_carry"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "aggravate",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "baizhu": {
+      "id": "baizhu",
+      "name": "Baizhu",
+      "rarity": 5,
+      "element": "Dendro",
+      "weaponType": "Catalyst",
+      "primaryRole": "healer",
+      "secondaryRoles": [
+        "shielder",
+        "buffer"
+      ],
+      "roleSummary": "Team-wide HP-scaling Dendro healer with interruption resistance and Dendro reaction buffs.",
+      "scalingStats": [
+        "HP",
+        "ER"
+      ],
+      "erRequirement": [
+        170,
+        210
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Gold",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Evergloom Ring",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Jadefall's Splendor"
+        ],
+        "fourStar": [
+          "Prototype Amber",
+          "Favonius Codex"
+        ],
+        "f2p": [
+          "Prototype Amber",
+          "Thrilling Tales of Dragon Slayers"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Deepwood Memories",
+          "4pc Song of Days Past",
+          "4pc Ocean-Hued Clam"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "HP%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "HP%",
+          "Healing Bonus%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "HP%"
+        ]
+      },
+      "synergyTags": [
+        "healer",
+        "shielder",
+        "dendro_buffer"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "neuvillette_hyper",
+          "file": "teams.json"
+        },
+        {
+          "id": "hyperbloom",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "emilie": {
+      "id": "emilie",
+      "name": "Emilie",
+      "rarity": 5,
+      "element": "Dendro",
+      "weaponType": "Polearm",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "High-damage off-field Dendro sub-DPS powered by Burning uptime.",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        100,
+        120
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 10,
+        "burst": 9
+      },
+      "talentBook": "Order",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Fragment of a Golden Melody",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Lumidouce Elegy",
+          "Calamity Queller",
+          "Staff of Homa"
+        ],
+        "fourStar": [
+          "Deathmatch",
+          "Missive Windspear",
+          "Favonius Lance"
+        ],
+        "f2p": [
+          "Missive Windspear",
+          "Tamayuratei no Ohanashi"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Unfinished Reverie",
+          "4pc Deepwood Memories"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "Dendro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_dendro",
+        "burning_subdps"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "kinich": {
+      "id": "kinich",
+      "name": "Kinich",
+      "rarity": 5,
+      "element": "Dendro",
+      "weaponType": "Claymore",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Natlan grapple-based Dendro Claymore carry powered by Burning and Burgeon.",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        100,
+        115
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 10,
+        "burst": 8
+      },
+      "talentBook": "Kindling",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Overripe Flamegranate",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Fang of the Mountain King",
+          "Beacon of the Reed Sea",
+          "Wolf's Gravestone"
+        ],
+        "fourStar": [
+          "Earth Shaker",
+          "Serpent Spine",
+          "Talking Stick"
+        ],
+        "f2p": [
+          "Earth Shaker"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Obsidian Codex",
+          "4pc Unfinished Reverie"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "Dendro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT DMG%",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "CRIT DMG%",
+          "CRIT Rate%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "dendro_dps",
+        "burning_carry"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "kirara": {
+      "id": "kirara",
+      "name": "Kirara",
+      "rarity": 4,
+      "element": "Dendro",
+      "weaponType": "Sword",
+      "primaryRole": "shielder",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "HP-scaling Dendro Sword shielder for Aggravate and Nilou Bloom.",
+      "scalingStats": [
+        "HP"
+      ],
+      "erRequirement": [
+        130,
+        160
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 6
+      },
+      "talentBook": "Transience",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Evergloom Ring",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Key of Khaj-Nisut",
+          "Freedom-Sworn"
+        ],
+        "fourStar": [
+          "Sacrificial Sword",
+          "Favonius Sword",
+          "Sapwood Blade"
+        ],
+        "f2p": [
+          "Sapwood Blade",
+          "Favonius Sword"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Deepwood Memories",
+          "4pc Instructor",
+          "2pc HP% + 2pc HP%"
+        ],
+        "sands": [
+          "HP%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "HP%"
+        ],
+        "substats": [
+          "HP%",
+          "Energy Recharge%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "shielder",
+        "off_field_dendro"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "aggravate",
+          "file": "teams.json"
+        },
+        {
+          "id": "hyperbloom",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "collei": {
+      "id": "collei",
+      "name": "Collei",
+      "rarity": 4,
+      "element": "Dendro",
+      "weaponType": "Bow",
+      "primaryRole": "enabler",
+      "secondaryRoles": [
+        "off_field_dps"
+      ],
+      "roleSummary": "Frontloaded Dendro Bow applicator for Nilou Bloom and F2P Hyperbloom.",
+      "scalingStats": [
+        "ER",
+        "ATK"
+      ],
+      "erRequirement": [
+        170,
+        210
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Praxis",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Majestic Hooked Beak",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Elegy for the End"
+        ],
+        "fourStar": [
+          "Sacrificial Bow",
+          "Favonius Warbow"
+        ],
+        "f2p": [
+          "Favonius Warbow"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Deepwood Memories",
+          "4pc Instructor"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "ATK%"
+        ],
+        "goblet": [
+          "Dendro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "off_field_dendro"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "hyperbloom",
+          "file": "teams.json"
+        },
+        {
+          "id": "lunar_bloom",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "kaveh": {
+      "id": "kaveh",
+      "name": "Kaveh",
+      "rarity": 4,
+      "element": "Dendro",
+      "weaponType": "Claymore",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "On-field Bloom driver who detonates Dendro Cores and heals from core damage.",
+      "scalingStats": [
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        170,
+        210
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 6,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Ingenuity",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Quelled Creeper",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Beacon of the Reed Sea"
+        ],
+        "fourStar": [
+          "Mailed Flower",
+          "Favonius Greatsword",
+          "Rainslasher"
+        ],
+        "f2p": [
+          "Forest Regalia",
+          "Favonius Greatsword"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Flower of Paradise Lost",
+          "4pc Deepwood Memories",
+          "4pc Gilded Dreams"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Elemental Mastery"
+        ],
+        "circlet": [
+          "Elemental Mastery"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "bloom_driver"
       ],
       "keyConstellations": [],
       "bestTeams": [

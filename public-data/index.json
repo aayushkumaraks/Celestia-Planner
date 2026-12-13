@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "updatedAt": "2026-12-13",
   "teamFile": "teams.json",
   "elementFiles": {
@@ -458,6 +458,513 @@
       "file": "characters/cryo.json",
       "bestTeams": [
         "skirk_freeze"
+      ]
+    },
+    "diluc": {
+      "element": "Pyro",
+      "file": "characters/pyro.json",
+      "bestTeams": [
+        "pyro_vape"
+      ]
+    },
+    "klee": {
+      "element": "Pyro",
+      "file": "characters/pyro.json",
+      "bestTeams": [
+        "pyro_vape"
+      ]
+    },
+    "yoimiya": {
+      "element": "Pyro",
+      "file": "characters/pyro.json",
+      "bestTeams": [
+        "pyro_vape",
+        "chevreuse_overload"
+      ]
+    },
+    "lyney": {
+      "element": "Pyro",
+      "file": "characters/pyro.json",
+      "bestTeams": [
+        "chevreuse_overload",
+        "pyro_vape"
+      ]
+    },
+    "yanfei": {
+      "element": "Pyro",
+      "file": "characters/pyro.json",
+      "bestTeams": [
+        "pyro_vape"
+      ]
+    },
+    "thoma": {
+      "element": "Pyro",
+      "file": "characters/pyro.json",
+      "bestTeams": [
+        "hyperbloom",
+        "chevreuse_overload"
+      ]
+    },
+    "dehya": {
+      "element": "Pyro",
+      "file": "characters/pyro.json",
+      "bestTeams": [
+        "mavuika_melt",
+        "chevreuse_overload"
+      ]
+    },
+    "amber": {
+      "element": "Pyro",
+      "file": "characters/pyro.json",
+      "bestTeams": [
+        "pyro_vape"
+      ]
+    },
+    "xinyan": {
+      "element": "Pyro",
+      "file": "characters/pyro.json",
+      "bestTeams": [
+        "chevreuse_overload"
+      ]
+    },
+    "durin": {
+      "element": "Pyro",
+      "file": "characters/pyro.json",
+      "bestTeams": [
+        "mavuika_melt",
+        "pyro_vape"
+      ]
+    },
+    "tartaglia": {
+      "element": "Hydro",
+      "file": "characters/hydro.json",
+      "bestTeams": [
+        "classic_national",
+        "pyro_vape"
+      ]
+    },
+    "mona": {
+      "element": "Hydro",
+      "file": "characters/hydro.json",
+      "bestTeams": [
+        "ayaka_freeze"
+      ]
+    },
+    "barbara": {
+      "element": "Hydro",
+      "file": "characters/hydro.json",
+      "bestTeams": [
+        "hyperbloom",
+        "lunar_bloom"
+      ]
+    },
+    "ayato": {
+      "element": "Hydro",
+      "file": "characters/hydro.json",
+      "bestTeams": [
+        "hyperbloom",
+        "ayaka_freeze"
+      ]
+    },
+    "candace": {
+      "element": "Hydro",
+      "file": "characters/hydro.json",
+      "bestTeams": [
+        "pyro_vape",
+        "hyperbloom"
+      ]
+    },
+    "sigewinne": {
+      "element": "Hydro",
+      "file": "characters/hydro.json",
+      "bestTeams": [
+        "neuvillette_hyper",
+        "skirk_freeze"
+      ]
+    },
+    "mualani": {
+      "element": "Hydro",
+      "file": "characters/hydro.json",
+      "bestTeams": [
+        "pyro_vape"
+      ]
+    },
+    "dahlia": {
+      "element": "Hydro",
+      "file": "characters/hydro.json",
+      "bestTeams": [
+        "skirk_freeze",
+        "ayaka_freeze"
+      ]
+    },
+    "aino": {
+      "element": "Hydro",
+      "file": "characters/hydro.json",
+      "bestTeams": [
+        "lunar_bloom",
+        "lunar_charged"
+      ]
+    },
+    "vodyanitsa": {
+      "element": "Hydro",
+      "file": "characters/hydro.json",
+      "bestTeams": [
+        "stellar_conduct",
+        "neuvillette_hyper"
+      ]
+    },
+    "cyno": {
+      "element": "Electro",
+      "file": "characters/electro.json",
+      "bestTeams": [
+        "aggravate",
+        "hyperbloom"
+      ]
+    },
+    "varesa": {
+      "element": "Electro",
+      "file": "characters/electro.json",
+      "bestTeams": [
+        "chevreuse_overload",
+        "aggravate"
+      ]
+    },
+    "ororon": {
+      "element": "Electro",
+      "file": "characters/electro.json",
+      "bestTeams": [
+        "lunar_charged",
+        "chevreuse_overload"
+      ]
+    },
+    "iansan": {
+      "element": "Electro",
+      "file": "characters/electro.json",
+      "bestTeams": [
+        "chevreuse_overload",
+        "mavuika_melt"
+      ]
+    },
+    "lisa": {
+      "element": "Electro",
+      "file": "characters/electro.json",
+      "bestTeams": [
+        "aggravate"
+      ]
+    },
+    "razor": {
+      "element": "Electro",
+      "file": "characters/electro.json",
+      "bestTeams": [
+        "hyperbloom"
+      ]
+    },
+    "kujou_sara": {
+      "element": "Electro",
+      "file": "characters/electro.json",
+      "bestTeams": [
+        "chevreuse_overload",
+        "rational"
+      ]
+    },
+    "dori": {
+      "element": "Electro",
+      "file": "characters/electro.json",
+      "bestTeams": [
+        "aggravate"
+      ]
+    },
+    "sethos": {
+      "element": "Electro",
+      "file": "characters/electro.json",
+      "bestTeams": [
+        "aggravate"
+      ]
+    },
+    "alyosha": {
+      "element": "Electro",
+      "file": "characters/electro.json",
+      "bestTeams": [
+        "stellar_conduct"
+      ]
+    },
+    "danica": {
+      "element": "Electro",
+      "file": "characters/electro.json",
+      "bestTeams": [
+        "stellar_conduct"
+      ]
+    },
+    "ganyu": {
+      "element": "Cryo",
+      "file": "characters/cryo.json",
+      "bestTeams": [
+        "ayaka_freeze"
+      ]
+    },
+    "eula": {
+      "element": "Cryo",
+      "file": "characters/cryo.json",
+      "bestTeams": []
+    },
+    "shenhe": {
+      "element": "Cryo",
+      "file": "characters/cryo.json",
+      "bestTeams": [
+        "ayaka_freeze",
+        "skirk_freeze"
+      ]
+    },
+    "wriothesley": {
+      "element": "Cryo",
+      "file": "characters/cryo.json",
+      "bestTeams": [
+        "ayaka_freeze"
+      ]
+    },
+    "qiqi": {
+      "element": "Cryo",
+      "file": "characters/cryo.json",
+      "bestTeams": []
+    },
+    "chongyun": {
+      "element": "Cryo",
+      "file": "characters/cryo.json",
+      "bestTeams": [
+        "ayaka_freeze"
+      ]
+    },
+    "diona": {
+      "element": "Cryo",
+      "file": "characters/cryo.json",
+      "bestTeams": [
+        "ayaka_freeze"
+      ]
+    },
+    "mika": {
+      "element": "Cryo",
+      "file": "characters/cryo.json",
+      "bestTeams": []
+    },
+    "freminet": {
+      "element": "Cryo",
+      "file": "characters/cryo.json",
+      "bestTeams": []
+    },
+    "aloy": {
+      "element": "Cryo",
+      "file": "characters/cryo.json",
+      "bestTeams": []
+    },
+    "odette": {
+      "element": "Cryo",
+      "file": "characters/cryo.json",
+      "bestTeams": [
+        "stellar_conduct"
+      ]
+    },
+    "sandrone": {
+      "element": "Cryo",
+      "file": "characters/cryo.json",
+      "bestTeams": [
+        "stellar_conduct"
+      ]
+    },
+    "tsaritsa": {
+      "element": "Cryo",
+      "file": "characters/cryo.json",
+      "bestTeams": [
+        "stellar_conduct",
+        "skirk_freeze"
+      ]
+    },
+    "venti": {
+      "element": "Anemo",
+      "file": "characters/anemo.json",
+      "bestTeams": [
+        "ayaka_freeze"
+      ]
+    },
+    "xiao": {
+      "element": "Anemo",
+      "file": "characters/anemo.json",
+      "bestTeams": []
+    },
+    "wanderer": {
+      "element": "Anemo",
+      "file": "characters/anemo.json",
+      "bestTeams": []
+    },
+    "faruzan": {
+      "element": "Anemo",
+      "file": "characters/anemo.json",
+      "bestTeams": []
+    },
+    "xianyun": {
+      "element": "Anemo",
+      "file": "characters/anemo.json",
+      "bestTeams": [
+        "pyro_vape"
+      ]
+    },
+    "chasca": {
+      "element": "Anemo",
+      "file": "characters/anemo.json",
+      "bestTeams": []
+    },
+    "heizou": {
+      "element": "Anemo",
+      "file": "characters/anemo.json",
+      "bestTeams": [
+        "classic_national"
+      ]
+    },
+    "sayu": {
+      "element": "Anemo",
+      "file": "characters/anemo.json",
+      "bestTeams": []
+    },
+    "lan_yan": {
+      "element": "Anemo",
+      "file": "characters/anemo.json",
+      "bestTeams": [
+        "pyro_vape"
+      ]
+    },
+    "ifa": {
+      "element": "Anemo",
+      "file": "characters/anemo.json",
+      "bestTeams": [
+        "lunar_charged"
+      ]
+    },
+    "mizuki": {
+      "element": "Anemo",
+      "file": "characters/anemo.json",
+      "bestTeams": [
+        "lunar_charged"
+      ]
+    },
+    "varka": {
+      "element": "Anemo",
+      "file": "characters/anemo.json",
+      "bestTeams": []
+    },
+    "jahoda": {
+      "element": "Anemo",
+      "file": "characters/anemo.json",
+      "bestTeams": [
+        "lunar_charged"
+      ]
+    },
+    "vesna": {
+      "element": "Anemo",
+      "file": "characters/anemo.json",
+      "bestTeams": [
+        "stellar_conduct"
+      ]
+    },
+    "illuga": {
+      "element": "Geo",
+      "file": "characters/geo.json",
+      "bestTeams": [
+        "lunar_crystallize"
+      ]
+    },
+    "albedo": {
+      "element": "Geo",
+      "file": "characters/geo.json",
+      "bestTeams": []
+    },
+    "itto": {
+      "element": "Geo",
+      "file": "characters/geo.json",
+      "bestTeams": []
+    },
+    "navia": {
+      "element": "Geo",
+      "file": "characters/geo.json",
+      "bestTeams": []
+    },
+    "chiori": {
+      "element": "Geo",
+      "file": "characters/geo.json",
+      "bestTeams": []
+    },
+    "ningguang": {
+      "element": "Geo",
+      "file": "characters/geo.json",
+      "bestTeams": []
+    },
+    "noelle": {
+      "element": "Geo",
+      "file": "characters/geo.json",
+      "bestTeams": []
+    },
+    "gorou": {
+      "element": "Geo",
+      "file": "characters/geo.json",
+      "bestTeams": []
+    },
+    "yun_jin": {
+      "element": "Geo",
+      "file": "characters/geo.json",
+      "bestTeams": []
+    },
+    "lauma": {
+      "element": "Dendro",
+      "file": "characters/dendro.json",
+      "bestTeams": [
+        "lunar_bloom",
+        "hyperbloom"
+      ]
+    },
+    "tighnari": {
+      "element": "Dendro",
+      "file": "characters/dendro.json",
+      "bestTeams": [
+        "aggravate"
+      ]
+    },
+    "baizhu": {
+      "element": "Dendro",
+      "file": "characters/dendro.json",
+      "bestTeams": [
+        "neuvillette_hyper",
+        "hyperbloom"
+      ]
+    },
+    "emilie": {
+      "element": "Dendro",
+      "file": "characters/dendro.json",
+      "bestTeams": []
+    },
+    "kinich": {
+      "element": "Dendro",
+      "file": "characters/dendro.json",
+      "bestTeams": []
+    },
+    "kirara": {
+      "element": "Dendro",
+      "file": "characters/dendro.json",
+      "bestTeams": [
+        "aggravate",
+        "hyperbloom"
+      ]
+    },
+    "collei": {
+      "element": "Dendro",
+      "file": "characters/dendro.json",
+      "bestTeams": [
+        "hyperbloom",
+        "lunar_bloom"
+      ]
+    },
+    "kaveh": {
+      "element": "Dendro",
+      "file": "characters/dendro.json",
+      "bestTeams": [
+        "lunar_bloom"
       ]
     }
   }

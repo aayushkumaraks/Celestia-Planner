@@ -401,65 +401,69 @@
       "weaponType": "Sword",
       "primaryRole": "on_field_dps",
       "secondaryRoles": [],
-      "roleSummary": "High-ceiling Cryo hypercarry who excels in Freeze and Cryo-centric compositions.",
+      "roleSummary": "Premier Freeze Sword hypercarry who scales with ATK and Cryo DMG.",
       "scalingStats": [
         "ATK"
       ],
       "erRequirement": [
         100,
-        120
+        110
       ],
       "talentPriority": [
-        "normal",
+        "skill",
         "burst",
-        "skill"
+        "normal"
       ],
       "targetTalents": {
-        "normal": 9,
-        "skill": 8,
+        "normal": 6,
+        "skill": 10,
         "burst": 9
       },
-      "talentBook": "Order",
-      "talentDomainDays": "Wed/Sat",
-      "bossMaterial": "Fontemer Unihorn",
+      "talentBook": "Contention",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Crystalline Cyst Dust",
       "recommendedWeapons": {
         "fiveStar": [
+          "Azurelight",
           "Mistsplitter Reforged",
-          "Primordial Jade Cutter"
+          "Haran Geppaku Futsu"
         ],
         "fourStar": [
-          "Finale of the Deep",
-          "The Black Sword"
+          "The Black Sword",
+          "Wolf-Fang",
+          "Finale of the Deep"
         ],
         "f2p": [
           "Finale of the Deep",
-          "Amenoma Kageuchi"
+          "Harbinger of Dawn"
         ]
       },
       "artifacts": {
         "sets": [
           "4pc Finale of the Deep Galleries",
-          "4pc Blizzard Strayer"
+          "4pc Blizzard Strayer",
+          "4pc Marechaussee Hunter"
         ],
         "sands": [
           "ATK%"
         ],
         "goblet": [
-          "Cryo DMG Bonus%"
+          "Cryo DMG Bonus%",
+          "ATK%"
         ],
         "circlet": [
           "CRIT DMG%",
           "CRIT Rate%"
         ],
         "substats": [
-          "CRIT Rate%",
           "CRIT DMG%",
+          "CRIT Rate%",
           "ATK%"
         ]
       },
       "synergyTags": [
         "cryo_dps",
-        "freeze_core"
+        "freeze_carry"
       ],
       "keyConstellations": [],
       "bestTeams": [
@@ -655,14 +659,14 @@
         "healer",
         "buffer"
       ],
-      "roleSummary": "Premier off-field Cryo Sub-DPS, team-wide healer, and Freeze Cryo/Hydro RES shredder—Best-in-Slot partner for Skirk.",
+      "roleSummary": "Fontaine Cryo Polearm sub-DPS & team-wide healer with massive Hydro/Cryo RES shred for Freeze.",
       "scalingStats": [
         "ATK",
         "ER"
       ],
       "erRequirement": [
-        140,
-        170
+        130,
+        160
       ],
       "talentPriority": [
         "skill",
@@ -671,32 +675,32 @@
       ],
       "targetTalents": {
         "normal": 1,
-        "skill": 9,
+        "skill": 10,
         "burst": 9
       },
       "talentBook": "Justice",
       "talentDomainDays": "Tue/Fri",
-      "bossMaterial": "World Boss Material",
+      "bossMaterial": "Artificed Spare Clockwork Component — Coppelia",
       "recommendedWeapons": {
         "fiveStar": [
           "Symphonist of Scents",
-          "Staff of Homa",
+          "Calamity Queller",
           "Engulfing Lightning"
         ],
         "fourStar": [
-          "Favonius Lance",
           "Deathmatch",
+          "Favonius Lance",
           "Tamayuratei no Ohanashi"
         ],
         "f2p": [
           "Favonius Lance",
-          "The Catch"
+          "Missive Windspear"
         ]
       },
       "artifacts": {
         "sets": [
           "4pc Golden Troupe",
-          "4pc Noblesse Oblige"
+          "4pc Tenacity of the Millelith"
         ],
         "sands": [
           "ATK%",
@@ -711,17 +715,16 @@
           "CRIT DMG%"
         ],
         "substats": [
-          "Energy Recharge%",
           "CRIT Rate%",
           "CRIT DMG%",
-          "ATK%"
+          "ATK%",
+          "Energy Recharge%"
         ]
       },
       "synergyTags": [
         "off_field_cryo",
-        "team_healer",
-        "freeze_core",
-        "res_shred"
+        "healer",
+        "res_shredder"
       ],
       "keyConstellations": [
         {
@@ -736,6 +739,1047 @@
         }
       ],
       "bestTeams": [
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "ganyu": {
+      "id": "ganyu",
+      "name": "Ganyu",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Bow",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [
+        "off_field_dps"
+      ],
+      "roleSummary": "Versatile Charged-Shot Cryo carry for Reverse Melt or AoE Burst sub-DPS in Freeze.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        110,
+        150
+      ],
+      "talentPriority": [
+        "normal",
+        "burst",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 10,
+        "skill": 6,
+        "burst": 9
+      },
+      "talentBook": "Diligence",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Hoarfrost Core",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "The First Great Magic",
+          "Aqua Simulacra",
+          "Amos' Bow",
+          "Hunter's Path"
+        ],
+        "fourStar": [
+          "Scion of the Blazing Sun",
+          "Prototype Crescent",
+          "Hamayumi"
+        ],
+        "f2p": [
+          "Hamayumi",
+          "Prototype Crescent"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Wanderer's Troupe",
+          "4pc Blizzard Strayer",
+          "4pc Shimenawa's Reminiscence"
+        ],
+        "sands": [
+          "Elemental Mastery",
+          "ATK%"
+        ],
+        "goblet": [
+          "Cryo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT DMG%",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "CRIT DMG%",
+          "CRIT Rate%",
+          "ATK%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "cryo_dps",
+        "melt_carry",
+        "freeze_carry"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "ayaka_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "eula": {
+      "id": "eula",
+      "name": "Eula",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Claymore",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Physical Claymore Burst nuker paired with Superconduct and Furina/Mika.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        120,
+        145
+      ],
+      "talentPriority": [
+        "burst",
+        "normal",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 8,
+        "burst": 10
+      },
+      "talentBook": "Resistance",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Crystalline Bloom",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Beacon of the Reed Sea",
+          "Song of Broken Pines",
+          "Wolf's Gravestone"
+        ],
+        "fourStar": [
+          "Serpent Spine",
+          "Tidal Shadow",
+          "Akuoumaru"
+        ],
+        "f2p": [
+          "Tidal Shadow",
+          "Snow-Tombed Starsilver"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Pale Flame",
+          "4pc Marechaussee Hunter",
+          "2pc Pale Flame + 2pc Bloodstained"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "Physical DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "physical_dps"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "shenhe": {
+      "id": "shenhe",
+      "name": "Shenhe",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Polearm",
+      "primaryRole": "buffer",
+      "secondaryRoles": [],
+      "roleSummary": "Dedicated Cryo buffer whose Icy Quills add flat Cryo damage scaling off her total ATK.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        160,
+        200
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 10,
+        "burst": 8
+      },
+      "talentBook": "Prosperity",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Dragonheir’s False Fin",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Calamity Queller",
+          "Engulfing Lightning",
+          "Skyward Spine"
+        ],
+        "fourStar": [
+          "Favonius Lance",
+          "Tamayuratei no Ohanashi",
+          "Missive Windspear"
+        ],
+        "f2p": [
+          "Favonius Lance",
+          "Missive Windspear"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Noblesse Oblige",
+          "2pc ATK% + 2pc ATK%"
+        ],
+        "sands": [
+          "ATK%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "ATK%"
+        ],
+        "circlet": [
+          "ATK%",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "ATK%",
+          "Flat ATK",
+          "CRIT Rate%"
+        ]
+      },
+      "synergyTags": [
+        "cryo_buffer",
+        "res_shredder"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "ayaka_freeze",
+          "file": "teams.json"
+        },
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "wriothesley": {
+      "id": "wriothesley",
+      "name": "Wriothesley",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Catalyst",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Melee Cryo Catalyst brawler for Reverse Melt and Burnmelt teams.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        110,
+        130
+      ],
+      "talentPriority": [
+        "normal",
+        "skill",
+        "burst"
+      ],
+      "targetTalents": {
+        "normal": 10,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Order",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Tourbillon Device",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Cashflow Supervision",
+          "Tulaytullah’s Remembrance",
+          "Tome of the Eternal Flow"
+        ],
+        "fourStar": [
+          "The Widsith",
+          "Flowing Purity",
+          "Ballad of the Boundless Blue"
+        ],
+        "f2p": [
+          "Flowing Purity"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Marechaussee Hunter",
+          "4pc Unfinished Reverie",
+          "4pc Blizzard Strayer"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Cryo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT DMG%",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "cryo_dps",
+        "melt_carry"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "ayaka_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "qiqi": {
+      "id": "qiqi",
+      "name": "Qiqi",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Sword",
+      "primaryRole": "healer",
+      "secondaryRoles": [],
+      "roleSummary": "High-output ATK-scaling Cryo healer.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        160,
+        200
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Prosperity",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Hoarfrost Core",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Skyward Blade",
+          "Aquila Favonia"
+        ],
+        "fourStar": [
+          "Sacrificial Sword",
+          "Favonius Sword"
+        ],
+        "f2p": [
+          "Amenoma Kageuchi",
+          "Favonius Sword"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Ocean-Hued Clam",
+          "4pc Tenacity of the Millelith"
+        ],
+        "sands": [
+          "ATK%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "ATK%"
+        ],
+        "circlet": [
+          "Healing Bonus%",
+          "ATK%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "ATK%",
+          "CRIT Rate%"
+        ]
+      },
+      "synergyTags": [
+        "healer"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "chongyun": {
+      "id": "chongyun",
+      "name": "Chongyun",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Claymore",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "buffer"
+      ],
+      "roleSummary": "Cryo infusion field support and quickswap Melt burst nuker.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        120,
+        145
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 9
+      },
+      "talentBook": "Diligence",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Hoarfrost Core",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Beacon of the Reed Sea",
+          "Wolf's Gravestone"
+        ],
+        "fourStar": [
+          "Serpent Spine",
+          "Sacrificial Greatsword",
+          "Favonius Greatsword"
+        ],
+        "f2p": [
+          "Luxurious Sea-Lord",
+          "Tidal Shadow"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Noblesse Oblige",
+          "4pc Emblem of Severed Fate",
+          "2pc Blizzard + 2pc Noblesse"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Cryo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_cryo",
+        "cryo_infusion"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "ayaka_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "diona": {
+      "id": "diona",
+      "name": "Diona",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Bow",
+      "primaryRole": "shielder",
+      "secondaryRoles": [
+        "healer",
+        "buffer"
+      ],
+      "roleSummary": "Cryo shielder, healer, battery, and C6 200 EM buffer.",
+      "scalingStats": [
+        "HP",
+        "ER"
+      ],
+      "erRequirement": [
+        170,
+        210
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Freedom",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Hoarfrost Core",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Elegy for the End"
+        ],
+        "fourStar": [
+          "Sacrificial Bow",
+          "Favonius Warbow"
+        ],
+        "f2p": [
+          "Favonius Warbow",
+          "Recurve Bow (3★)"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Noblesse Oblige",
+          "4pc Instructor",
+          "2pc Tenacity + 2pc Emblem"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "HP%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "HP%",
+          "Healing Bonus%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "HP%",
+          "CRIT Rate%"
+        ]
+      },
+      "synergyTags": [
+        "shielder",
+        "healer",
+        "cryo_battery"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "ayaka_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "mika": {
+      "id": "mika",
+      "name": "Mika",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Polearm",
+      "primaryRole": "healer",
+      "secondaryRoles": [
+        "buffer"
+      ],
+      "roleSummary": "Team-wide Burst healer and Attack Speed / Physical DMG buffer for Furina teams.",
+      "scalingStats": [
+        "HP",
+        "ER"
+      ],
+      "erRequirement": [
+        180,
+        220
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Ballad",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Pseudo-Stamens",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Engulfing Lightning"
+        ],
+        "fourStar": [
+          "Favonius Lance",
+          "Rightful Reward"
+        ],
+        "f2p": [
+          "Favonius Lance",
+          "Black Tassel"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Noblesse Oblige",
+          "4pc Song of Days Past"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "HP%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "Healing Bonus%",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "HP%",
+          "CRIT Rate%"
+        ]
+      },
+      "synergyTags": [
+        "healer",
+        "atk_spd_buffer"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "freminet": {
+      "id": "freminet",
+      "name": "Freminet",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Claymore",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Shatter/Physical & Cryo hybrid Claymore carry.",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        120,
+        140
+      ],
+      "talentPriority": [
+        "normal",
+        "skill",
+        "burst"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 9,
+        "burst": 6
+      },
+      "talentBook": "Justice",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Artificed Spare Clockwork Component — Coppelius",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Beacon of the Reed Sea",
+          "Song of Broken Pines",
+          "Wolf's Gravestone"
+        ],
+        "fourStar": [
+          "Serpent Spine",
+          "Tidal Shadow"
+        ],
+        "f2p": [
+          "Tidal Shadow",
+          "Snow-Tombed Starsilver"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Pale Flame",
+          "4pc Marechaussee Hunter",
+          "4pc Blizzard Strayer"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "Physical DMG Bonus%",
+          "Cryo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "physical_dps",
+        "cryo_dps"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "aloy": {
+      "id": "aloy",
+      "name": "Aloy",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Bow",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Quickswap Cryo Burst nuker and Freeze battery.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        120,
+        145
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 6,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Freedom",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Crystalline Bloom",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Thundering Pulse",
+          "Polar Star",
+          "Aqua Simulacra"
+        ],
+        "fourStar": [
+          "The Stringless",
+          "Sacrificial Bow",
+          "Favonius Warbow"
+        ],
+        "f2p": [
+          "Prototype Crescent",
+          "Favonius Warbow"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Blizzard Strayer",
+          "4pc Emblem of Severed Fate",
+          "2pc Blizzard + 2pc Noblesse"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Cryo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_cryo"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "odette": {
+      "id": "odette",
+      "name": "Odette",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Sword",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "buffer",
+        "enabler"
+      ],
+      "roleSummary": "Snezhnayan Cryo Sword sub-DPS & support who converts Superconduct into Stellar-Conduct.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        130,
+        155
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 10,
+        "burst": 9
+      },
+      "talentBook": "Order",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Hoarfrost Core",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Whitelake Frostfeather",
+          "Mistsplitter Reforged",
+          "Primordial Jade Cutter"
+        ],
+        "fourStar": [
+          "Wolf-Fang",
+          "Finale of the Deep",
+          "Favonius Sword"
+        ],
+        "f2p": [
+          "Finale of the Deep",
+          "Fleuve Cendre Ferryman"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Starspark",
+          "4pc Heart of the Furnace",
+          "2pc Cryo DMG + 2pc ATK%"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Cryo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_cryo",
+        "stellar_conduct"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "stellar_conduct",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "sandrone": {
+      "id": "sandrone",
+      "name": "Sandrone",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Claymore",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Fatui Harbinger Cryo Claymore carry built around Stellar-Conduct and ATK scaling.",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        115,
+        135
+      ],
+      "talentPriority": [
+        "skill",
+        "normal",
+        "burst"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 10,
+        "burst": 9
+      },
+      "talentBook": "Justice",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Hoarfrost Core",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "A Teaspoon of Transcendence",
+          "A Thousand Blazing Suns",
+          "Redhorn Stonethresher"
+        ],
+        "fourStar": [
+          "Serpent Spine",
+          "Tidal Shadow"
+        ],
+        "f2p": [
+          "Tidal Shadow",
+          "Prototype Archaic"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Disenchantment in Deep Shadow",
+          "4pc Starspark"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "ATK%",
+          "Cryo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT DMG%",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "CRIT DMG%",
+          "CRIT Rate%",
+          "ATK%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "cryo_dps",
+        "stellar_conduct"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "stellar_conduct",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "tsaritsa": {
+      "id": "tsaritsa",
+      "name": "The Tsaritsa",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Bow",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [
+        "buffer"
+      ],
+      "roleSummary": "Cryo Archon who flexes between team-wide Stellar Glimmer support and Cryo Bow hypercarry.",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        120,
+        150
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 8,
+        "skill": 10,
+        "burst": 10
+      },
+      "talentBook": "Order",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Hoarfrost Core",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Silverdawn",
+          "Aqua Simulacra",
+          "Polar Star"
+        ],
+        "fourStar": [
+          "Breezeborne Refrain",
+          "The Stringless",
+          "Favonius Warbow"
+        ],
+        "f2p": [
+          "Song of Stillness",
+          "Favonius Warbow"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Starspark",
+          "4pc Disenchantment in Deep Shadow"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "Cryo DMG Bonus%",
+          "ATK%"
+        ],
+        "circlet": [
+          "CRIT DMG%",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "CRIT DMG%",
+          "CRIT Rate%",
+          "ATK%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "cryo_dps",
+        "dmg_buffer",
+        "stellar_conduct"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "stellar_conduct",
+          "file": "teams.json"
+        },
         {
           "id": "skirk_freeze",
           "file": "teams.json"

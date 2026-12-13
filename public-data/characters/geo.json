@@ -223,13 +223,14 @@
       "weaponType": "Sword",
       "primaryRole": "on_field_dps",
       "secondaryRoles": [],
-      "roleSummary": "Top-tier Geo carry built around Lunar-Crystallize reactions with strong DEF scaling and high AoE damage.",
+      "roleSummary": "DEF-scaling Geo Sword hypercarry built around Lunar-Crystallize reactions.",
       "scalingStats": [
-        "DEF"
+        "DEF",
+        "EM"
       ],
       "erRequirement": [
-        110,
-        130
+        115,
+        135
       ],
       "talentPriority": [
         "skill",
@@ -238,46 +239,49 @@
       ],
       "targetTalents": {
         "normal": 8,
-        "skill": 9,
+        "skill": 10,
         "burst": 9
       },
-      "talentBook": "Prosperity",
-      "talentDomainDays": "Mon/Thu",
+      "talentBook": "Gold",
+      "talentDomainDays": "Wed/Sat",
       "bossMaterial": "Basalt Pillar",
       "recommendedWeapons": {
         "fiveStar": [
+          "Lightbearing Moonshard",
           "Uraku Misugiri",
-          "Peak Patrol Song"
+          "Mistsplitter Reforged"
         ],
         "fourStar": [
           "Flute of Ezpitzal",
+          "Wolf-Fang",
           "Cinnabar Spindle"
         ],
         "f2p": [
-          "Flute of Ezpitzal",
-          "Harbinger of Dawn"
+          "Harbinger of Dawn (R5)",
+          "Flute of Ezpitzal"
         ]
       },
       "artifacts": {
         "sets": [
-          "4pc Husk of Opulent Dreams",
-          "4pc Marechaussee Hunter"
+          "4pc Night of the Sky's Unveiling",
+          "4pc Husk of Opulent Dreams"
         ],
         "sands": [
           "DEF%"
         ],
         "goblet": [
-          "Geo DMG Bonus%",
-          "DEF%"
+          "DEF%",
+          "Geo DMG Bonus%"
         ],
         "circlet": [
-          "CRIT Rate%",
-          "CRIT DMG%"
+          "CRIT DMG%",
+          "CRIT Rate%"
         ],
         "substats": [
-          "CRIT Rate%",
           "CRIT DMG%",
+          "CRIT Rate%",
           "DEF%",
+          "Elemental Mastery",
           "Energy Recharge%"
         ]
       },
@@ -299,40 +303,41 @@
       "rarity": 5,
       "element": "Geo",
       "weaponType": "Bow",
-      "primaryRole": "buffer",
+      "primaryRole": "off_field_dps",
       "secondaryRoles": [
-        "off_field_dps"
+        "buffer"
       ],
-      "roleSummary": "Version 7.2 Geo Bow support specializing in Geo & Lunar-Crystallize team amplification.",
+      "roleSummary": "Nod-Krai Geo Bow sub-DPS and Lunar-Crystallize support tailored for Zibai.",
       "scalingStats": [
         "DEF",
-        "ER"
+        "ATK"
       ],
       "erRequirement": [
-        150,
-        180
+        140,
+        170
       ],
       "talentPriority": [
-        "burst",
         "skill",
+        "burst",
         "normal"
       ],
       "targetTalents": {
         "normal": 1,
-        "skill": 8,
+        "skill": 9,
         "burst": 9
       },
-      "talentBook": "Prosperity",
-      "talentDomainDays": "Mon/Thu",
+      "talentBook": "Vagrancy",
+      "talentDomainDays": "Wed/Sat",
       "bossMaterial": "Basalt Pillar",
       "recommendedWeapons": {
         "fiveStar": [
+          "Golden Frostbound Oath",
           "Elegy for the End",
           "Aqua Simulacra"
         ],
         "fourStar": [
           "Favonius Warbow",
-          "Sacrificial Bow"
+          "Snare Hook"
         ],
         "f2p": [
           "Favonius Warbow"
@@ -340,7 +345,8 @@
       },
       "artifacts": {
         "sets": [
-          "4pc Scroll of the Hero of Cinder City",
+          "4pc Silken Moon's Serenade",
+          "4pc Night of the Sky's Unveiling",
           "4pc Noblesse Oblige"
         ],
         "sands": [
@@ -353,18 +359,18 @@
         ],
         "circlet": [
           "CRIT Rate%",
-          "DEF%"
+          "CRIT DMG%"
         ],
         "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
           "Energy Recharge%",
-          "DEF%",
-          "CRIT Rate%"
+          "DEF%"
         ]
       },
       "synergyTags": [
-        "geo_core",
-        "lunar_crystallize",
-        "dmg_buffer"
+        "off_field_geo",
+        "lunar_crystallize"
       ],
       "keyConstellations": [],
       "bestTeams": [
@@ -457,6 +463,672 @@
           "file": "teams.json"
         }
       ]
+    },
+    "illuga": {
+      "id": "illuga",
+      "name": "Illuga",
+      "rarity": 4,
+      "element": "Geo",
+      "weaponType": "Polearm",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Nod-Krai Geo Polearm support who buffs Lunar-Crystallize teams with EM and Silken Moon.",
+      "scalingStats": [
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        170,
+        200
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Elysium",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Basalt Pillar",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Engulfing Lightning"
+        ],
+        "fourStar": [
+          "Favonius Lance",
+          "Dragon's Bane",
+          "Kitain Cross Spear"
+        ],
+        "f2p": [
+          "Favonius Lance",
+          "Kitain Cross Spear"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Silken Moon's Serenade",
+          "4pc Tenacity of the Millelith",
+          "4pc Noblesse Oblige"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Elemental Mastery"
+        ],
+        "circlet": [
+          "Elemental Mastery",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "Elemental Mastery",
+          "CRIT Rate%"
+        ]
+      },
+      "synergyTags": [
+        "geo_buffer",
+        "lunar_crystallize"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "lunar_crystallize",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "albedo": {
+      "id": "albedo",
+      "name": "Albedo",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Sword",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "buffer"
+      ],
+      "roleSummary": "DEF-scaling off-field Geo Skill sub-DPS with 125 EM Burst buff.",
+      "scalingStats": [
+        "DEF"
+      ],
+      "erRequirement": [
+        100,
+        120
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 10,
+        "burst": 6
+      },
+      "talentBook": "Ballad",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Basalt Pillar",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Uraku Misugiri",
+          "Peak Patrol Song"
+        ],
+        "fourStar": [
+          "Cinnabar Spindle",
+          "Flute of Ezpitzal"
+        ],
+        "f2p": [
+          "Harbinger of Dawn (R5)"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Golden Troupe",
+          "4pc Husk of Opulent Dreams"
+        ],
+        "sands": [
+          "DEF%"
+        ],
+        "goblet": [
+          "Geo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "DEF%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_geo"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "itto": {
+      "id": "itto",
+      "name": "Arataki Itto",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Claymore",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "DEF-scaling Mono Geo Claymore hypercarry.",
+      "scalingStats": [
+        "DEF"
+      ],
+      "erRequirement": [
+        120,
+        140
+      ],
+      "talentPriority": [
+        "normal",
+        "burst",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 10,
+        "skill": 8,
+        "burst": 10
+      },
+      "talentBook": "Elegance",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Riftborn Regalia",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Redhorn Stonethresher",
+          "Beacon of the Reed Sea"
+        ],
+        "fourStar": [
+          "Serpent Spine",
+          "Whiteblind"
+        ],
+        "f2p": [
+          "Whiteblind"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Husk of Opulent Dreams",
+          "4pc Marechaussee Hunter"
+        ],
+        "sands": [
+          "DEF%"
+        ],
+        "goblet": [
+          "Geo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "DEF%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "geo_dps"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "navia": {
+      "id": "navia",
+      "name": "Navia",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Claymore",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Frontloaded Geo Claymore Skill nuker powered by Crystallize shards.",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        120,
+        140
+      ],
+      "talentPriority": [
+        "skill",
+        "normal",
+        "burst"
+      ],
+      "targetTalents": {
+        "normal": 8,
+        "skill": 10,
+        "burst": 8
+      },
+      "talentBook": "Equity",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Artificed Spare Clockwork Component — Coppelius",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Verdict",
+          "Beacon of the Reed Sea",
+          "Wolf's Gravestone"
+        ],
+        "fourStar": [
+          "Serpent Spine",
+          "Ultimate Overlord’s Mega Magic Sword",
+          "Tidal Shadow"
+        ],
+        "f2p": [
+          "Ultimate Overlord’s Mega Magic Sword",
+          "Tidal Shadow"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Nighttime Whispers in the Echoing Woods",
+          "4pc Marechaussee Hunter",
+          "4pc Golden Troupe"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "Geo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "geo_dps",
+        "crystallize_carry"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "chiori": {
+      "id": "chiori",
+      "name": "Chiori",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Sword",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "High-damage off-field Geo Sword sub-DPS scaling off DEF and ATK.",
+      "scalingStats": [
+        "DEF",
+        "ATK"
+      ],
+      "erRequirement": [
+        100,
+        120
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 10,
+        "burst": 8
+      },
+      "talentBook": "Light",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Artificed Spare Clockwork Component — Coppelia",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Uraku Misugiri",
+          "Primordial Jade Cutter",
+          "Mistsplitter Reforged"
+        ],
+        "fourStar": [
+          "Cinnabar Spindle",
+          "Wolf-Fang",
+          "Flute of Ezpitzal"
+        ],
+        "f2p": [
+          "Harbinger of Dawn (R5)"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Golden Troupe",
+          "4pc Husk of Opulent Dreams"
+        ],
+        "sands": [
+          "DEF%"
+        ],
+        "goblet": [
+          "Geo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "DEF%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_geo"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "ningguang": {
+      "id": "ningguang",
+      "name": "Ningguang",
+      "rarity": 4,
+      "element": "Geo",
+      "weaponType": "Catalyst",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [
+        "buffer"
+      ],
+      "roleSummary": "Burst-focused Geo Catalyst carry or Prototype Amber/TTDS Crystallize support.",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        110,
+        130
+      ],
+      "talentPriority": [
+        "normal",
+        "burst",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Prosperity",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Basalt Pillar",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Lost Prayer to the Sacred Winds",
+          "Memory of Dust",
+          "Skyward Atlas"
+        ],
+        "fourStar": [
+          "The Widsith",
+          "Solar Pearl",
+          "Flowing Purity"
+        ],
+        "f2p": [
+          "Flowing Purity",
+          "Thrilling Tales of Dragon Slayers"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Nighttime Whispers in the Echoing Woods",
+          "2pc Archaic Petra + 2pc ATK%",
+          "4pc Archaic Petra"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "Geo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "geo_dps"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "noelle": {
+      "id": "noelle",
+      "name": "Noelle",
+      "rarity": 4,
+      "element": "Geo",
+      "weaponType": "Claymore",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [
+        "healer",
+        "shielder"
+      ],
+      "roleSummary": "C6 DEF-scaling AoE Geo carry who shields and heals the whole party for Furina teams.",
+      "scalingStats": [
+        "DEF"
+      ],
+      "erRequirement": [
+        120,
+        145
+      ],
+      "talentPriority": [
+        "normal",
+        "burst",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Resistance",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Basalt Pillar",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Redhorn Stonethresher"
+        ],
+        "fourStar": [
+          "Serpent Spine",
+          "Whiteblind"
+        ],
+        "f2p": [
+          "Whiteblind",
+          "Favonius Greatsword"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Marechaussee Hunter",
+          "4pc Husk of Opulent Dreams"
+        ],
+        "sands": [
+          "DEF%"
+        ],
+        "goblet": [
+          "Geo DMG Bonus%",
+          "DEF%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "DEF%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "geo_dps",
+        "healer",
+        "shielder"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "gorou": {
+      "id": "gorou",
+      "name": "Gorou",
+      "rarity": 4,
+      "element": "Geo",
+      "weaponType": "Bow",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "healer"
+      ],
+      "roleSummary": "Mono Geo DEF and Geo DMG% buffer (plus CRIT DMG at C6 and healing at C4).",
+      "scalingStats": [
+        "ER",
+        "DEF"
+      ],
+      "erRequirement": [
+        180,
+        220
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 6
+      },
+      "talentBook": "Light",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Perpetual Heart",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Elegy for the End"
+        ],
+        "fourStar": [
+          "Favonius Warbow",
+          "Sacrificial Bow"
+        ],
+        "f2p": [
+          "Favonius Warbow"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc The Exile",
+          "4pc Noblesse Oblige",
+          "4pc Husk of Opulent Dreams"
+        ],
+        "sands": [
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "DEF%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "Healing Bonus%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "DEF%"
+        ]
+      },
+      "synergyTags": [
+        "geo_buffer",
+        "def_buffer"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "yun_jin": {
+      "id": "yun_jin",
+      "name": "Yun Jin",
+      "rarity": 4,
+      "element": "Geo",
+      "weaponType": "Polearm",
+      "primaryRole": "buffer",
+      "secondaryRoles": [],
+      "roleSummary": "DEF-scaling Normal Attack DMG buffer for Yoimiya, Wanderer, and Ayato.",
+      "scalingStats": [
+        "DEF",
+        "ER"
+      ],
+      "erRequirement": [
+        170,
+        210
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 9
+      },
+      "talentBook": "Diligence",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Riftborn Regalia",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Engulfing Lightning"
+        ],
+        "fourStar": [
+          "Favonius Lance",
+          "Footprint of the Rainbow"
+        ],
+        "f2p": [
+          "Favonius Lance",
+          "Footprint of the Rainbow"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Husk of Opulent Dreams",
+          "2pc Husk + 2pc Emblem"
+        ],
+        "sands": [
+          "DEF%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "DEF%"
+        ],
+        "circlet": [
+          "DEF%",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "DEF%",
+          "CRIT Rate%"
+        ]
+      },
+      "synergyTags": [
+        "na_buffer"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
     }
   }
 }

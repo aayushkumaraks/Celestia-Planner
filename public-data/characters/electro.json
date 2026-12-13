@@ -592,46 +592,50 @@
       "element": "Electro",
       "weaponType": "Polearm",
       "primaryRole": "on_field_dps",
-      "secondaryRoles": [],
-      "roleSummary": "Electro carry specializing in Lunar-Charged (Electro-Charged) multi-target encounters.",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Nod-Krai Electro Polearm carry who scales with ATK and EM to trigger boosted Lunar-Charged damage.",
       "scalingStats": [
         "ATK",
         "EM"
       ],
       "erRequirement": [
-        110,
-        130
+        120,
+        145
       ],
       "talentPriority": [
-        "skill",
         "burst",
+        "skill",
         "normal"
       ],
       "targetTalents": {
-        "normal": 8,
+        "normal": 6,
         "skill": 9,
-        "burst": 8
+        "burst": 10
       },
-      "talentBook": "Light",
+      "talentBook": "Vagrancy",
       "talentDomainDays": "Wed/Sat",
-      "bossMaterial": "Storm Beads",
+      "bossMaterial": "Fontemer Unihorn",
       "recommendedWeapons": {
         "fiveStar": [
+          "Bloodsoaked Ruins",
           "Staff of the Scarlet Sands",
-          "Staff of Homa"
+          "Skyward Spine"
         ],
         "fourStar": [
+          "Deathmatch",
           "Ballad of the Fjords",
-          "Dragon's Bane"
+          "The Catch"
         ],
         "f2p": [
-          "Kitain Cross Spear",
+          "Prospector’s Shovel",
           "The Catch"
         ]
       },
       "artifacts": {
         "sets": [
-          "4pc Thundering Fury",
+          "4pc Night of the Sky's Unveiling",
           "4pc Gilded Dreams"
         ],
         "sands": [
@@ -639,7 +643,8 @@
           "Elemental Mastery"
         ],
         "goblet": [
-          "Electro DMG Bonus%"
+          "Electro DMG Bonus%",
+          "ATK%"
         ],
         "circlet": [
           "CRIT Rate%",
@@ -648,8 +653,9 @@
         "substats": [
           "CRIT Rate%",
           "CRIT DMG%",
-          "Elemental Mastery",
-          "ATK%"
+          "ATK%",
+          "Energy Recharge%",
+          "Elemental Mastery"
         ]
       },
       "synergyTags": [
@@ -672,17 +678,17 @@
       "weaponType": "Polearm",
       "primaryRole": "off_field_dps",
       "secondaryRoles": [
-        "enabler",
-        "shielder"
+        "shielder",
+        "buffer"
       ],
-      "roleSummary": "Core Lunar-Charged off-field Electro enabler and sustain partner.",
+      "roleSummary": "Nod-Krai Electro automaton sub-DPS & shielder who amplifies team-wide Lunar-Charged damage.",
       "scalingStats": [
         "ATK",
         "EM"
       ],
       "erRequirement": [
-        150,
-        180
+        130,
+        160
       ],
       "talentPriority": [
         "skill",
@@ -694,33 +700,37 @@
         "skill": 9,
         "burst": 8
       },
-      "talentBook": "Light",
-      "talentDomainDays": "Wed/Sat",
-      "bossMaterial": "Storm Beads",
+      "talentBook": "Elysium",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Fontemer Unihorn",
       "recommendedWeapons": {
         "fiveStar": [
-          "Engulfing Lightning",
-          "Staff of the Scarlet Sands"
+          "Fractured Halo",
+          "Staff of the Scarlet Sands",
+          "Staff of Homa"
         ],
         "fourStar": [
-          "Favonius Lance",
-          "Ballad of the Fjords"
+          "Ballad of the Fjords",
+          "Deathmatch",
+          "Missive Windspear"
         ],
         "f2p": [
-          "Favonius Lance",
+          "Prospector’s Shovel",
           "Kitain Cross Spear"
         ]
       },
       "artifacts": {
         "sets": [
-          "4pc Golden Troupe",
-          "4pc Gilded Dreams"
+          "4pc Aubade of Morningstar and Moon",
+          "4pc Gilded Dreams",
+          "4pc Tenacity of the Millelith"
         ],
         "sands": [
           "ATK%",
           "Elemental Mastery"
         ],
         "goblet": [
+          "ATK%",
           "Electro DMG Bonus%"
         ],
         "circlet": [
@@ -728,14 +738,16 @@
           "CRIT DMG%"
         ],
         "substats": [
-          "Energy Recharge%",
           "CRIT Rate%",
           "CRIT DMG%",
-          "Elemental Mastery"
+          "ATK%",
+          "Elemental Mastery",
+          "Energy Recharge%"
         ]
       },
       "synergyTags": [
         "off_field_electro",
+        "shielder",
         "lunar_charged"
       ],
       "keyConstellations": [],
@@ -929,14 +941,14 @@
         "buffer",
         "enabler"
       ],
-      "roleSummary": "Version 7.2 Electro defensive support who provides shields, off-field Electro application, and reaction buffs—ideal partner for Mitya.",
+      "roleSummary": "Snezhnayan ATK-scaling Electro shielder and Stellar-Conduct buffer—ideal partner for Mitya and Odette.",
       "scalingStats": [
-        "HP",
+        "ATK",
         "ER"
       ],
       "erRequirement": [
-        150,
-        180
+        145,
+        170
       ],
       "talentPriority": [
         "skill",
@@ -953,40 +965,962 @@
       "bossMaterial": "Lightning Prism",
       "recommendedWeapons": {
         "fiveStar": [
-          "Key of Khaj-Nisut"
+          "Summit Shaper",
+          "Skyward Blade"
         ],
         "fourStar": [
           "Favonius Sword",
+          "The Alley Flash",
           "Sacrificial Sword"
         ],
         "f2p": [
-          "Favonius Sword",
-          "Harbinger of Dawn"
+          "Finale of the Deep",
+          "Fleuve Cendre Ferryman"
         ]
       },
       "artifacts": {
         "sets": [
-          "4pc Tenacity of the Millelith",
+          "4pc Heart of the Furnace",
           "4pc Noblesse Oblige"
         ],
         "sands": [
-          "HP%",
+          "ATK%",
           "Energy Recharge%"
         ],
         "goblet": [
-          "HP%"
+          "ATK%"
         ],
         "circlet": [
-          "HP%"
+          "ATK%",
+          "CRIT Rate%"
         ],
         "substats": [
-          "HP%",
-          "Energy Recharge%"
+          "ATK%",
+          "Energy Recharge%",
+          "Flat ATK",
+          "CRIT Rate%"
         ]
       },
       "synergyTags": [
         "shielder",
         "off_field_electro",
+        "stellar_conduct"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "stellar_conduct",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "cyno": {
+      "id": "cyno",
+      "name": "Cyno",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Polearm",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Burst-stance Electro carry specializing in Quickbloom and Aggravate.",
+      "scalingStats": [
+        "EM",
+        "ATK"
+      ],
+      "erRequirement": [
+        120,
+        145
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 10
+      },
+      "talentBook": "Admonition",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Thunderclap Fruitcore",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Staff of the Scarlet Sands",
+          "Staff of Homa",
+          "Primordial Jade Winged-Spear"
+        ],
+        "fourStar": [
+          "Ballad of the Fjords",
+          "Deathmatch",
+          "White Tassel (R5)"
+        ],
+        "f2p": [
+          "White Tassel (R5)",
+          "Kitain Cross Spear"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Thundering Fury",
+          "4pc Gilded Dreams"
+        ],
+        "sands": [
+          "Elemental Mastery",
+          "ATK%"
+        ],
+        "goblet": [
+          "Electro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Elemental Mastery",
+          "Energy Recharge%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "electro_dps",
+        "aggravate_carry"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "aggravate",
+          "file": "teams.json"
+        },
+        {
+          "id": "hyperbloom",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "varesa": {
+      "id": "varesa",
+      "name": "Varesa",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Catalyst",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Natlan Plunge-focused Electro Catalyst carry excelling in Chevreuse Overload and Furina/Xianyun teams.",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        110,
+        130
+      ],
+      "talentPriority": [
+        "normal",
+        "burst",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 10,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Conflict",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Sparkless Statue Core",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Vivid Notions",
+          "Lost Prayer to the Sacred Winds",
+          "Kagura’s Verity"
+        ],
+        "fourStar": [
+          "The Widsith",
+          "Flowing Purity"
+        ],
+        "f2p": [
+          "Flowing Purity"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Long Night's Oath",
+          "4pc Obsidian Codex"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "Electro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "electro_dps",
+        "plunge_carry"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "chevreuse_overload",
+          "file": "teams.json"
+        },
+        {
+          "id": "aggravate",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "ororon": {
+      "id": "ororon",
+      "name": "Ororon",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Bow",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "buffer"
+      ],
+      "roleSummary": "Natlan Electro off-field sub-DPS who triggers Scroll buffs in Electro-Charged and Nightsoul teams.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        140,
+        170
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Kindling",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Mark of the Binding Blessing",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Elegy for the End",
+          "Aqua Simulacra",
+          "Polar Star"
+        ],
+        "fourStar": [
+          "Favonius Warbow",
+          "The Stringless",
+          "Chain Breaker"
+        ],
+        "f2p": [
+          "Favonius Warbow",
+          "Chain Breaker"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Scroll of the Hero of Cinder City",
+          "4pc Emblem of Severed Fate"
+        ],
+        "sands": [
+          "ATK%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Electro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Energy Recharge%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_electro",
+        "dmg_buffer"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "lunar_charged",
+          "file": "teams.json"
+        },
+        {
+          "id": "chevreuse_overload",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "iansan": {
+      "id": "iansan",
+      "name": "Iansan",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Polearm",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "healer"
+      ],
+      "roleSummary": "Natlan ATK-scaling Electro buffer who provides huge flat ATK and Cinder City DMG% bonuses to mobile carries.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        160,
+        190
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Contention",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Ensnaring Gaze",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Symphonist of Scents",
+          "Engulfing Lightning",
+          "Calamity Queller"
+        ],
+        "fourStar": [
+          "Favonius Lance",
+          "Tamayuratei no Ohanashi",
+          "Missive Windspear"
+        ],
+        "f2p": [
+          "Favonius Lance",
+          "Tamayuratei no Ohanashi"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Scroll of the Hero of Cinder City",
+          "4pc Noblesse Oblige"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "ATK%"
+        ],
+        "goblet": [
+          "ATK%"
+        ],
+        "circlet": [
+          "ATK%",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "ATK%",
+          "CRIT Rate%"
+        ]
+      },
+      "synergyTags": [
+        "atk_buffer",
+        "dmg_buffer"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "chevreuse_overload",
+          "file": "teams.json"
+        },
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "lisa": {
+      "id": "lisa",
+      "name": "Lisa",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Catalyst",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "off_field_dps"
+      ],
+      "roleSummary": "A4 DEF-shredding Burst support and Aggravate/Hyperbloom flex.",
+      "scalingStats": [
+        "ATK",
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        180,
+        220
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 8
+      },
+      "talentBook": "Ballad",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Lightning Prism",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Kagura's Verity",
+          "Skyward Atlas"
+        ],
+        "fourStar": [
+          "Favonius Codex",
+          "The Widsith",
+          "Hakushin Ring"
+        ],
+        "f2p": [
+          "Thrilling Tales of Dragon Slayers",
+          "Hakushin Ring"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Noblesse Oblige",
+          "4pc Emblem of Severed Fate",
+          "4pc Thundering Fury"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "ATK%"
+        ],
+        "goblet": [
+          "Electro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "def_shredder",
+        "off_field_electro"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "aggravate",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "razor": {
+      "id": "razor",
+      "name": "Razor",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Claymore",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Physical Claymore carry or C6 Bennett Thundering Furry EM driver.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        110,
+        140
+      ],
+      "talentPriority": [
+        "normal",
+        "burst",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 6,
+        "burst": 8
+      },
+      "talentBook": "Resistance",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Lightning Prism",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Beacon of the Reed Sea",
+          "Wolf's Gravestone",
+          "Song of Broken Pines"
+        ],
+        "fourStar": [
+          "Serpent Spine",
+          "Mailed Flower",
+          "Rainslasher"
+        ],
+        "f2p": [
+          "Prototype Archaic",
+          "Tidal Shadow"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Pale Flame",
+          "4pc Gilded Dreams",
+          "4pc Gladiator's Finale"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Physical DMG Bonus%",
+          "Elemental Mastery"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "Elemental Mastery"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "electro_dps",
+        "physical_dps"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "hyperbloom",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "kujou_sara": {
+      "id": "kujou_sara",
+      "name": "Kujou Sara",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Bow",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "off_field_dps"
+      ],
+      "roleSummary": "Dedicated Electro buffer who grants massive ATK and (at C6) 60% Electro CRIT DMG.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        170,
+        210
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Elegance",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Storm Beads",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Skyward Harp",
+          "Elegy for the End"
+        ],
+        "fourStar": [
+          "Sacrificial Bow",
+          "Fading Twilight",
+          "Favonius Warbow"
+        ],
+        "f2p": [
+          "Fading Twilight",
+          "Favonius Warbow"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Emblem of Severed Fate",
+          "4pc Noblesse Oblige"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "ATK%"
+        ],
+        "goblet": [
+          "Electro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "atk_buffer",
+        "electro_buffer"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "chevreuse_overload",
+          "file": "teams.json"
+        },
+        {
+          "id": "rational",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "dori": {
+      "id": "dori",
+      "name": "Dori",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Claymore",
+      "primaryRole": "healer",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Electro healer and flat-Energy battery for Aggravate/Quickbloom teams.",
+      "scalingStats": [
+        "HP",
+        "ER"
+      ],
+      "erRequirement": [
+        180,
+        220
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 9
+      },
+      "talentBook": "Ingenuity",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Thunderclap Fruitcore",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Skyward Pride"
+        ],
+        "fourStar": [
+          "Favonius Greatsword",
+          "Sacrificial Greatsword"
+        ],
+        "f2p": [
+          "Favonius Greatsword",
+          "Forest Regalia"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Noblesse Oblige",
+          "4pc Thundering Fury",
+          "4pc Song of Days Past"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "HP%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "Healing Bonus%",
+          "HP%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "HP%",
+          "CRIT Rate%"
+        ]
+      },
+      "synergyTags": [
+        "healer",
+        "energy_battery"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "aggravate",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "sethos": {
+      "id": "sethos",
+      "name": "Sethos",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Bow",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "EM-scaling Electro Bow carry who excels in Aggravate with Slingshot.",
+      "scalingStats": [
+        "EM",
+        "ATK"
+      ],
+      "erRequirement": [
+        110,
+        130
+      ],
+      "talentPriority": [
+        "normal",
+        "burst",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 6,
+        "burst": 9
+      },
+      "talentBook": "Praxis",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Cloudseam Scale",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Hunter's Path",
+          "Aqua Simulacra",
+          "The First Great Magic"
+        ],
+        "fourStar": [
+          "Slingshot (R5)",
+          "Scion of the Blazing Sun",
+          "The Stringless"
+        ],
+        "f2p": [
+          "Slingshot (R5)"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Wanderer's Troupe",
+          "4pc Gilded Dreams"
+        ],
+        "sands": [
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Electro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "electro_dps",
+        "aggravate_carry"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "aggravate",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "alyosha": {
+      "id": "alyosha",
+      "name": "Alyosha",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Polearm",
+      "primaryRole": "healer",
+      "secondaryRoles": [
+        "buffer"
+      ],
+      "roleSummary": "Snezhnayan Electro Polearm healer and Stellar-Conduct support.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        160,
+        190
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Order",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Lightning Prism",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Symphonist of Scents",
+          "Engulfing Lightning"
+        ],
+        "fourStar": [
+          "Favonius Lance",
+          "Tamayuratei no Ohanashi"
+        ],
+        "f2p": [
+          "Favonius Lance"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Heart of the Furnace",
+          "4pc Noblesse Oblige"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "ATK%"
+        ],
+        "goblet": [
+          "ATK%"
+        ],
+        "circlet": [
+          "Healing Bonus%",
+          "ATK%",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "ATK%",
+          "CRIT Rate%"
+        ]
+      },
+      "synergyTags": [
+        "healer",
+        "stellar_conduct"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "stellar_conduct",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "danica": {
+      "id": "danica",
+      "name": "Danica",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Claymore",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "shielder",
+        "buffer"
+      ],
+      "roleSummary": "Snezhnayan ATK-scaling Electro Claymore sub-DPS and shielder for Stellar-Conduct teams.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        140,
+        170
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 9
+      },
+      "talentBook": "Justice",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Lightning Prism",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Torrents of Spring",
+          "Wolf's Gravestone",
+          "Beacon of the Reed Sea"
+        ],
+        "fourStar": [
+          "Favonius Greatsword",
+          "Serpent Spine"
+        ],
+        "f2p": [
+          "Favonius Greatsword",
+          "Tidal Shadow"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Heart of the Furnace",
+          "4pc Emblem of Severed Fate"
+        ],
+        "sands": [
+          "ATK%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "ATK%",
+          "Electro DMG Bonus%"
+        ],
+        "circlet": [
+          "ATK%",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "ATK%",
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_electro",
+        "shielder",
         "stellar_conduct"
       ],
       "keyConstellations": [],

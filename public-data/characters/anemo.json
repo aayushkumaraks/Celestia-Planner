@@ -429,6 +429,1100 @@
           "file": "teams.json"
         }
       ]
+    },
+    "venti": {
+      "id": "venti",
+      "name": "Venti",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Bow",
+      "primaryRole": "enabler",
+      "secondaryRoles": [
+        "buffer",
+        "off_field_dps"
+      ],
+      "roleSummary": "Unmatched AoE grouping Anemo support with 15 Energy refund and VV RES shred.",
+      "scalingStats": [
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        160,
+        190
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 9
+      },
+      "talentBook": "Ballad",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Hurricane Seed",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Elegy for the End",
+          "Skyward Harp"
+        ],
+        "fourStar": [
+          "The Stringless",
+          "Favonius Warbow",
+          "Windblume Ode"
+        ],
+        "f2p": [
+          "Favonius Warbow",
+          "Windblume Ode"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Viridescent Venerer"
+        ],
+        "sands": [
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Elemental Mastery",
+          "Anemo DMG Bonus%"
+        ],
+        "circlet": [
+          "Elemental Mastery",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "Elemental Mastery",
+          "CRIT Rate%"
+        ]
+      },
+      "synergyTags": [
+        "vv_shredder",
+        "anemo_cc"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "ayaka_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "xiao": {
+      "id": "xiao",
+      "name": "Xiao",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Polearm",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "High-flying AoE Anemo Plunge hypercarry (FFXX: Furina, Faruzan, Xianyun).",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        110,
+        135
+      ],
+      "talentPriority": [
+        "normal",
+        "burst",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 10,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Prosperity",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Juvenile Jade",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Primordial Jade Winged-Spear",
+          "Staff of Homa",
+          "Calamity Queller"
+        ],
+        "fourStar": [
+          "Deathmatch",
+          "Blackcliff Pole"
+        ],
+        "f2p": [
+          "Missive Windspear",
+          "Favonius Lance"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Long Night's Oath",
+          "4pc Vermillion Hereafter",
+          "4pc Marechaussee Hunter"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "Anemo DMG Bonus%",
+          "ATK%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "anemo_dps",
+        "plunge_carry"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "wanderer": {
+      "id": "wanderer",
+      "name": "Wanderer",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Catalyst",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Hovering Normal/Charged Attack Anemo hypercarry paired with Faruzan.",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        100,
+        120
+      ],
+      "talentPriority": [
+        "normal",
+        "skill",
+        "burst"
+      ],
+      "targetTalents": {
+        "normal": 10,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Praxis",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Perpetual Caliber",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Tulaytullah's Remembrance",
+          "Lost Prayer to the Sacred Winds",
+          "Cashflow Supervision"
+        ],
+        "fourStar": [
+          "The Widsith",
+          "Solar Pearl",
+          "Flowing Purity"
+        ],
+        "f2p": [
+          "Flowing Purity",
+          "Mappa Mare"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Desert Pavilion Chronicle",
+          "4pc Shimenawa's Reminiscence",
+          "4pc Echoes of an Offering"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "Anemo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "anemo_dps"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "faruzan": {
+      "id": "faruzan",
+      "name": "Faruzan",
+      "rarity": 4,
+      "element": "Anemo",
+      "weaponType": "Bow",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "off_field_dps"
+      ],
+      "roleSummary": "Mandatory Anemo hypercarry support providing Anemo RES shred, DMG%, and (at C6) 40% Anemo CRIT DMG.",
+      "scalingStats": [
+        "ER",
+        "ATK"
+      ],
+      "erRequirement": [
+        180,
+        260
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 10
+      },
+      "talentBook": "Admonition",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Light Guiding Tetrahedron",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Elegy for the End",
+          "Skyward Harp"
+        ],
+        "fourStar": [
+          "Favonius Warbow",
+          "Sacrificial Bow"
+        ],
+        "f2p": [
+          "Favonius Warbow"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Tenacity of the Millelith",
+          "4pc Noblesse Oblige",
+          "4pc Emblem of Severed Fate"
+        ],
+        "sands": [
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Anemo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "anemo_buffer",
+        "res_shredder"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "xianyun": {
+      "id": "xianyun",
+      "name": "Xianyun",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Catalyst",
+      "primaryRole": "healer",
+      "secondaryRoles": [
+        "buffer"
+      ],
+      "roleSummary": "Team-wide healer and Plunge Attack enabler who adds flat Plunge DMG scaling with ATK.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        150,
+        190
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 9
+      },
+      "talentBook": "Gold",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Cloudseam Scale",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Crane's Echoing Call",
+          "Skyward Atlas",
+          "Memory of Dust"
+        ],
+        "fourStar": [
+          "Oathsworn Eye",
+          "Favonius Codex",
+          "Flowing Purity"
+        ],
+        "f2p": [
+          "Flowing Purity",
+          "Thrilling Tales of Dragon Slayers"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Viridescent Venerer",
+          "4pc Song of Days Past",
+          "4pc Noblesse Oblige"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "ATK%"
+        ],
+        "goblet": [
+          "ATK%"
+        ],
+        "circlet": [
+          "ATK%",
+          "Healing Bonus%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "ATK%",
+          "Flat ATK"
+        ]
+      },
+      "synergyTags": [
+        "healer",
+        "plunge_buffer",
+        "vv_shredder"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "chasca": {
+      "id": "chasca",
+      "name": "Chasca",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Bow",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Airborne Nightsoul Bow carry firing multi-elemental Converted Shells based on Pyro/Hydro/Electro/Cryo teammates.",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        100,
+        115
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 10,
+        "burst": 8
+      },
+      "talentBook": "Conflict",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Ensnaring Gaze",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Astral Vulture's Crimson Plumage",
+          "The First Great Magic",
+          "Aqua Simulacra"
+        ],
+        "fourStar": [
+          "Chain Breaker",
+          "Song of Stillness",
+          "Scion of the Blazing Sun"
+        ],
+        "f2p": [
+          "Chain Breaker",
+          "Song of Stillness"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Obsidian Codex"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "ATK%"
+        ],
+        "circlet": [
+          "CRIT DMG%",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "CRIT DMG%",
+          "CRIT Rate%",
+          "ATK%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "anemo_dps",
+        "rainbow_carry"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "heizou": {
+      "id": "heizou",
+      "name": "Shikanoin Heizou",
+      "rarity": 4,
+      "element": "Anemo",
+      "weaponType": "Catalyst",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Melee Anemo Catalyst driver with punchy Heartstopper Strike nukes and VV support.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        110,
+        130
+      ],
+      "talentPriority": [
+        "skill",
+        "normal",
+        "burst"
+      ],
+      "targetTalents": {
+        "normal": 8,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Transience",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Runic Fang",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Kagura's Verity",
+          "Lost Prayer to the Sacred Winds",
+          "Skyward Atlas"
+        ],
+        "fourStar": [
+          "The Widsith",
+          "Solar Pearl",
+          "Sacrificial Fragments"
+        ],
+        "f2p": [
+          "Flowing Purity",
+          "Hakushin Ring"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Viridescent Venerer",
+          "4pc Desert Pavilion Chronicle",
+          "2pc Anemo DMG + 2pc ATK%"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Anemo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "anemo_dps",
+        "vv_shredder"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "classic_national",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "sayu": {
+      "id": "sayu",
+      "name": "Sayu",
+      "rarity": 4,
+      "element": "Anemo",
+      "weaponType": "Claymore",
+      "primaryRole": "healer",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Anemo Claymore healer and VV carrier.",
+      "scalingStats": [
+        "EM",
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        180,
+        210
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 8
+      },
+      "talentBook": "Light",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Marionette Core",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Skyward Pride",
+          "Wolf's Gravestone"
+        ],
+        "fourStar": [
+          "Favonius Greatsword",
+          "Makhaira Aquamarine",
+          "Katsuragikiri Nagamasa"
+        ],
+        "f2p": [
+          "Favonius Greatsword",
+          "Forest Regalia"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Viridescent Venerer"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Elemental Mastery",
+          "ATK%"
+        ],
+        "circlet": [
+          "Healing Bonus%",
+          "Elemental Mastery"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "Elemental Mastery",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "healer",
+        "vv_shredder"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "lan_yan": {
+      "id": "lan_yan",
+      "name": "Lan Yan",
+      "rarity": 4,
+      "element": "Anemo",
+      "weaponType": "Catalyst",
+      "primaryRole": "shielder",
+      "secondaryRoles": [
+        "buffer"
+      ],
+      "roleSummary": "ATK-scaling Anemo Catalyst shielder who consolidates VV RES shred and TTDS buffing.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        130,
+        160
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 6
+      },
+      "talentBook": "Diligence",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Cloudseam Scale",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Starcaller’s Watch",
+          "Skyward Atlas"
+        ],
+        "fourStar": [
+          "Sacrificial Fragments",
+          "Favonius Codex"
+        ],
+        "f2p": [
+          "Thrilling Tales of Dragon Slayers",
+          "Hakushin Ring"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Viridescent Venerer"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "circlet": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "substats": [
+          "ATK%",
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "shielder",
+        "vv_shredder"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "ifa": {
+      "id": "ifa",
+      "name": "Ifa",
+      "rarity": 4,
+      "element": "Anemo",
+      "weaponType": "Catalyst",
+      "primaryRole": "healer",
+      "secondaryRoles": [
+        "enabler",
+        "buffer"
+      ],
+      "roleSummary": "Natlan Anemo Catalyst driver & healer who buffs Swirl and Electro-Charged/Lunar-Charged.",
+      "scalingStats": [
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        140,
+        170
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Conflict",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Sparkless Statue Core",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Sunny Morning Sleep-In",
+          "A Thousand Floating Dreams"
+        ],
+        "fourStar": [
+          "Sacrificial Fragments",
+          "Wandering Evenstar",
+          "Hakushin Ring"
+        ],
+        "f2p": [
+          "Hakushin Ring",
+          "Mappa Mare"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Viridescent Venerer",
+          "4pc Scroll of the Hero of Cinder City"
+        ],
+        "sands": [
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Elemental Mastery"
+        ],
+        "circlet": [
+          "Elemental Mastery"
+        ],
+        "substats": [
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "healer",
+        "vv_shredder",
+        "swirl_driver"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "lunar_charged",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "mizuki": {
+      "id": "mizuki",
+      "name": "Yumemizuki Mizuki",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Catalyst",
+      "primaryRole": "enabler",
+      "secondaryRoles": [
+        "healer"
+      ],
+      "roleSummary": "Inazuma EM-scaling Anemo Catalyst Swirl driver & healer for off-field elemental teams.",
+      "scalingStats": [
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        140,
+        170
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Transience",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Talisman of the Enigmatic Land",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Sunny Morning Sleep-In",
+          "A Thousand Floating Dreams"
+        ],
+        "fourStar": [
+          "Sacrificial Fragments",
+          "Wandering Evenstar",
+          "Fruit of Fulfillment"
+        ],
+        "f2p": [
+          "Hakushin Ring",
+          "Mappa Mare"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Viridescent Venerer"
+        ],
+        "sands": [
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Elemental Mastery"
+        ],
+        "circlet": [
+          "Elemental Mastery"
+        ],
+        "substats": [
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "vv_shredder",
+        "healer",
+        "swirl_driver"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "lunar_charged",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "varka": {
+      "id": "varka",
+      "name": "Varka",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Claymore",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Grand Master of the Knights of Favonius; frontline Anemo Claymore carry.",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        110,
+        135
+      ],
+      "talentPriority": [
+        "normal",
+        "skill",
+        "burst"
+      ],
+      "targetTalents": {
+        "normal": 10,
+        "skill": 9,
+        "burst": 9
+      },
+      "talentBook": "Freedom",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Hurricane Seed",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "A Day Carved From Rising Winds",
+          "Wolf's Gravestone",
+          "Beacon of the Reed Sea"
+        ],
+        "fourStar": [
+          "Serpent Spine",
+          "Tidal Shadow"
+        ],
+        "f2p": [
+          "Tidal Shadow",
+          "Prototype Archaic"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Desert Pavilion Chronicle",
+          "4pc Marechaussee Hunter",
+          "4pc Viridescent Venerer"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "Anemo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "anemo_dps"
+      ],
+      "keyConstellations": [],
+      "bestTeams": []
+    },
+    "jahoda": {
+      "id": "jahoda",
+      "name": "Jahoda",
+      "rarity": 4,
+      "element": "Anemo",
+      "weaponType": "Bow",
+      "primaryRole": "enabler",
+      "secondaryRoles": [
+        "buffer"
+      ],
+      "roleSummary": "Nod-Krai Anemo Bow support providing VV shred, grouping, and EM utility.",
+      "scalingStats": [
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        160,
+        190
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Vagrancy",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Hurricane Seed",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Elegy for the End"
+        ],
+        "fourStar": [
+          "Favonius Warbow",
+          "Sacrificial Bow",
+          "The Stringless"
+        ],
+        "f2p": [
+          "Favonius Warbow"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Viridescent Venerer"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Elemental Mastery"
+        ],
+        "circlet": [
+          "Elemental Mastery",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "Elemental Mastery",
+          "CRIT Rate%"
+        ]
+      },
+      "synergyTags": [
+        "vv_shredder",
+        "anemo_cc"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "lunar_charged",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "vesna": {
+      "id": "vesna",
+      "name": "Vesna",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Catalyst",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Snezhnayan Anemo Catalyst carry built around Stellar Swirl reactions.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        115,
+        140
+      ],
+      "talentPriority": [
+        "skill",
+        "normal",
+        "burst"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 10,
+        "burst": 9
+      },
+      "talentBook": "Freedom",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Hurricane Seed",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Sunny Morning Sleep-In",
+          "Lost Prayer to the Sacred Winds",
+          "Kagura's Verity"
+        ],
+        "fourStar": [
+          "The Widsith",
+          "Sacrificial Fragments"
+        ],
+        "f2p": [
+          "Flowing Purity",
+          "Mappa Mare"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Viridescent Venerer",
+          "4pc Desert Pavilion Chronicle"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Anemo DMG Bonus%",
+          "Elemental Mastery"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Elemental Mastery",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "anemo_dps",
+        "vv_shredder"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "stellar_conduct",
+          "file": "teams.json"
+        }
+      ]
     }
   }
 }
