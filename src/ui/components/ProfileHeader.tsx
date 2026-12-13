@@ -41,7 +41,7 @@ export function ProfileHeader({
           <div>
             <div className="flex items-center gap-2">
               <h1 className="gs-display text-sm font-bold text-[#f5efe2]">
-                Adventurer Handbook
+                Celestia Planner
               </h1>
               <span className="rounded-full border border-[#d3bc8e]/45 bg-[#1e2230]/70 px-2 py-0.5 text-[10px] font-semibold text-[#f4d68c]">
                 {sourceLabel}

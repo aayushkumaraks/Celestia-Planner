@@ -86,7 +86,7 @@ export function SyncModal({ isOpen, playerData, onClose, onDataImported }: SyncM
             <ol className="mt-1.5 list-inside list-decimal space-y-1 text-[11px] text-[#4b5367]">
               <li>Open HoYoLAB Battle Chronicle and log in to your HoYoverse account.</li>
               <li>
-                Click the floating <strong className="text-[#8a5b11]">✦ Sync to GenshinHelper</strong>{' '}
+                Click the floating <strong className="text-[#8a5b11]">✦ Sync to Celestia Planner</strong>{' '}
                 button in the bottom-right corner.
               </li>
               <li>Your roster updates locally—no password is ever requested.</li>

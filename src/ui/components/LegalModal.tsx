@@ -41,7 +41,7 @@ export function LegalModal({ isOpen, onClose, onClearAllData }: LegalModalProps)
           <div className="rounded-xl border border-[#c9b58c] bg-[#fffaf0] p-3">
             <h3 className="font-bold text-[#8a5b11]">Non-Affiliation Disclaimer</h3>
             <p className="mt-1">
-              GenshinHelper is an unofficial, fan-made utility and is{' '}
+              Celestia Planner is an unofficial, fan-made utility and is{' '}
               <strong>not affiliated with, endorsed by, or sponsored by HoYoverse / Cognosphere Pte. Ltd.</strong>{' '}
               &ldquo;Genshin Impact&rdquo; and all related character and item names are trademarks of
               their respective owners.
@@ -52,7 +52,7 @@ export function LegalModal({ isOpen, onClose, onClearAllData }: LegalModalProps)
             <h3 className="font-bold text-[#8a5b11]">Privacy & Local-Only Data</h3>
             <ul className="mt-1 list-inside list-disc space-y-1">
               <li>
-                <strong>Zero Credentials:</strong> GenshinHelper never asks for or stores your
+                <strong>Zero Credentials:</strong> Celestia Planner never asks for or stores your
                 HoYoverse password or cookies.
               </li>
               <li>

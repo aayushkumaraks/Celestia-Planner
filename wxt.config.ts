@@ -13,7 +13,7 @@ export default defineConfig({
     },
   }),
   manifest: {
-    name: 'GenshinHelper — Roster & Level-Up Planner',
+    name: 'Celestia Planner — Roster & Team Builder for Genshin Impact',
     description:
       'Analyze your HoYoLAB Genshin Impact roster, discover character roles & optimal teams, and get a resin-efficient level-up plan.',
     permissions: ['storage', 'sidePanel', 'activeTab'],
@@ -22,7 +22,7 @@ export default defineConfig({
       'https://raw.githubusercontent.com/*',
     ],
     action: {
-      default_title: 'Open GenshinHelper',
+      default_title: 'Open Celestia Planner',
     },
     side_panel: {
       default_path: 'sidepanel.html',

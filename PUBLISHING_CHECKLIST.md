@@ -1,6 +1,6 @@
-# Publishing Checklist — GenshinHelper
+# Publishing Checklist — Celestia Planner
 
-Before submitting **GenshinHelper** to the Chrome Web Store, Microsoft Edge Add-ons, or Firefox Add-ons:
+Before submitting **Celestia Planner** to the Chrome Web Store, Microsoft Edge Add-ons, or Firefox Add-ons:
 
 ## 1. Assets & Branding (Required by Chrome Web Store)
 - [ ] Add extension icons in `public/icon/` (`16.png`, `32.png`, `48.png`, `128.png`) and reference them in `wxt.config.ts` (`icons: { 16: ..., 32: ..., 48: ..., 128: ... }`). Ensure the icon is original (do **not** use copyrighted HoYoverse assets).
@@ -15,14 +15,14 @@ Before submitting **GenshinHelper** to the Chrome Web Store, Microsoft Edge Add-
 
 ## 3. Permission Justifications (Copy-Paste Ready for Store Review)
 - `storage`: Stores the user's synced character roster, downloaded `genshin-db` character guides, 24-hour sync cooldown timestamp, and commission checklist locally in `chrome.storage.local`.
-- `sidePanel`: Displays the GenshinHelper Adventurer Handbook in Chrome's Side Panel alongside HoYoLAB.
+- `sidePanel`: Displays the Celestia Planner Adventurer Handbook in Chrome's Side Panel alongside HoYoLAB.
 - `activeTab`: Allows opening the full-tab dashboard view and interacting with the active HoYoLAB tab when requested.
 - `https://*.hoyolab.com/*`: Passively captures the user's already-loaded Battle Chronicle character roster when they click Sync on HoYoLAB.
 - `https://raw.githubusercontent.com/*`: Downloads public, open-source character metadata from `theBowja/genshin-db` when the user clicks Download/Update Knowledge Base.
 
 ## 4. Store Listing Disclaimer
 Include this in your store description:
-> *GenshinHelper is an unofficial, fan-made tool and is not affiliated with, endorsed by, or sponsored by HoYoverse / Cognosphere Pte. Ltd.*
+> *Celestia Planner is an unofficial, fan-made tool and is not affiliated with, endorsed by, or sponsored by HoYoverse / Cognosphere Pte. Ltd.*
 
 ## 5. Build the Submission Zip
 Run:

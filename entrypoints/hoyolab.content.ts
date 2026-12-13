@@ -52,9 +52,9 @@ function updatePillLabel(btn: HTMLButtonElement) {
   btn.style.opacity = '1';
   btn.style.cursor = 'pointer';
   if (captured.avatars?.length) {
-    btn.textContent = `✦ Sync ${captured.avatars.length} Chars to GenshinHelper`;
+    btn.textContent = `✦ Sync ${captured.avatars.length} Chars to Celestia Planner`;
   } else {
-    btn.textContent = '✦ Sync to GenshinHelper';
+    btn.textContent = '✦ Sync to Celestia Planner';
   }
 }
 
@@ -180,7 +180,7 @@ function injectSyncButton() {
       if (msg.includes('Extension context invalidated') || msg.includes('context invalidated')) {
         btn.textContent = '⟳ Extension reloaded — refresh page';
       } else {
-        console.error('[GenshinHelper] Sync error:', err);
+        console.error('[Celestia Planner] Sync error:', err);
         btn.textContent = '⚠ Sync error — check console';
       }
     } finally {
