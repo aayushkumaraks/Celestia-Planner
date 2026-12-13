@@ -12,8 +12,8 @@ export default defineConfig({
       },
     },
   }),
-  manifest: {
-    name: 'Celestia Planner — Roster & Team Builder for Genshin Impact',
+  manifest: ({ browser }) => ({
+    name: 'Celestia Planner — Genshin Team Builder',
     description:
       'Analyze your HoYoLAB Genshin Impact roster, discover character roles & optimal teams, and get a resin-efficient level-up plan.',
     icons: {
@@ -22,7 +22,7 @@ export default defineConfig({
       48: 'icon/48.png',
       128: 'icon/128.png',
     },
-    permissions: ['storage', 'sidePanel'],
+    permissions: browser === 'firefox' ? ['storage'] : ['storage', 'sidePanel'],
     host_permissions: [
       'https://*.hoyolab.com/*',
       'https://raw.githubusercontent.com/*',
@@ -33,5 +33,17 @@ export default defineConfig({
     side_panel: {
       default_path: 'sidepanel.html',
     },
-  },
+    ...(browser === 'firefox'
+      ? {
+          browser_specific_settings: {
+            gecko: {
+              id: 'celestia-planner@aayushkumaraks.github.io',
+              data_collection_permissions: {
+                required: ['none'],
+              },
+            },
+          },
+        }
+      : {}),
+  }),
 });
