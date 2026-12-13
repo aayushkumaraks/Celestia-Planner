@@ -11,7 +11,7 @@
 - **Zero-Credential HoYoLAB Sync:** Passively captures your Battle Chronicle roster and equipped gear directly from your already-logged-in `hoyolab.com` tab—no passwords or cookies collected, and zero extra background API calls to HoYoVerse.
 - **GOOD JSON Import (Optional):** Import exports from Genshin Optimizer or Inventory Kamera to include unequipped weapons and artifacts in your bag.
 - **Character Archive & Roles:** Filter owned characters by Vision or role (`Main DPS`, `Sub-DPS`, `Buffer`, `Healer`, `Shielder`, `Enabler`), view build readiness scores, equipped artifacts, recommended weapons/sets, and talent priorities.
-- **On-Demand Knowledge Base (`genshin-db`):** Download character metadata, talent books, domain schedules, and boss materials directly from `theBowja/genshin-db` on GitHub. Shows an **Update Knowledge Base** notification badge (`!`) only when new synced roster data is detected.
+- **GitHub-Powered Knowledge Base:** Fetches sharded party configs, artifact/constellation guides (`public-data/`), and official `theBowja/genshin-db` character, talent, and constellation details directly from GitHub—so meta updates roll out without waiting for browser store reviews. Shows an **Update Knowledge Base** notification badge (`!`) when new synced roster data is detected.
 - **Party Setup & Unlock Targets:** Generates 4-character parties from your owned roster (or **"Build Around a Companion"**), plus **Other Best Parties to Unlock** when you already own 3 of 4 members.
 - **Level-Up Commissions:** Prioritizes upgrades by resin efficiency (Weapon Level → Character Ascension → Artifacts) with Original Resin estimates and expandable current-progress tracking.
 - **Local-Only Storage:** All data stays on your device in `chrome.storage.local` with a one-click **Reset** option in **Legal & Privacy**.
@@ -55,21 +55,25 @@ npm run zip
 
 ```
 ├── entrypoints/
-│   ├── background.ts                  # Service worker, storage sync & 24h cooldown enforcement
+│   ├── background.ts                  # Service worker & local storage sync
 │   ├── hoyolab-interceptor.content.ts # MAIN-world passive Battle Chronicle capture
 │   ├── hoyolab.content.ts             # Isolated content script & floating Sync pill
 │   ├── sidepanel/                     # Side Panel entrypoint
 │   └── dashboard/                     # Full-tab Dashboard entrypoint
+├── public-data/                       # Sharded, interlinked GitHub meta feed
+│   ├── index.json                     # Manifest & character-to-team index
+│   ├── teams.json                     # Party archetypes (BiS + F2P alternatives)
+│   └── characters/                    # Per-element artifact & constellation configs
 ├── src/
-│   ├── data/                          # Curated character guides & team archetypes
+│   ├── data/                          # Runtime registries populated from GitHub
 │   ├── engine/                        # Normalizer, team recommender & level-up planner
-│   ├── services/                      # On-demand GitHub genshin-db downloader
+│   ├── services/                      # Sharded GitHub meta & genshin-db downloader
 │   ├── storage/                       # chrome.storage.local persistence & sync fingerprints
 │   ├── types/                         # TypeScript definitions
 │   └── ui/                            # React components & Genshin-inspired theme
 ├── tests/                             # Vitest unit tests
-├── PRIVACY_POLICY.md                  # Store-ready privacy policy
-└── PUBLISHING_CHECKLIST.md            # Pre-publish checklist & permission justifications
+├── CONTRIBUTING.md                    # Contributor guidelines
+└── PRIVACY_POLICY.md                  # Store-ready privacy policy
 ```
 
 ---
@@ -78,4 +82,3 @@ npm run zip
 
 - [Contributing Guide](CONTRIBUTING.md)
 - [Privacy Policy](PRIVACY_POLICY.md)
-- [Publishing Checklist](PUBLISHING_CHECKLIST.md)

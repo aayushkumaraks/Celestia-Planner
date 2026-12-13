@@ -14,7 +14,9 @@ Celestia Planner is an unofficial, fan-made browser extension for Genshin Impact
 - **No Developer Servers or Analytics:** Celestia Planner does not operate any backend server, telemetry, crash reporting, or third-party analytics. Your data is never transmitted to the developer or sold to third parties.
 
 ## 3. External Network Requests
-- **GitHub Raw CDN (`raw.githubusercontent.com`):** Only when you explicitly click **Download Knowledge Base** or **Update Knowledge Base**, the extension fetches public character/talent JSON files from `https://raw.githubusercontent.com/theBowja/genshin-db`.
+- **GitHub Raw CDN (`raw.githubusercontent.com`):**
+  - The extension fetches public, static JSON party and build metadata (`public-data/index.json`, `public-data/teams.json`, and `public-data/characters/<element>.json`) from `https://raw.githubusercontent.com/aayushkumaraks/Celestia-Planner` (auto-refreshed up to once every 12 hours or on demand).
+  - When you click **Download Knowledge** or **Update Knowledge Base**, the extension also fetches public character, talent, and constellation JSON files from `https://raw.githubusercontent.com/theBowja/genshin-db`.
 - **HoYoLAB:** Celestia Planner does not make background API requests to HoYoLAB.
 
 ## 4. Data Deletion
