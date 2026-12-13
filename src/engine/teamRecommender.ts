@@ -8,6 +8,8 @@ export interface RecommendedSlot {
   character: OwnedCharacter;
   knowledge?: CharacterKnowledge;
   fitReason: string;
+  slotTier: 'BiS' | 'Alt';
+  bisHint?: string;
 }
 
 export interface RecommendedTeam {
@@ -134,11 +136,20 @@ export function recommendTeams(
       }
 
       usedIds.add(bestChar.id);
+      const bisLimit = slot.bisCount ?? 1;
+      const bisList = (slot.preferredIds ?? []).slice(0, bisLimit);
+      const isBis = bisList.length === 0 || bisList.includes(bestChar.id);
+      const bisNames = bisList
+        .map((id) => findCharacterKnowledge(id)?.name ?? id)
+        .join(' / ');
+
       assignedSlots[slotIdx] = {
         slotLabel: slot.label,
         character: bestChar,
         knowledge: bestKnow,
         fitReason: bestKnow?.roleSummary ?? `${bestChar.element} unit`,
+        slotTier: isBis ? 'BiS' : 'Alt',
+        bisHint: isBis || !bisNames ? undefined : `BiS: ${bisNames}`,
       };
     }
 

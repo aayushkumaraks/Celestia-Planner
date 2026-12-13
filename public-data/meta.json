@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updatedAt": "2026-12-13",
   "characters": {
     "bennett": {
@@ -3003,6 +3003,527 @@
         "off_field_electro",
         "aggravate_core"
       ]
+    },
+    "mitya": {
+      "id": "mitya",
+      "name": "Mitya",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Catalyst",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Version 7.2 Electro Catalyst carry built around Stellar-Conduct (converted Superconduct) and Elemental Mastery scaling.",
+      "scalingStats": [
+        "EM",
+        "ATK"
+      ],
+      "erRequirement": [
+        120,
+        140
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 8,
+        "skill": 9,
+        "burst": 9
+      },
+      "talentBook": "Order",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Stellar Core",
+      "keyConstellations": [],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Starsealed Edict",
+          "A Thousand Floating Dreams",
+          "Kagura’s Verity"
+        ],
+        "fourStar": [
+          "The Widsith",
+          "Sacrificial Fragments",
+          "Wandering Evenstar"
+        ],
+        "f2p": [
+          "Mappa Mare",
+          "Hakushin Ring"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Gilded Dreams",
+          "4pc Thundering Fury"
+        ],
+        "sands": [
+          "Elemental Mastery",
+          "ATK%"
+        ],
+        "goblet": [
+          "Electro DMG Bonus%",
+          "Elemental Mastery"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Elemental Mastery"
+        ],
+        "substats": [
+          "Elemental Mastery",
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "electro_dps",
+        "stellar_conduct"
+      ]
+    },
+    "valeriy": {
+      "id": "valeriy",
+      "name": "Valeriy",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Sword",
+      "primaryRole": "shielder",
+      "secondaryRoles": [
+        "buffer",
+        "enabler"
+      ],
+      "roleSummary": "Version 7.2 Electro defensive support who provides shields, off-field Electro application, and reaction buffs—ideal partner for Mitya.",
+      "scalingStats": [
+        "HP",
+        "ER"
+      ],
+      "erRequirement": [
+        150,
+        180
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Justice",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Lightning Prism",
+      "keyConstellations": [],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Key of Khaj-Nisut"
+        ],
+        "fourStar": [
+          "Favonius Sword",
+          "Sacrificial Sword"
+        ],
+        "f2p": [
+          "Favonius Sword",
+          "Harbinger of Dawn"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Tenacity of the Millelith",
+          "4pc Noblesse Oblige"
+        ],
+        "sands": [
+          "HP%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "HP%"
+        ],
+        "substats": [
+          "HP%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "shielder",
+        "off_field_electro",
+        "stellar_conduct"
+      ]
+    },
+    "linnea": {
+      "id": "linnea",
+      "name": "Linnea",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Bow",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "off_field_dps"
+      ],
+      "roleSummary": "Version 7.2 Geo Bow support specializing in Geo & Lunar-Crystallize team amplification.",
+      "scalingStats": [
+        "DEF",
+        "ER"
+      ],
+      "erRequirement": [
+        150,
+        180
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Prosperity",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Basalt Pillar",
+      "keyConstellations": [],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Elegy for the End",
+          "Aqua Simulacra"
+        ],
+        "fourStar": [
+          "Favonius Warbow",
+          "Sacrificial Bow"
+        ],
+        "f2p": [
+          "Favonius Warbow"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Scroll of the Hero of Cinder City",
+          "4pc Noblesse Oblige"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "DEF%"
+        ],
+        "goblet": [
+          "Geo DMG Bonus%",
+          "DEF%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "DEF%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "DEF%",
+          "CRIT Rate%"
+        ]
+      },
+      "synergyTags": [
+        "geo_core",
+        "lunar_crystallize",
+        "dmg_buffer"
+      ]
+    },
+    "charlotte": {
+      "id": "charlotte",
+      "name": "Charlotte",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Catalyst",
+      "primaryRole": "healer",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Team-wide Burst healer and Cryo enabler—great 4-star partner for Furina and Melt/Stellar-Conduct teams.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        180,
+        220
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 8
+      },
+      "talentBook": "Justice",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Tourbillon Device",
+      "keyConstellations": [],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Skyward Atlas"
+        ],
+        "fourStar": [
+          "Favonius Codex",
+          "Oathsworn Eye"
+        ],
+        "f2p": [
+          "Thrilling Tales of Dragon Slayers",
+          "Prototype Amber"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Noblesse Oblige",
+          "4pc Song of Days Past"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "ATK%"
+        ],
+        "goblet": [
+          "ATK%"
+        ],
+        "circlet": [
+          "Healing Bonus%",
+          "ATK%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "team_healer",
+        "off_field_cryo",
+        "stellar_conduct"
+      ]
+    },
+    "kaeya": {
+      "id": "kaeya",
+      "name": "Kaeya",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Sword",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Accessible F2P off-field Cryo applier for Melt, Freeze, and Stellar-Conduct teams.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        160,
+        190
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 8
+      },
+      "talentBook": "Ballad",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Hoarfrost Core",
+      "keyConstellations": [],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Mistsplitter Reforged",
+          "Skyward Blade"
+        ],
+        "fourStar": [
+          "Favonius Sword",
+          "Amenoma Kageuchi"
+        ],
+        "f2p": [
+          "Amenoma Kageuchi",
+          "Favonius Sword"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Emblem of Severed Fate",
+          "4pc Noblesse Oblige"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "ATK%"
+        ],
+        "goblet": [
+          "Cryo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_cryo",
+        "cryo_battery"
+      ]
+    },
+    "kachina": {
+      "id": "kachina",
+      "name": "Kachina",
+      "rarity": 4,
+      "element": "Geo",
+      "weaponType": "Polearm",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "off_field_dps"
+      ],
+      "roleSummary": "Free Natlan Geo support who holds 4pc Scroll of the Hero of Cinder City for an easy 40% Elemental DMG Bonus—budget alternative to Xilonen.",
+      "scalingStats": [
+        "DEF",
+        "ER"
+      ],
+      "erRequirement": [
+        130,
+        160
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 6
+      },
+      "talentBook": "Conflict",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Overripe Flamegranate",
+      "keyConstellations": [],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Engulfing Lightning"
+        ],
+        "fourStar": [
+          "Favonius Lance",
+          "Footprint of the Rainbow"
+        ],
+        "f2p": [
+          "Footprint of the Rainbow",
+          "Favonius Lance"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Scroll of the Hero of Cinder City"
+        ],
+        "sands": [
+          "DEF%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Geo DMG Bonus%",
+          "DEF%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "DEF%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "DEF%"
+        ]
+      },
+      "synergyTags": [
+        "cinder_city",
+        "geo_core",
+        "natlan_core"
+      ]
+    },
+    "lynette": {
+      "id": "lynette",
+      "name": "Lynette",
+      "rarity": 4,
+      "element": "Anemo",
+      "weaponType": "Sword",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "off_field_dps"
+      ],
+      "roleSummary": "Free Anemo Viridescent Venerer RES shredder and ATK% buffer—solid budget alternative to Kazuha/Sucrose.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        170,
+        200
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 8
+      },
+      "talentBook": "Order",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Artificed Spare Clockwork Component — Coppelius",
+      "keyConstellations": [],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Freedom-Sworn"
+        ],
+        "fourStar": [
+          "Favonius Sword",
+          "Sacrificial Sword",
+          "Fleuve Cendre Ferryman"
+        ],
+        "f2p": [
+          "Favonius Sword",
+          "Amenoma Kageuchi"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Viridescent Venerer"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "ATK%"
+        ],
+        "goblet": [
+          "Anemo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "vv_shred",
+        "atk_buffer"
+      ]
     }
   },
   "archetypes": [
@@ -3347,10 +3868,10 @@
     },
     {
       "id": "mavuika_melt",
-      "name": "Pyro Melt Carry (Citlali)",
-      "reactionFocus": "Melt",
+      "name": "Mavuika Melt / Vape Carry",
+      "reactionFocus": "Melt / Vaporize",
       "difficulty": "Intermediate",
-      "description": "High-multiplier Melt composition leveraging Citlali’s Cryo application, shield, and Pyro RES shred.",
+      "description": "High-multiplier Pyro carry team. BiS uses Citlali + Xilonen + Bennett, with Rosaria/Kaeya/Furina and Kachina/Sucrose/Kazuha as strong alternatives.",
       "metaTierScore": 96,
       "slots": [
         {
@@ -3361,30 +3882,40 @@
           "preferredIds": [
             "mavuika",
             "arlecchino",
-            "gaming"
+            "gaming",
+            "hu_tao"
           ],
+          "bisCount": 1,
           "allowedElements": [
             "Pyro"
           ]
         },
         {
-          "label": "Cryo Melt Enabler",
+          "label": "Melt / Vape Enabler",
           "requiredRoles": [
             "shielder",
             "off_field_dps",
-            "enabler"
+            "enabler",
+            "healer"
           ],
           "preferredIds": [
             "citlali",
+            "furina",
             "rosaria",
-            "layla"
+            "kaeya",
+            "layla",
+            "charlotte",
+            "xingqiu",
+            "yelan"
           ],
+          "bisCount": 1,
           "allowedElements": [
-            "Cryo"
+            "Cryo",
+            "Hydro"
           ]
         },
         {
-          "label": "RES Shredder / Buffer",
+          "label": "RES Shredder / Cinder City",
           "requiredRoles": [
             "buffer",
             "healer"
@@ -3392,8 +3923,12 @@
           "preferredIds": [
             "xilonen",
             "kazuha",
-            "sucrose"
+            "sucrose",
+            "kachina",
+            "lynette",
+            "jean"
           ],
+          "bisCount": 1,
           "allowedElements": [
             "Geo",
             "Anemo"
@@ -3403,14 +3938,16 @@
           "label": "ATK Buffer & Healer",
           "requiredRoles": [
             "buffer",
-            "healer"
+            "healer",
+            "shielder"
           ],
           "preferredIds": [
-            "bennett"
+            "bennett",
+            "chevreuse",
+            "zhongli",
+            "yaoyao"
           ],
-          "allowedElements": [
-            "Pyro"
-          ]
+          "bisCount": 1
         }
       ]
     },
@@ -3630,7 +4167,7 @@
       "name": "Lunar-Crystallize (Zibai Carry)",
       "reactionFocus": "Lunar-Crystallize",
       "difficulty": "Intermediate",
-      "description": "Top-tier Geo/Hydro reaction team pairing Zibai’s high DEF-scaling AoE damage with Columbina’s Lunar-Crystallize enabling.",
+      "description": "Top-tier Geo/Hydro reaction team pairing Zibai’s DEF-scaling AoE damage with Columbina and Linnea/Xilonen.",
       "metaTierScore": 98,
       "slots": [
         {
@@ -3641,6 +4178,7 @@
           "preferredIds": [
             "zibai"
           ],
+          "bisCount": 1,
           "allowedElements": [
             "Geo"
           ]
@@ -3655,8 +4193,10 @@
           "preferredIds": [
             "columbina",
             "furina",
-            "yelan"
+            "yelan",
+            "xingqiu"
           ],
+          "bisCount": 1,
           "allowedElements": [
             "Hydro"
           ]
@@ -3669,9 +4209,12 @@
             "healer"
           ],
           "preferredIds": [
+            "linnea",
             "xilonen",
+            "kachina",
             "zhongli"
           ],
+          "bisCount": 2,
           "allowedElements": [
             "Geo"
           ]
@@ -3685,11 +4228,13 @@
             "off_field_dps"
           ],
           "preferredIds": [
+            "xilonen",
             "bennett",
             "furina",
-            "fischl",
-            "zhongli"
-          ]
+            "zhongli",
+            "fischl"
+          ],
+          "bisCount": 1
         }
       ]
     },
@@ -3911,10 +4456,97 @@
           "preferredIds": [
             "citlali",
             "rosaria",
-            "layla"
+            "layla",
+            "charlotte",
+            "kaeya"
           ],
+          "bisCount": 1,
           "allowedElements": [
             "Cryo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stellar_conduct",
+      "name": "Stellar-Conduct (Mitya Core)",
+      "reactionFocus": "Stellar-Conduct (Cryo + Electro)",
+      "difficulty": "Intermediate",
+      "description": "Version 7.2 reaction powerhouse. Mitya converts Superconduct into high-damage Stellar-Conduct bursts alongside Valeriy and off-field Cryo.",
+      "metaTierScore": 97,
+      "slots": [
+        {
+          "label": "On-Field Electro Carry",
+          "requiredRoles": [
+            "on_field_dps"
+          ],
+          "preferredIds": [
+            "mitya",
+            "clorinde",
+            "raiden_shogun"
+          ],
+          "bisCount": 1,
+          "allowedElements": [
+            "Electro"
+          ]
+        },
+        {
+          "label": "Electro Shield / Sub-DPS",
+          "requiredRoles": [
+            "shielder",
+            "off_field_dps",
+            "buffer",
+            "enabler"
+          ],
+          "preferredIds": [
+            "valeriy",
+            "yae_miko",
+            "fischl",
+            "ineffa",
+            "beidou"
+          ],
+          "bisCount": 1,
+          "allowedElements": [
+            "Electro"
+          ]
+        },
+        {
+          "label": "Off-Field Cryo Enabler",
+          "requiredRoles": [
+            "enabler",
+            "off_field_dps",
+            "healer",
+            "shielder"
+          ],
+          "preferredIds": [
+            "citlali",
+            "charlotte",
+            "rosaria",
+            "kaeya",
+            "layla"
+          ],
+          "bisCount": 1,
+          "allowedElements": [
+            "Cryo"
+          ]
+        },
+        {
+          "label": "EM / RES Shred Buffer",
+          "requiredRoles": [
+            "buffer",
+            "healer"
+          ],
+          "preferredIds": [
+            "sucrose",
+            "kazuha",
+            "xilonen",
+            "jean",
+            "lynette"
+          ],
+          "bisCount": 1,
+          "allowedElements": [
+            "Anemo",
+            "Geo"
           ]
         }
       ]

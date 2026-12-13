@@ -89,9 +89,21 @@ export function TeamRecommenderView({
                     onClick={() => onSelectCharacter(slot.character)}
                     className={`flex flex-col items-start rounded-xl border bg-[#fcf9f2] p-3 text-left transition hover:border-[#b89554] hover:bg-white cursor-pointer ${elStyle.border}`}
                   >
-                    <span className="text-[11px] font-medium text-[#5c6478] line-clamp-1">
-                      {slot.slotLabel}
-                    </span>
+                    <div className="flex w-full items-center justify-between gap-1">
+                      <span className="text-[11px] font-medium text-[#5c6478] line-clamp-1">
+                        {slot.slotLabel}
+                      </span>
+                      <span
+                        className={`shrink-0 rounded px-1.5 py-0.5 text-[10px] font-bold ${
+                          slot.slotTier === 'BiS'
+                            ? 'bg-[#c78b2a]/15 text-[#8a5b11]'
+                            : 'bg-[#368ce2]/15 text-[#2264a8]'
+                        }`}
+                        title={slot.bisHint ?? 'Meta Best-in-Slot'}
+                      >
+                        {slot.slotTier}
+                      </span>
+                    </div>
                     <div className="mt-1 flex items-center gap-1.5">
                       <span className="text-xs" aria-hidden="true">
                         {elStyle.icon}
@@ -110,6 +122,11 @@ export function TeamRecommenderView({
                         </span>
                       )}
                     </div>
+                    {slot.bisHint && (
+                      <div className="mt-1 truncate text-[10px] font-medium text-[#646c80]">
+                        {slot.bisHint}
+                      </div>
+                    )}
                   </button>
                 );
               })}

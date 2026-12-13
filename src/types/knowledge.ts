@@ -78,8 +78,10 @@ export interface ArchetypeSlot {
   requiredRoles: CharacterRole[];
   allowedElements?: ElementType[];
   preferredTags?: string[];
-  /** Specific character IDs that anchor this slot, if any */
+  /** Specific character IDs ordered from Meta BiS to Alternatives */
   preferredIds?: string[];
+  /** Number of leading preferredIds considered Meta Best-in-Slot (default 1) */
+  bisCount?: number;
 }
 
 export interface TeamArchetype {
