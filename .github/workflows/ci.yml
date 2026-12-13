@@ -23,15 +23,20 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Validate public-data/meta.json
+      - name: Validate public-data sharded JSON files
         run: |
           node -e "
             const fs = require('node:fs');
-            const meta = JSON.parse(fs.readFileSync('public-data/meta.json', 'utf8'));
-            if (!Array.isArray(meta.archetypes) || meta.archetypes.length === 0) throw new Error('Missing archetypes');
-            if (!meta.artifactConfigs || Object.keys(meta.artifactConfigs).length === 0) throw new Error('Missing artifactConfigs');
-            if (!meta.constellationConfigs) throw new Error('Missing constellationConfigs');
-            console.log('Validated meta.json:', meta.archetypes.length, 'archetypes,', Object.keys(meta.artifactConfigs).length, 'characters');
+            const index = JSON.parse(fs.readFileSync('public-data/index.json', 'utf8'));
+            const teams = JSON.parse(fs.readFileSync('public-data/' + index.teamFile, 'utf8'));
+            if (!Array.isArray(teams.archetypes) || teams.archetypes.length === 0) throw new Error('Missing archetypes');
+            let charCount = 0;
+            for (const relPath of Object.values(index.elementFiles)) {
+              const elData = JSON.parse(fs.readFileSync('public-data/' + relPath, 'utf8'));
+              charCount += Object.keys(elData.characters || {}).length;
+            }
+            if (charCount === 0) throw new Error('No characters found in element files');
+            console.log('Validated public-data:', teams.archetypes.length, 'archetypes,', charCount, 'characters across', Object.keys(index.elementFiles).length, 'files');
           "
 
       - name: TypeScript typecheck

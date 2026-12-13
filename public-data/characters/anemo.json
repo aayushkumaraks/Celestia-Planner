@@ -1,0 +1,434 @@
+{
+  "element": "Anemo",
+  "teamFile": "teams.json",
+  "characters": {
+    "sucrose": {
+      "id": "sucrose",
+      "name": "Sucrose",
+      "rarity": 4,
+      "element": "Anemo",
+      "weaponType": "Catalyst",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Anemo grouper, Viridescent Venerer RES shredder, and team-wide Elemental Mastery sharer. Great on-field reaction driver.",
+      "scalingStats": [
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        140,
+        170
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 6
+      },
+      "talentBook": "Freedom",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Hurricane Seed",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "A Thousand Floating Dreams"
+        ],
+        "fourStar": [
+          "Sacrificial Fragments",
+          "Wandering Evenstar",
+          "Favonius Codex"
+        ],
+        "f2p": [
+          "Thrilling Tales of Dragon Slayers",
+          "Magic Guide"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Viridescent Venerer"
+        ],
+        "sands": [
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Elemental Mastery"
+        ],
+        "circlet": [
+          "Elemental Mastery"
+        ],
+        "substats": [
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "vv_shred",
+        "em_buffer",
+        "grouper",
+        "anemo_driver"
+      ],
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Grants an extra Skill charge for better grouping and Energy.",
+          "impact": "high"
+        },
+        {
+          "level": 6,
+          "summary": "Grants 20% Elemental DMG Bonus to the absorbed element.",
+          "impact": "moderate"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "neuvillette_hyper",
+          "file": "teams.json"
+        },
+        {
+          "id": "stellar_conduct",
+          "file": "teams.json"
+        },
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "lunar_charged",
+          "file": "teams.json"
+        },
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        },
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        },
+        {
+          "id": "aggravate",
+          "file": "teams.json"
+        },
+        {
+          "id": "classic_national",
+          "file": "teams.json"
+        },
+        {
+          "id": "ayaka_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "kazuha": {
+      "id": "kazuha",
+      "name": "Kaedehara Kazuha",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Sword",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Top-tier crowd control, Viridescent Venerer RES shredder, and Elemental DMG% buffer.",
+      "scalingStats": [
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        160,
+        180
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Diligence",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Marionette Core",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Freedom-Sworn"
+        ],
+        "fourStar": [
+          "Favonius Sword",
+          "Xiphos Moonlight",
+          "Sacrificial Sword"
+        ],
+        "f2p": [
+          "Iron Sting",
+          "Favonius Sword"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Viridescent Venerer"
+        ],
+        "sands": [
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Elemental Mastery"
+        ],
+        "circlet": [
+          "Elemental Mastery"
+        ],
+        "substats": [
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "vv_shred",
+        "dmg_buffer",
+        "grouper"
+      ],
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Grants +200 Elemental Mastery to Kazuha and the active character inside his Burst.",
+          "impact": "high"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "neuvillette_hyper",
+          "file": "teams.json"
+        },
+        {
+          "id": "stellar_conduct",
+          "file": "teams.json"
+        },
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "lunar_charged",
+          "file": "teams.json"
+        },
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        },
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        },
+        {
+          "id": "aggravate",
+          "file": "teams.json"
+        },
+        {
+          "id": "classic_national",
+          "file": "teams.json"
+        },
+        {
+          "id": "ayaka_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "jean": {
+      "id": "jean",
+      "name": "Jean",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Sword",
+      "primaryRole": "healer",
+      "secondaryRoles": [
+        "buffer"
+      ],
+      "roleSummary": "Instant team-wide Burst healer and Viridescent Venerer holder — one of Furina’s best partners.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        160,
+        200
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 8
+      },
+      "talentBook": "Resistance",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Hurricane Seed",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Skyward Blade"
+        ],
+        "fourStar": [
+          "Favonius Sword",
+          "Amenoma Kageuchi"
+        ],
+        "f2p": [
+          "Amenoma Kageuchi",
+          "Favonius Sword"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Viridescent Venerer"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "ATK%"
+        ],
+        "goblet": [
+          "ATK%"
+        ],
+        "circlet": [
+          "Healing Bonus%",
+          "ATK%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "vv_shred",
+        "healer",
+        "team_healer"
+      ],
+      "keyConstellations": [
+        {
+          "level": 4,
+          "summary": "Shreds Anemo RES by 40% inside her Burst.",
+          "impact": "high"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "neuvillette_hyper",
+          "file": "teams.json"
+        },
+        {
+          "id": "stellar_conduct",
+          "file": "teams.json"
+        },
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "lunar_charged",
+          "file": "teams.json"
+        },
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        },
+        {
+          "id": "aggravate",
+          "file": "teams.json"
+        },
+        {
+          "id": "ayaka_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "lynette": {
+      "id": "lynette",
+      "name": "Lynette",
+      "rarity": 4,
+      "element": "Anemo",
+      "weaponType": "Sword",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "off_field_dps"
+      ],
+      "roleSummary": "Free Anemo Viridescent Venerer RES shredder and ATK% buffer—solid budget alternative to Kazuha/Sucrose.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        170,
+        200
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 8
+      },
+      "talentBook": "Order",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Artificed Spare Clockwork Component — Coppelius",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Freedom-Sworn"
+        ],
+        "fourStar": [
+          "Favonius Sword",
+          "Sacrificial Sword",
+          "Fleuve Cendre Ferryman"
+        ],
+        "f2p": [
+          "Favonius Sword",
+          "Amenoma Kageuchi"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Viridescent Venerer"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "ATK%"
+        ],
+        "goblet": [
+          "Anemo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "vv_shred",
+        "atk_buffer"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "stellar_conduct",
+          "file": "teams.json"
+        },
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        }
+      ]
+    }
+  }
+}

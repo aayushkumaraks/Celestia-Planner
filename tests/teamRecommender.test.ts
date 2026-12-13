@@ -4,17 +4,22 @@ import { registerDynamicArchetypes } from '../src/data/archetypes';
 import { registerDynamicKnowledge } from '../src/data/characters';
 import { createDemoPlayerData } from '../src/engine/normalizer';
 import { recommendPotentialTeams, recommendTeams } from '../src/engine/teamRecommender';
-import {
-  mergeMetaFeedToKnowledge,
-  type RemoteMetaFeed,
-} from '../src/services/knowledgeDownloader';
+import type { RemoteElementFile, RemoteMetaIndex } from '../src/services/knowledgeDownloader';
+import type { TeamArchetype } from '../src/types/knowledge';
 
 beforeAll(() => {
-  const meta = JSON.parse(
-    fs.readFileSync('public-data/meta.json', 'utf8'),
-  ) as RemoteMetaFeed;
-  registerDynamicKnowledge(mergeMetaFeedToKnowledge(meta));
-  registerDynamicArchetypes(meta.archetypes);
+  const index = JSON.parse(fs.readFileSync('public-data/index.json', 'utf8')) as RemoteMetaIndex;
+  const teams = JSON.parse(
+    fs.readFileSync(`public-data/${index.teamFile}`, 'utf8'),
+  ) as { archetypes: TeamArchetype[] };
+  registerDynamicArchetypes(teams.archetypes);
+
+  for (const relPath of Object.values(index.elementFiles)) {
+    const elFile = JSON.parse(
+      fs.readFileSync(`public-data/${relPath}`, 'utf8'),
+    ) as RemoteElementFile;
+    registerDynamicKnowledge(elFile.characters);
+  }
 });
 
 describe('teamRecommender', () => {

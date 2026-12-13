@@ -1,0 +1,462 @@
+{
+  "element": "Geo",
+  "teamFile": "teams.json",
+  "characters": {
+    "zhongli": {
+      "id": "zhongli",
+      "name": "Zhongli",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Polearm",
+      "primaryRole": "shielder",
+      "secondaryRoles": [
+        "buffer"
+      ],
+      "roleSummary": "Strongest shield in the game with universal 20% Elemental & Physical RES shred.",
+      "scalingStats": [
+        "HP"
+      ],
+      "erRequirement": [
+        100,
+        120
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 6
+      },
+      "talentBook": "Gold",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Basalt Pillar",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Staff of Homa"
+        ],
+        "fourStar": [
+          "Favonius Lance"
+        ],
+        "f2p": [
+          "Black Tassel"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Tenacity of the Millelith",
+          "4pc Archaic Petra"
+        ],
+        "sands": [
+          "HP%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "HP%"
+        ],
+        "substats": [
+          "HP%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "shielder",
+        "res_shred",
+        "geo_core"
+      ],
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Burst refreshes his shield automatically.",
+          "impact": "moderate"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "neuvillette_hyper",
+          "file": "teams.json"
+        },
+        {
+          "id": "lunar_crystallize",
+          "file": "teams.json"
+        },
+        {
+          "id": "lunar_bloom",
+          "file": "teams.json"
+        },
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "hyperbloom",
+          "file": "teams.json"
+        },
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        },
+        {
+          "id": "aggravate",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "xilonen": {
+      "id": "xilonen",
+      "name": "Xilonen",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Sword",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "healer"
+      ],
+      "roleSummary": "Premier Geo support who shreds Pyro/Hydro/Electro/Cryo/Geo RES, heals the active character, and holds Cinder City for 40% DMG Bonus.",
+      "scalingStats": [
+        "DEF",
+        "ER"
+      ],
+      "erRequirement": [
+        140,
+        170
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Kindling",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Gold-Inscribed Secret Source Core",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Peak Patrol Song"
+        ],
+        "fourStar": [
+          "Favonius Sword",
+          "Flute of Ezpitzal"
+        ],
+        "f2p": [
+          "Flute of Ezpitzal",
+          "Favonius Sword"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Scroll of the Hero of Cinder City"
+        ],
+        "sands": [
+          "DEF%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "DEF%"
+        ],
+        "circlet": [
+          "Healing Bonus%",
+          "DEF%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "DEF%"
+        ]
+      },
+      "synergyTags": [
+        "res_shred",
+        "dmg_buffer",
+        "healer",
+        "cinder_city"
+      ],
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Massive element-specific buffs (ATK%, HP%, CRIT DMG, Geo DMG, or Energy).",
+          "impact": "game_changing"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "neuvillette_hyper",
+          "file": "teams.json"
+        },
+        {
+          "id": "lunar_crystallize",
+          "file": "teams.json"
+        },
+        {
+          "id": "stellar_conduct",
+          "file": "teams.json"
+        },
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        },
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        },
+        {
+          "id": "aggravate",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "zibai": {
+      "id": "zibai",
+      "name": "Zibai",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Sword",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Top-tier Geo carry built around Lunar-Crystallize reactions with strong DEF scaling and high AoE damage.",
+      "scalingStats": [
+        "DEF"
+      ],
+      "erRequirement": [
+        110,
+        130
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 8,
+        "skill": 9,
+        "burst": 9
+      },
+      "talentBook": "Prosperity",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Basalt Pillar",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Uraku Misugiri",
+          "Peak Patrol Song"
+        ],
+        "fourStar": [
+          "Flute of Ezpitzal",
+          "Cinnabar Spindle"
+        ],
+        "f2p": [
+          "Flute of Ezpitzal",
+          "Harbinger of Dawn"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Husk of Opulent Dreams",
+          "4pc Marechaussee Hunter"
+        ],
+        "sands": [
+          "DEF%"
+        ],
+        "goblet": [
+          "Geo DMG Bonus%",
+          "DEF%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "DEF%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "geo_dps",
+        "lunar_crystallize"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "lunar_crystallize",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "linnea": {
+      "id": "linnea",
+      "name": "Linnea",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Bow",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "off_field_dps"
+      ],
+      "roleSummary": "Version 7.2 Geo Bow support specializing in Geo & Lunar-Crystallize team amplification.",
+      "scalingStats": [
+        "DEF",
+        "ER"
+      ],
+      "erRequirement": [
+        150,
+        180
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Prosperity",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Basalt Pillar",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Elegy for the End",
+          "Aqua Simulacra"
+        ],
+        "fourStar": [
+          "Favonius Warbow",
+          "Sacrificial Bow"
+        ],
+        "f2p": [
+          "Favonius Warbow"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Scroll of the Hero of Cinder City",
+          "4pc Noblesse Oblige"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "DEF%"
+        ],
+        "goblet": [
+          "Geo DMG Bonus%",
+          "DEF%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "DEF%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "DEF%",
+          "CRIT Rate%"
+        ]
+      },
+      "synergyTags": [
+        "geo_core",
+        "lunar_crystallize",
+        "dmg_buffer"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "lunar_crystallize",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "kachina": {
+      "id": "kachina",
+      "name": "Kachina",
+      "rarity": 4,
+      "element": "Geo",
+      "weaponType": "Polearm",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "off_field_dps"
+      ],
+      "roleSummary": "Free Natlan Geo support who holds 4pc Scroll of the Hero of Cinder City for an easy 40% Elemental DMG Bonus—budget alternative to Xilonen.",
+      "scalingStats": [
+        "DEF",
+        "ER"
+      ],
+      "erRequirement": [
+        130,
+        160
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 6
+      },
+      "talentBook": "Conflict",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Overripe Flamegranate",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Engulfing Lightning"
+        ],
+        "fourStar": [
+          "Favonius Lance",
+          "Footprint of the Rainbow"
+        ],
+        "f2p": [
+          "Footprint of the Rainbow",
+          "Favonius Lance"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Scroll of the Hero of Cinder City"
+        ],
+        "sands": [
+          "DEF%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Geo DMG Bonus%",
+          "DEF%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "DEF%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "DEF%"
+        ]
+      },
+      "synergyTags": [
+        "cinder_city",
+        "geo_core",
+        "natlan_core"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "lunar_crystallize",
+          "file": "teams.json"
+        },
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        }
+      ]
+    }
+  }
+}

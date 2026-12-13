@@ -81,7 +81,8 @@ export function RosterView({
     if (!canUpdateKnowledge || batchProgress) return;
     setBatchProgress('Fetching latest meta teams...');
 
-    const remoteMeta = await downloadRemoteMetaFeed();
+    const ownedElements = Array.from(new Set(characters.map((c) => c.element)));
+    const remoteMeta = await downloadRemoteMetaFeed(ownedElements);
     const downloadedMap: Record<
       string,
       Awaited<ReturnType<typeof downloadCharacterKnowledgeFromGitHub>>

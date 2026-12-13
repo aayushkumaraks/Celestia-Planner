@@ -1,0 +1,686 @@
+{
+  "element": "Pyro",
+  "teamFile": "teams.json",
+  "characters": {
+    "bennett": {
+      "id": "bennett",
+      "name": "Bennett",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Sword",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "healer"
+      ],
+      "roleSummary": "Premier ATK buffer and healer. His Burst creates an Inspiration Field that massively boosts active character ATK and heals.",
+      "scalingStats": [
+        "ER",
+        "HP"
+      ],
+      "erRequirement": [
+        200,
+        240
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 9
+      },
+      "talentBook": "Resistance",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Everflame Seed",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Mistsplitter Reforged",
+          "Aquila Favonia",
+          "Skyward Blade"
+        ],
+        "fourStar": [
+          "The Alley Flash",
+          "Sapwood Blade",
+          "Favonius Sword"
+        ],
+        "f2p": [
+          "Sapwood Blade",
+          "Prototype Rancour"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Noblesse Oblige",
+          "4pc Instructor"
+        ],
+        "sands": [
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "Healing Bonus%",
+          "HP%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "HP%"
+        ]
+      },
+      "synergyTags": [
+        "atk_buffer",
+        "healer",
+        "pyro_battery",
+        "national_core"
+      ],
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Removes the HP threshold on his ATK buff and adds 20% Base ATK.",
+          "impact": "game_changing"
+        },
+        {
+          "level": 5,
+          "summary": "+3 Burst talent levels, directly increasing his ATK buff.",
+          "impact": "high"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "lunar_crystallize",
+          "file": "teams.json"
+        },
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "rational",
+          "file": "teams.json"
+        },
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        },
+        {
+          "id": "chevreuse_overload",
+          "file": "teams.json"
+        },
+        {
+          "id": "classic_national",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "xiangling": {
+      "id": "xiangling",
+      "name": "Xiangling",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Polearm",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Top-tier off-field Pyro DPS. Pyronado snapshots ATK buffs and has no ICD, making it ideal for Vaporize and Melt.",
+      "scalingStats": [
+        "ATK",
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        180,
+        220
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 9
+      },
+      "talentBook": "Diligence",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Everflame Seed",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Engulfing Lightning",
+          "Staff of the Scarlet Sands",
+          "Staff of Homa"
+        ],
+        "fourStar": [
+          "The Catch",
+          "Dragon's Bane",
+          "Favonius Lance"
+        ],
+        "f2p": [
+          "The Catch"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Emblem of Severed Fate",
+          "4pc Crimson Witch of Flames"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "Elemental Mastery",
+          "ATK%"
+        ],
+        "goblet": [
+          "Pyro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "off_field_pyro",
+        "vaporize_dps",
+        "national_core",
+        "snapshooter"
+      ],
+      "keyConstellations": [
+        {
+          "level": 4,
+          "summary": "Increases Pyronado duration by 40% (massive DPS increase).",
+          "impact": "game_changing"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "neuvillette_hyper",
+          "file": "teams.json"
+        },
+        {
+          "id": "rational",
+          "file": "teams.json"
+        },
+        {
+          "id": "chevreuse_overload",
+          "file": "teams.json"
+        },
+        {
+          "id": "classic_national",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "chevreuse": {
+      "id": "chevreuse",
+      "name": "Chevreuse",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Polearm",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "healer"
+      ],
+      "roleSummary": "Dedicated Overload buffer who shreds 40% Pyro & Electro RES and grants up to 40% ATK when the team is strictly Pyro + Electro.",
+      "scalingStats": [
+        "HP"
+      ],
+      "erRequirement": [
+        120,
+        150
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 6
+      },
+      "talentBook": "Order",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Fontemer Unihorn",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Staff of Homa"
+        ],
+        "fourStar": [
+          "Dialogues of the Desert Sages",
+          "Rightful Reward",
+          "Favonius Lance"
+        ],
+        "f2p": [
+          "Black Tassel",
+          "Rightful Reward"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Song of Days Past",
+          "4pc Noblesse Oblige"
+        ],
+        "sands": [
+          "HP%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "HP%",
+          "Healing Bonus%"
+        ],
+        "substats": [
+          "HP%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "overload_core",
+        "healer",
+        "atk_buffer",
+        "res_shred"
+      ],
+      "keyConstellations": [
+        {
+          "level": 6,
+          "summary": "Grants up to 60% Pyro & Electro DMG Bonus after healing.",
+          "impact": "game_changing"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "chevreuse_overload",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "gaming": {
+      "id": "gaming",
+      "name": "Gaming",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Claymore",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "High-ceiling 4-star Pyro Plunge DPS who excels in Vaporize and Melt teams.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        130,
+        160
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Prosperity",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Emperor’s Resolution",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Beacon of the Reed Sea",
+          "Wolf’s Gravestone"
+        ],
+        "fourStar": [
+          "Serpent Spine",
+          "Rainslasher",
+          "Tidal Shadow"
+        ],
+        "f2p": [
+          "Tidal Shadow",
+          "Rainslasher"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Marechaussee Hunter",
+          "4pc Crimson Witch of Flames"
+        ],
+        "sands": [
+          "Elemental Mastery",
+          "ATK%"
+        ],
+        "goblet": [
+          "Pyro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "pyro_dps",
+        "plunge_dps",
+        "vaporize_dps"
+      ],
+      "keyConstellations": [
+        {
+          "level": 6,
+          "summary": "Increases Skill Plunge CRIT Rate by 20%, CRIT DMG by 40%, and AoE.",
+          "impact": "game_changing"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "arlecchino": {
+      "id": "arlecchino",
+      "name": "Arlecchino",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Polearm",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Front-loaded Pyro Normal Attack hypercarry powered by Bond of Life. Cannot be healed by teammates in combat—prefers shields or Bennett.",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        100,
+        120
+      ],
+      "talentPriority": [
+        "normal",
+        "skill",
+        "burst"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 6,
+        "burst": 6
+      },
+      "talentBook": "Order",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Fragment of a Golden Melody",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Crimson Moon’s Semblance",
+          "Staff of Homa",
+          "Primordial Jade Winged-Spear"
+        ],
+        "fourStar": [
+          "Deathmatch",
+          "Ballad of the Fjords"
+        ],
+        "f2p": [
+          "White Tassel (R5)"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Fragment of Harmonic Whimsy",
+          "4pc Gladiator’s Finale"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Pyro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "pyro_dps",
+        "vaporize_dps",
+        "overload_core",
+        "hypercarry"
+      ],
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Boosts Masque of the Red Death DMG by 100% and adds interruption resistance.",
+          "impact": "game_changing"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        },
+        {
+          "id": "chevreuse_overload",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "mavuika": {
+      "id": "mavuika",
+      "name": "Mavuika",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Claymore",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [
+        "off_field_dps",
+        "buffer"
+      ],
+      "roleSummary": "Explosive Pyro Archon who functions as both a Melt/Vaporize hypercarry and an off-field Pyro sub-DPS + Cinder City buffer.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        100,
+        100
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 9
+      },
+      "talentBook": "Contention",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Gold-Inscribed Secret Source Core",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "A Thousand Blazing Suns",
+          "Beacon of the Reed Sea"
+        ],
+        "fourStar": [
+          "Serpent Spine",
+          "Mailed Flower",
+          "Earth Shaker"
+        ],
+        "f2p": [
+          "Tidal Shadow",
+          "Earth Shaker"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Obsidian Codex",
+          "4pc Scroll of the Hero of Cinder City (Support)"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Pyro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "pyro_dps",
+        "off_field_pyro",
+        "natlan_core"
+      ],
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Increases Base ATK, shreds DEF by 20% off-field, and boosts on-field DMG.",
+          "impact": "game_changing"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        },
+        {
+          "id": "chevreuse_overload",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "hu_tao": {
+      "id": "hu_tao",
+      "name": "Hu Tao",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Polearm",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Classic single-target Vaporize Pyro hypercarry who converts Max HP into massive ATK.",
+      "scalingStats": [
+        "HP",
+        "EM"
+      ],
+      "erRequirement": [
+        100,
+        120
+      ],
+      "talentPriority": [
+        "normal",
+        "skill",
+        "burst"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Diligence",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Juvenile Jade",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Staff of Homa",
+          "Staff of the Scarlet Sands"
+        ],
+        "fourStar": [
+          "Dragon's Bane",
+          "Ballad of the Fjords",
+          "Deathmatch"
+        ],
+        "f2p": [
+          "Dragon's Bane",
+          "White Tassel"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Crimson Witch of Flames",
+          "4pc Marechaussee Hunter (with Furina)"
+        ],
+        "sands": [
+          "Elemental Mastery",
+          "HP%"
+        ],
+        "goblet": [
+          "Pyro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Elemental Mastery",
+          "HP%"
+        ]
+      },
+      "synergyTags": [
+        "pyro_dps",
+        "vaporize_dps",
+        "hypercarry"
+      ],
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Removes stamina cost on Charged Attacks during Skill.",
+          "impact": "game_changing"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        }
+      ]
+    }
+  }
+}

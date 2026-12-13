@@ -1,0 +1,738 @@
+{
+  "element": "Hydro",
+  "teamFile": "teams.json",
+  "characters": {
+    "xingqiu": {
+      "id": "xingqiu",
+      "name": "Xingqiu",
+      "rarity": 4,
+      "element": "Hydro",
+      "weaponType": "Sword",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "enabler",
+        "shielder"
+      ],
+      "roleSummary": "Backbone off-field Hydro applier with damage reduction, interruption resistance, and strong single-target Burst damage.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        180,
+        220
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Gold",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Cleansing Heart",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Primordial Jade Cutter",
+          "Mistsplitter Reforged"
+        ],
+        "fourStar": [
+          "Sacrificial Sword",
+          "Favonius Sword",
+          "Fleuve Cendre Ferryman"
+        ],
+        "f2p": [
+          "Fleuve Cendre Ferryman",
+          "Amenoma Kageuchi"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Emblem of Severed Fate",
+          "2pc Noblesse + 2pc Heart of Depth"
+        ],
+        "sands": [
+          "ATK%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Hydro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_hydro",
+        "national_core",
+        "hyperbloom_driver",
+        "interruption_res"
+      ],
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Extends Burst duration by 3s and shreds Hydro RES by 15%.",
+          "impact": "high"
+        },
+        {
+          "level": 6,
+          "summary": "Significantly boosts Burst damage and refunds Energy.",
+          "impact": "game_changing"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "lunar_crystallize",
+          "file": "teams.json"
+        },
+        {
+          "id": "lunar_bloom",
+          "file": "teams.json"
+        },
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "hyperbloom",
+          "file": "teams.json"
+        },
+        {
+          "id": "lunar_charged",
+          "file": "teams.json"
+        },
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        },
+        {
+          "id": "rational",
+          "file": "teams.json"
+        },
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        },
+        {
+          "id": "classic_national",
+          "file": "teams.json"
+        },
+        {
+          "id": "ayaka_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "furina": {
+      "id": "furina",
+      "name": "Furina",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Sword",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "off_field_dps"
+      ],
+      "roleSummary": "Universal DMG% buffer and strong off-field Hydro sub-DPS. Pair with a team-wide healer to stack Fanfare rapidly.",
+      "scalingStats": [
+        "HP",
+        "ER"
+      ],
+      "erRequirement": [
+        160,
+        200
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 9
+      },
+      "talentBook": "Justice",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Water That Failed To Transcend",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Splendor of Tranquil Waters",
+          "Primordial Jade Cutter"
+        ],
+        "fourStar": [
+          "Fleuve Cendre Ferryman",
+          "Festering Desire",
+          "Favonius Sword"
+        ],
+        "f2p": [
+          "Fleuve Cendre Ferryman"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Golden Troupe"
+        ],
+        "sands": [
+          "HP%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "HP%",
+          "Hydro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "HP%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_hydro",
+        "dmg_buffer",
+        "needs_healer"
+      ],
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Grants immediate Fanfare stacks and raises the cap.",
+          "impact": "high"
+        },
+        {
+          "level": 2,
+          "summary": "Triples Fanfare gain rate and boosts Furina’s max HP.",
+          "impact": "game_changing"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "neuvillette_hyper",
+          "file": "teams.json"
+        },
+        {
+          "id": "lunar_crystallize",
+          "file": "teams.json"
+        },
+        {
+          "id": "lunar_bloom",
+          "file": "teams.json"
+        },
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "hyperbloom",
+          "file": "teams.json"
+        },
+        {
+          "id": "lunar_charged",
+          "file": "teams.json"
+        },
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        },
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        },
+        {
+          "id": "ayaka_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "neuvillette": {
+      "id": "neuvillette",
+      "name": "Neuvillette",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Catalyst",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Premier Hydro Charged Attack hypercarry with huge AoE, self-healing, and flexible team building.",
+      "scalingStats": [
+        "HP"
+      ],
+      "erRequirement": [
+        110,
+        130
+      ],
+      "talentPriority": [
+        "normal",
+        "burst",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 6,
+        "burst": 8
+      },
+      "talentBook": "Equity",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Fontemer Unihorn",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Tome of the Eternal Flow",
+          "Jadefall’s Splendor"
+        ],
+        "fourStar": [
+          "Sacrificial Jade",
+          "Prototype Amber",
+          "The Widsith"
+        ],
+        "f2p": [
+          "Prototype Amber"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Marechaussee Hunter"
+        ],
+        "sands": [
+          "HP%"
+        ],
+        "goblet": [
+          "Hydro DMG Bonus%",
+          "HP%"
+        ],
+        "circlet": [
+          "CRIT DMG%",
+          "CRIT Rate%",
+          "HP%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "HP%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "hydro_dps",
+        "hypercarry"
+      ],
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Grants full interruption resistance during Charged Attack and 1 free Draconic stack (ideal with Furina).",
+          "impact": "game_changing"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "neuvillette_hyper",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "yelan": {
+      "id": "yelan",
+      "name": "Yelan",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Bow",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "buffer",
+        "enabler"
+      ],
+      "roleSummary": "High-damage off-field Hydro sub-DPS who ramps active character DMG% up to 50%. Pairs amazingly with Xingqiu or Pyro carries.",
+      "scalingStats": [
+        "HP",
+        "ER"
+      ],
+      "erRequirement": [
+        170,
+        210
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Prosperity",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Runic Fang",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Aqua Simulacra",
+          "Elegy for the End"
+        ],
+        "fourStar": [
+          "Favonius Warbow",
+          "Sacrificial Bow"
+        ],
+        "f2p": [
+          "Favonius Warbow",
+          "Slingshot"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Emblem of Severed Fate"
+        ],
+        "sands": [
+          "HP%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Hydro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "HP%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_hydro",
+        "dmg_buffer",
+        "vaporize_enabler"
+      ],
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Grants a second Skill charge, drastically lowering ER needs.",
+          "impact": "game_changing"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "neuvillette_hyper",
+          "file": "teams.json"
+        },
+        {
+          "id": "lunar_crystallize",
+          "file": "teams.json"
+        },
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "hyperbloom",
+          "file": "teams.json"
+        },
+        {
+          "id": "lunar_charged",
+          "file": "teams.json"
+        },
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        },
+        {
+          "id": "rational",
+          "file": "teams.json"
+        },
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        },
+        {
+          "id": "classic_national",
+          "file": "teams.json"
+        },
+        {
+          "id": "ayaka_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "kokomi": {
+      "id": "kokomi",
+      "name": "Sangonomiya Kokomi",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Catalyst",
+      "primaryRole": "healer",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Top-tier off-field Hydro applier and comfort healer for Freeze, Nilou Bloom, and Mono Hydro.",
+      "scalingStats": [
+        "HP",
+        "ER"
+      ],
+      "erRequirement": [
+        150,
+        180
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Transience",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Dew of Repudiation",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Everlasting Moonglow"
+        ],
+        "fourStar": [
+          "Prototype Amber",
+          "Sacrificial Fragments"
+        ],
+        "f2p": [
+          "Thrilling Tales of Dragon Slayers",
+          "Prototype Amber"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Tenacity of the Millelith",
+          "4pc Ocean-Hued Clam"
+        ],
+        "sands": [
+          "HP%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "Healing Bonus%"
+        ],
+        "substats": [
+          "HP%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_hydro",
+        "healer",
+        "freeze_core"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "lunar_bloom",
+          "file": "teams.json"
+        },
+        {
+          "id": "hyperbloom",
+          "file": "teams.json"
+        },
+        {
+          "id": "lunar_charged",
+          "file": "teams.json"
+        },
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        },
+        {
+          "id": "ayaka_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "columbina": {
+      "id": "columbina",
+      "name": "Columbina",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Catalyst",
+      "primaryRole": "enabler",
+      "secondaryRoles": [
+        "buffer",
+        "off_field_dps"
+      ],
+      "roleSummary": "Premier Lunar reaction anchor who enables Lunar-Bloom, Lunar-Charged, and Lunar-Crystallize teams with off-field Hydro and team buffs.",
+      "scalingStats": [
+        "HP",
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        150,
+        180
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 9
+      },
+      "talentBook": "Order",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Fontemer Unihorn",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Splendor of Tranquil Waters",
+          "A Thousand Floating Dreams"
+        ],
+        "fourStar": [
+          "Sacrificial Fragments",
+          "Prototype Amber",
+          "Favonius Codex"
+        ],
+        "f2p": [
+          "Prototype Amber",
+          "Thrilling Tales of Dragon Slayers"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Golden Troupe",
+          "4pc Noblesse Oblige"
+        ],
+        "sands": [
+          "HP%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Hydro DMG Bonus%",
+          "HP%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "HP%",
+          "CRIT Rate%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "off_field_hydro",
+        "lunar_enabler",
+        "dmg_buffer"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "lunar_crystallize",
+          "file": "teams.json"
+        },
+        {
+          "id": "lunar_bloom",
+          "file": "teams.json"
+        },
+        {
+          "id": "lunar_charged",
+          "file": "teams.json"
+        },
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "nilou": {
+      "id": "nilou",
+      "name": "Nilou",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Sword",
+      "primaryRole": "enabler",
+      "secondaryRoles": [
+        "buffer"
+      ],
+      "roleSummary": "Transforms Dendro-Hydro Bloom reactions into Bountiful Cores and supports Lunar-Bloom setups.",
+      "scalingStats": [
+        "HP"
+      ],
+      "erRequirement": [
+        100,
+        120
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 6
+      },
+      "talentBook": "Praxis",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Perpetual Caliber",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Key of Khaj-Nisut"
+        ],
+        "fourStar": [
+          "Dockhand’s Assistant",
+          "Iron Sting"
+        ],
+        "f2p": [
+          "Iron Sting",
+          "Toukabou Shigure"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "2pc Tenacity of the Millelith + 2pc Vourukasha’s Glow"
+        ],
+        "sands": [
+          "HP%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "HP%"
+        ],
+        "substats": [
+          "HP%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "off_field_hydro",
+        "lunar_bloom",
+        "bloom_core"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "lunar_bloom",
+          "file": "teams.json"
+        }
+      ]
+    }
+  }
+}

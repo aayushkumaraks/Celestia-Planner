@@ -12,17 +12,42 @@ import type {
   WeaponType,
 } from '../types/knowledge';
 
-const REMOTE_META_FEED_URL =
-  'https://raw.githubusercontent.com/aayushkumaraks/Celestia-Planner/main/public-data/meta.json';
+const REMOTE_PUBLIC_DATA_BASE =
+  'https://raw.githubusercontent.com/aayushkumaraks/Celestia-Planner/main/public-data';
 
 const GENSHIN_DB_BASE =
   'https://raw.githubusercontent.com/theBowja/genshin-db/main/src/data/English';
+
+export interface RemoteMetaIndex {
+  version: number;
+  updatedAt: string;
+  teamFile: string;
+  elementFiles: Record<string, string>;
+  characterIndex: Record<
+    string,
+    { element: ElementType; file: string; bestTeams: string[] }
+  >;
+}
+
+export interface RemoteElementFile {
+  element: ElementType;
+  teamFile: string;
+  characters: Record<
+    string,
+    CharacterKnowledge & { bestTeams?: Array<{ id: string; file: string }> }
+  >;
+}
 
 export interface RemoteMetaFeed {
   version: number;
   updatedAt: string;
   archetypes: TeamArchetype[];
-  artifactConfigs?: Record<string, Omit<CharacterKnowledge, 'keyConstellations'> & { keyConstellations?: ConstellationBreakpoint[] }>;
+  artifactConfigs?: Record<
+    string,
+    Omit<CharacterKnowledge, 'keyConstellations'> & {
+      keyConstellations?: ConstellationBreakpoint[];
+    }
+  >;
   constellationConfigs?: Record<string, ConstellationBreakpoint[]>;
   characters?: Record<string, CharacterKnowledge>;
 }
@@ -46,13 +71,55 @@ export function mergeMetaFeedToKnowledge(
   return result;
 }
 
-export async function downloadRemoteMetaFeed(): Promise<RemoteMetaFeed | null> {
+/**
+ * Fetches sharded meta files from GitHub:
+ * 1) index.json (manifest)
+ * 2) teams.json + only the needed characters/<element>.json files in parallel.
+ */
+export async function downloadRemoteMetaFeed(
+  ownedElements?: ElementType[],
+): Promise<RemoteMetaFeed | null> {
   try {
-    const res = await fetch(REMOTE_META_FEED_URL, { cache: 'no-store' });
-    if (!res.ok) return null;
-    const json = (await res.json()) as RemoteMetaFeed;
-    if (!json || typeof json !== 'object') return null;
-    return json;
+    const indexRes = await fetch(`${REMOTE_PUBLIC_DATA_BASE}/index.json`, {
+      cache: 'no-store',
+    });
+    if (!indexRes.ok) return null;
+    const index = (await indexRes.json()) as RemoteMetaIndex;
+
+    const targetElementKeys =
+      ownedElements && ownedElements.length > 0
+        ? Array.from(new Set(ownedElements.map((e) => e.toLowerCase())))
+        : Object.keys(index.elementFiles);
+
+    const elementUrls = targetElementKeys
+      .map((k) => index.elementFiles[k])
+      .filter(Boolean)
+      .map((relPath) => `${REMOTE_PUBLIC_DATA_BASE}/${relPath}`);
+
+    const [teamsRes, ...elementResults] = await Promise.all([
+      fetch(`${REMOTE_PUBLIC_DATA_BASE}/${index.teamFile}`, { cache: 'no-store' }),
+      ...elementUrls.map((url) => fetch(url, { cache: 'no-store' })),
+    ]);
+
+    const archetypes: TeamArchetype[] = teamsRes.ok
+      ? (((await teamsRes.json()) as { archetypes?: TeamArchetype[] }).archetypes ?? [])
+      : [];
+
+    const characters: Record<string, CharacterKnowledge> = {};
+    for (const elRes of elementResults) {
+      if (!elRes.ok) continue;
+      const elJson = (await elRes.json()) as RemoteElementFile;
+      if (elJson.characters) {
+        Object.assign(characters, elJson.characters);
+      }
+    }
+
+    return {
+      version: index.version,
+      updatedAt: index.updatedAt,
+      archetypes,
+      characters,
+    };
   } catch {
     return null;
   }

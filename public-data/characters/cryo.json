@@ -1,0 +1,648 @@
+{
+  "element": "Cryo",
+  "teamFile": "teams.json",
+  "characters": {
+    "rosaria": {
+      "id": "rosaria",
+      "name": "Rosaria",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Polearm",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "buffer",
+        "enabler"
+      ],
+      "roleSummary": "Versatile off-field Cryo sub-DPS, Reverse Melt carry, and team CRIT Rate buffer.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        140,
+        170
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 8
+      },
+      "talentBook": "Ballad",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Hoarfrost Core",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Staff of Homa",
+          "Staff of the Scarlet Sands"
+        ],
+        "fourStar": [
+          "Favonius Lance",
+          "The Catch",
+          "Deathmatch"
+        ],
+        "f2p": [
+          "Favonius Lance",
+          "The Catch"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Emblem of Severed Fate",
+          "4pc Noblesse Oblige"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Cryo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_cryo",
+        "cryo_battery",
+        "crit_buffer"
+      ],
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Extends Burst duration by 4 seconds.",
+          "impact": "high"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "stellar_conduct",
+          "file": "teams.json"
+        },
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        },
+        {
+          "id": "ayaka_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "layla": {
+      "id": "layla",
+      "name": "Layla",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Sword",
+      "primaryRole": "shielder",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Strong Cryo shielder with steady off-field Cryo application and Tenacity uptime.",
+      "scalingStats": [
+        "HP"
+      ],
+      "erRequirement": [
+        120,
+        150
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 6
+      },
+      "talentBook": "Ingenuity",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Perpetual Caliber",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Key of Khaj-Nisut"
+        ],
+        "fourStar": [
+          "Favonius Sword",
+          "Dockhand’s Assistant"
+        ],
+        "f2p": [
+          "Harbinger of Dawn",
+          "Favonius Sword"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Tenacity of the Millelith"
+        ],
+        "sands": [
+          "HP%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "HP%"
+        ],
+        "substats": [
+          "HP%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "shielder",
+        "off_field_cryo"
+      ],
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Increases Shield Absorption by 20% and shields teammates in Co-Op.",
+          "impact": "moderate"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "neuvillette_hyper",
+          "file": "teams.json"
+        },
+        {
+          "id": "stellar_conduct",
+          "file": "teams.json"
+        },
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        },
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        },
+        {
+          "id": "ayaka_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "citlali": {
+      "id": "citlali",
+      "name": "Citlali",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Catalyst",
+      "primaryRole": "shielder",
+      "secondaryRoles": [
+        "buffer",
+        "enabler"
+      ],
+      "roleSummary": "Cryo shielder and off-field Melt enabler who shreds Pyro & Hydro RES and buffs with Cinder City + Thrilling Tales.",
+      "scalingStats": [
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        160,
+        190
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 6
+      },
+      "talentBook": "Kindling",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Talisman of the Enigmatic Land",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Starcaller’s Watch"
+        ],
+        "fourStar": [
+          "Sacrificial Fragments",
+          "Wandering Evenstar"
+        ],
+        "f2p": [
+          "Thrilling Tales of Dragon Slayers"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Scroll of the Hero of Cinder City"
+        ],
+        "sands": [
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Elemental Mastery"
+        ],
+        "circlet": [
+          "Elemental Mastery"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "shielder",
+        "off_field_cryo",
+        "res_shred",
+        "cinder_city",
+        "natlan_core"
+      ],
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Grants +125 EM to shielded allies and doubles Pyro/Hydro RES shred to 40%.",
+          "impact": "game_changing"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "neuvillette_hyper",
+          "file": "teams.json"
+        },
+        {
+          "id": "stellar_conduct",
+          "file": "teams.json"
+        },
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        },
+        {
+          "id": "pyro_vape",
+          "file": "teams.json"
+        },
+        {
+          "id": "ayaka_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "ayaka": {
+      "id": "ayaka",
+      "name": "Kamisato Ayaka",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Sword",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Front-loaded Cryo Burst carry who shines in Freeze teams with Blizzard Strayer.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        130,
+        150
+      ],
+      "talentPriority": [
+        "burst",
+        "normal",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 8,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Elegance",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Perpetual Heart",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Mistsplitter Reforged",
+          "Primordial Jade Cutter"
+        ],
+        "fourStar": [
+          "Amenoma Kageuchi",
+          "Finale of the Deep"
+        ],
+        "f2p": [
+          "Amenoma Kageuchi"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Blizzard Strayer"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "Cryo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT DMG%",
+          "ATK%",
+          "Energy Recharge%",
+          "CRIT Rate%"
+        ]
+      },
+      "synergyTags": [
+        "cryo_dps",
+        "freeze_core"
+      ],
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Spawns two smaller Frostflake Seki no To vortices for +40% Burst damage on large bosses.",
+          "impact": "high"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        },
+        {
+          "id": "ayaka_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "skirk": {
+      "id": "skirk",
+      "name": "Skirk",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Sword",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "High-ceiling Cryo hypercarry who excels in Freeze and Cryo-centric compositions.",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        100,
+        120
+      ],
+      "talentPriority": [
+        "normal",
+        "burst",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Order",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Fontemer Unihorn",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Mistsplitter Reforged",
+          "Primordial Jade Cutter"
+        ],
+        "fourStar": [
+          "Finale of the Deep",
+          "The Black Sword"
+        ],
+        "f2p": [
+          "Finale of the Deep",
+          "Amenoma Kageuchi"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Finale of the Deep Galleries",
+          "4pc Blizzard Strayer"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "Cryo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT DMG%",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "cryo_dps",
+        "freeze_core"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "charlotte": {
+      "id": "charlotte",
+      "name": "Charlotte",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Catalyst",
+      "primaryRole": "healer",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Team-wide Burst healer and Cryo enabler—great 4-star partner for Furina and Melt/Stellar-Conduct teams.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        180,
+        220
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 8
+      },
+      "talentBook": "Justice",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Tourbillon Device",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Skyward Atlas"
+        ],
+        "fourStar": [
+          "Favonius Codex",
+          "Oathsworn Eye"
+        ],
+        "f2p": [
+          "Thrilling Tales of Dragon Slayers",
+          "Prototype Amber"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Noblesse Oblige",
+          "4pc Song of Days Past"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "ATK%"
+        ],
+        "goblet": [
+          "ATK%"
+        ],
+        "circlet": [
+          "Healing Bonus%",
+          "ATK%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "team_healer",
+        "off_field_cryo",
+        "stellar_conduct"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "stellar_conduct",
+          "file": "teams.json"
+        },
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        }
+      ]
+    },
+    "kaeya": {
+      "id": "kaeya",
+      "name": "Kaeya",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Sword",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Accessible F2P off-field Cryo applier for Melt, Freeze, and Stellar-Conduct teams.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        160,
+        190
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 8
+      },
+      "talentBook": "Ballad",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Hoarfrost Core",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Mistsplitter Reforged",
+          "Skyward Blade"
+        ],
+        "fourStar": [
+          "Favonius Sword",
+          "Amenoma Kageuchi"
+        ],
+        "f2p": [
+          "Amenoma Kageuchi",
+          "Favonius Sword"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Emblem of Severed Fate",
+          "4pc Noblesse Oblige"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "ATK%"
+        ],
+        "goblet": [
+          "Cryo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_cryo",
+        "cryo_battery"
+      ],
+      "keyConstellations": [],
+      "bestTeams": [
+        {
+          "id": "stellar_conduct",
+          "file": "teams.json"
+        },
+        {
+          "id": "mavuika_melt",
+          "file": "teams.json"
+        },
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        }
+      ]
+    }
+  }
+}
