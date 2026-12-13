@@ -22,7 +22,7 @@ export default defineConfig({
       48: 'icon/48.png',
       128: 'icon/128.png',
     },
-    permissions: ['storage', 'sidePanel', 'activeTab'],
+    permissions: ['storage', 'sidePanel'],
     host_permissions: [
       'https://*.hoyolab.com/*',
       'https://raw.githubusercontent.com/*',
