@@ -1,5 +1,4 @@
 import { normalizeHoYoLabData } from '../src/engine/normalizer';
-import { formatCooldownDuration, HOYOLAB_SYNC_COOLDOWN_MS } from '../src/storage/playerStore';
 import type { HoYoLabBattleChroniclePayload, HoYoLabRawCharacter } from '../src/types/hoyolab';
 
 const POST_SOURCE = 'GENSHIN_HELPER_INTERCEPT';
@@ -22,11 +21,6 @@ interface CharacterDetailPayload {
 
 const captured: CapturedState = {};
 const pendingDetails = new Map<number, CharacterDetailPayload>();
-let cooldownUntilMs = 0;
-
-function getCooldownRemaining(): number {
-  return Math.max(0, cooldownUntilMs - Date.now());
-}
 
 function extractUidFromPage(): string | undefined {
   const searchParams = new URLSearchParams(window.location.search);
@@ -39,15 +33,6 @@ function extractUidFromPage(): string | undefined {
 }
 
 function updatePillLabel(btn: HTMLButtonElement) {
-  const remaining = getCooldownRemaining();
-  if (remaining > 0) {
-    btn.textContent = `⏳ Re-sync in ${formatCooldownDuration(remaining)}`;
-    btn.disabled = true;
-    btn.style.opacity = '0.75';
-    btn.style.cursor = 'not-allowed';
-    return;
-  }
-
   btn.disabled = false;
   btn.style.opacity = '1';
   btn.style.cursor = 'pointer';
@@ -134,10 +119,6 @@ function injectSyncButton() {
   });
 
   btn.addEventListener('click', async () => {
-    if (getCooldownRemaining() > 0) {
-      updatePillLabel(btn);
-      return;
-    }
     if (!captured.avatars || captured.avatars.length === 0) {
       btn.textContent = '⟳ Refresh Battle Chronicle page first';
       setTimeout(() => updatePillLabel(btn), 4500);
@@ -167,11 +148,7 @@ function injectSyncButton() {
         payload: normalized,
       });
       if (resp?.ok) {
-        cooldownUntilMs = Date.now() + HOYOLAB_SYNC_COOLDOWN_MS;
         btn.textContent = `✓ Synced ${resp.count} characters`;
-      } else if (typeof resp?.cooldownRemainingMs === 'number' && resp.cooldownRemainingMs > 0) {
-        cooldownUntilMs = Date.now() + resp.cooldownRemainingMs;
-        btn.textContent = `⏳ Re-sync in ${formatCooldownDuration(resp.cooldownRemainingMs)}`;
       } else {
         btn.textContent = '⚠ Save failed — retry';
       }
@@ -189,24 +166,6 @@ function injectSyncButton() {
   });
 
   document.body.appendChild(btn);
-
-  if (typeof chrome !== 'undefined' && chrome.runtime?.id) {
-    chrome.runtime
-      .sendMessage({ type: 'GET_SYNC_STATUS' })
-      .then((res) => {
-        if (typeof res?.cooldownRemainingMs === 'number' && res.cooldownRemainingMs > 0) {
-          cooldownUntilMs = Date.now() + res.cooldownRemainingMs;
-          updatePillLabel(btn);
-        }
-      })
-      .catch(() => {});
-  }
-
-  window.setInterval(() => {
-    if (getCooldownRemaining() > 0 || btn.disabled) {
-      updatePillLabel(btn);
-    }
-  }, 60_000);
 }
 
 export default defineContentScript({

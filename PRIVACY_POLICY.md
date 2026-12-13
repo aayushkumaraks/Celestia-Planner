@@ -15,7 +15,7 @@ Celestia Planner is an unofficial, fan-made browser extension for Genshin Impact
 
 ## 3. External Network Requests
 - **GitHub Raw CDN (`raw.githubusercontent.com`):** Only when you explicitly click **Download Knowledge Base** or **Update Knowledge Base**, the extension fetches public character/talent JSON files from `https://raw.githubusercontent.com/theBowja/genshin-db`.
-- **HoYoLAB:** Celestia Planner does not make background API requests to HoYoLAB and enforces a 24-hour cooldown between HoYoLAB syncs.
+- **HoYoLAB:** Celestia Planner does not make background API requests to HoYoLAB.
 
 ## 4. Data Deletion
 You can delete all stored data at any time by clicking the **ⓘ (Legal & Privacy)** button in the extension header and selecting **Reset**, or by uninstalling the extension.

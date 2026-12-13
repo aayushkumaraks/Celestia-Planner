@@ -282,7 +282,6 @@ export function App({ mode }: AppProps) {
 
       <SyncModal
         isOpen={isSyncOpen}
-        playerData={playerData}
         onClose={() => setIsSyncOpen(false)}
         onDataImported={handleDataImported}
       />

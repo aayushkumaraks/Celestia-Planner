@@ -1,8 +1,4 @@
-import {
-  getHoYoLabCooldownRemainingMs,
-  loadPlayerData,
-  savePlayerData,
-} from '../src/storage/playerStore';
+import { savePlayerData } from '../src/storage/playerStore';
 import type { PlayerData } from '../src/types/player';
 
 export default defineBackground(() => {
@@ -16,37 +12,10 @@ export default defineBackground(() => {
   }
 
   chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
-    if (message?.type === 'GET_SYNC_STATUS') {
-      loadPlayerData()
-        .then((current) => {
-          sendResponse({
-            ok: true,
-            cooldownRemainingMs: getHoYoLabCooldownRemainingMs(current),
-          });
-        })
-        .catch((err) => {
-          sendResponse({ ok: false, error: String(err) });
-        });
-      return true;
-    }
-
     if (message?.type === 'SYNC_PLAYER_DATA' && message.payload) {
       const data = message.payload as PlayerData;
-      loadPlayerData()
-        .then(async (current) => {
-          if (data.profile.syncSource === 'hoyolab') {
-            const remainingMs = getHoYoLabCooldownRemainingMs(current);
-            if (remainingMs > 0) {
-              sendResponse({
-                ok: false,
-                cooldownRemainingMs: remainingMs,
-                error: 'HoYoLAB re-sync is on a 24-hour cooldown.',
-              });
-              return;
-            }
-          }
-
-          await savePlayerData(data);
+      savePlayerData(data)
+        .then(() => {
           chrome.runtime.sendMessage({ type: 'PLAYER_DATA_UPDATED', payload: data }).catch(() => {});
           sendResponse({ ok: true, count: data.characters.length });
         })

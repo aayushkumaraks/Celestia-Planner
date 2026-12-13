@@ -1,33 +1,19 @@
-import { useEffect, useState, type ChangeEvent } from 'react';
-import { ExternalLink, Upload, RotateCcw, X, CheckCircle2, Clock } from 'lucide-react';
+import { useState, type ChangeEvent } from 'react';
+import { ExternalLink, Upload, RotateCcw, X, CheckCircle2 } from 'lucide-react';
 import { createDemoPlayerData, normalizeGOODData } from '../../engine/normalizer';
-import { formatCooldownDuration, getHoYoLabCooldownRemainingMs } from '../../storage/playerStore';
 import type { GOODFormat } from '../../types/hoyolab';
 import type { PlayerData } from '../../types/player';
 
 interface SyncModalProps {
   isOpen: boolean;
-  playerData: PlayerData;
   onClose: () => void;
   onDataImported: (data: PlayerData) => void;
 }
 
-export function SyncModal({ isOpen, playerData, onClose, onDataImported }: SyncModalProps) {
+export function SyncModal({ isOpen, onClose, onDataImported }: SyncModalProps) {
   const [arInput, setArInput] = useState('55');
   const [status, setStatus] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const [cooldownMs, setCooldownMs] = useState(() =>
-    getHoYoLabCooldownRemainingMs(playerData),
-  );
-
-  useEffect(() => {
-    setCooldownMs(getHoYoLabCooldownRemainingMs(playerData));
-    if (!isOpen) return;
-    const id = window.setInterval(() => {
-      setCooldownMs(getHoYoLabCooldownRemainingMs(playerData));
-    }, 60_000);
-    return () => window.clearInterval(id);
-  }, [isOpen, playerData]);
 
   if (!isOpen) return null;
 
@@ -100,12 +86,6 @@ export function SyncModal({ isOpen, playerData, onClose, onDataImported }: SyncM
               <span>Open Battle Chronicle</span>
               <ExternalLink className="h-3 w-3" />
             </a>
-            {cooldownMs > 0 && (
-              <div className="mt-2 flex items-center gap-1.5 rounded-lg border border-[#c78b2a]/40 bg-[#c78b2a]/10 px-2.5 py-1.5 text-[11px] font-semibold text-[#8a5b11]">
-                <Clock className="h-3.5 w-3.5 shrink-0" />
-                <span>Next HoYoLAB re-sync available in {formatCooldownDuration(cooldownMs)}</span>
-              </div>
-            )}
           </div>
 
           {/* Option 2: GOOD JSON */}

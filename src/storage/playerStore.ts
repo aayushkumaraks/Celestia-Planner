@@ -4,26 +4,6 @@ import type { PlayerData } from '../types/player';
 const PLAYER_DATA_KEY = 'genshin_helper_player_data';
 const COMPLETED_STEPS_KEY = 'genshin_helper_completed_steps';
 
-export const HOYOLAB_SYNC_COOLDOWN_MS = 24 * 60 * 60 * 1000;
-
-export function getHoYoLabCooldownRemainingMs(
-  playerData: PlayerData,
-  nowMs = Date.now(),
-): number {
-  if (playerData.profile.syncSource !== 'hoyolab') return 0;
-  const lastMs = Date.parse(playerData.profile.lastSyncedAt);
-  if (!Number.isFinite(lastMs)) return 0;
-  return Math.max(0, HOYOLAB_SYNC_COOLDOWN_MS - (nowMs - lastMs));
-}
-
-export function formatCooldownDuration(ms: number): string {
-  const totalMinutes = Math.max(1, Math.ceil(ms / 60000));
-  const hours = Math.floor(totalMinutes / 60);
-  const minutes = totalMinutes % 60;
-  if (hours > 0) return `${hours}h ${minutes}m`;
-  return `${minutes}m`;
-}
-
 function hasChromeStorage(): boolean {
   return typeof chrome !== 'undefined' && Boolean(chrome.storage?.local);
 }

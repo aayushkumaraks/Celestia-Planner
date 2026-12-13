@@ -4,11 +4,6 @@ import {
   normalizeGOODData,
   normalizeHoYoLabData,
 } from '../src/engine/normalizer';
-import {
-  formatCooldownDuration,
-  getHoYoLabCooldownRemainingMs,
-  HOYOLAB_SYNC_COOLDOWN_MS,
-} from '../src/storage/playerStore';
 
 describe('normalizer', () => {
   it('normalizes HoYoLAB Battle Chronicle payload into PlayerData', () => {
@@ -94,21 +89,5 @@ describe('normalizer', () => {
     const demo = createDemoPlayerData();
     expect(demo.characters.length).toBeGreaterThanOrEqual(8);
     expect(demo.characters.every((c) => typeof c.investmentScore === 'number')).toBe(true);
-  });
-
-  it('enforces 24h cooldown only after a HoYoLAB sync', () => {
-    const demo = createDemoPlayerData();
-    expect(getHoYoLabCooldownRemainingMs(demo)).toBe(0);
-
-    const hoyo = normalizeHoYoLabData({
-      uid: '900553919',
-      avatars: [],
-    });
-    const syncedAt = Date.parse(hoyo.profile.lastSyncedAt);
-    expect(getHoYoLabCooldownRemainingMs(hoyo, syncedAt + 60_000)).toBe(
-      HOYOLAB_SYNC_COOLDOWN_MS - 60_000,
-    );
-    expect(formatCooldownDuration(HOYOLAB_SYNC_COOLDOWN_MS - 60_000)).toBe('23h 59m');
-    expect(getHoYoLabCooldownRemainingMs(hoyo, syncedAt + HOYOLAB_SYNC_COOLDOWN_MS)).toBe(0);
   });
 });

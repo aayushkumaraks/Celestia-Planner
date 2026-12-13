@@ -62,7 +62,7 @@ export function LegalModal({ isOpen, onClose, onClearAllData }: LegalModalProps)
               </li>
               <li>
                 <strong>HoYoLAB Sync:</strong> Passively captures Battle Chronicle data already
-                loaded in your browser tab and enforces a 24-hour re-sync cooldown.
+                loaded in your browser tab whenever you click Sync.
               </li>
               <li>
                 <strong>Knowledge Base:</strong> Clicking Download/Update Knowledge Base fetches

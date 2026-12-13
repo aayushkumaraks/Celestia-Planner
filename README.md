@@ -8,7 +8,7 @@
 
 ## Features
 
-- **Zero-Credential HoYoLAB Sync:** Passively captures your Battle Chronicle roster and equipped gear directly from your already-logged-in `hoyolab.com` tab—no passwords or cookies collected, and zero extra background API calls to HoYoVerse. Enforces a 24-hour re-sync cooldown.
+- **Zero-Credential HoYoLAB Sync:** Passively captures your Battle Chronicle roster and equipped gear directly from your already-logged-in `hoyolab.com` tab—no passwords or cookies collected, and zero extra background API calls to HoYoVerse.
 - **GOOD JSON Import (Optional):** Import exports from Genshin Optimizer or Inventory Kamera to include unequipped weapons and artifacts in your bag.
 - **Character Archive & Roles:** Filter owned characters by Vision or role (`Main DPS`, `Sub-DPS`, `Buffer`, `Healer`, `Shielder`, `Enabler`), view build readiness scores, equipped artifacts, recommended weapons/sets, and talent priorities.
 - **On-Demand Knowledge Base (`genshin-db`):** Download character metadata, talent books, domain schedules, and boss materials directly from `theBowja/genshin-db` on GitHub. Shows an **Update Knowledge Base** notification badge (`!`) only when new synced roster data is detected.
