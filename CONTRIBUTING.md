@@ -6,8 +6,8 @@ Thank you for your interest in contributing to **Celestia Planner**!
 
 1. **Clone & Install**
    ```bash
-   git clone https://github.com/aayushkumaraks/genshin-helper.git
-   cd genshin-helper
+   git clone https://github.com/aayushkumaraks/Celestia-Planner.git
+   cd Celestia-Planner
    npm install
    ```
 
