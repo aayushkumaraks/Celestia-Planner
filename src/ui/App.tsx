@@ -16,6 +16,7 @@ import {
 import { createDemoPlayerData } from '../engine/normalizer';
 import {
   computeRosterFingerprint,
+  loadDownloadedArchetypes,
   loadDownloadedKnowledge,
   loadKnowledgeFingerprint,
   saveKnowledgeFingerprint,
@@ -49,8 +50,11 @@ export function App({ mode }: AppProps) {
   const [hasDownloadedAnyKnowledge, setHasDownloadedAnyKnowledge] = useState(false);
 
   useEffect(() => {
-    Promise.all([loadDownloadedKnowledge(), loadKnowledgeFingerprint()]).then(
-      ([downloaded, fp]) => {
+    Promise.all([
+      loadDownloadedKnowledge(),
+      loadDownloadedArchetypes(),
+      loadKnowledgeFingerprint(),
+    ]).then(([downloaded, _archetypes, fp]) => {
         setHasDownloadedAnyKnowledge(Object.keys(downloaded).length > 0 || fp !== null);
         setLastKnowledgeFingerprint(fp);
         setKnowledgeVersion((v) => v + 1);

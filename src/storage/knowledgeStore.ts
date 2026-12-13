@@ -1,8 +1,10 @@
+import { registerDynamicArchetypes } from '../data/archetypes';
 import { registerDynamicKnowledge } from '../data/characters';
-import type { CharacterKnowledge } from '../types/knowledge';
+import type { CharacterKnowledge, TeamArchetype } from '../types/knowledge';
 import type { PlayerData } from '../types/player';
 
 const DOWNLOADED_KNOWLEDGE_KEY = 'genshin_helper_downloaded_knowledge';
+const DOWNLOADED_ARCHETYPES_KEY = 'genshin_helper_downloaded_archetypes';
 const KNOWLEDGE_FINGERPRINT_KEY = 'genshin_helper_knowledge_fingerprint';
 
 function hasChromeStorage(): boolean {
@@ -50,6 +52,28 @@ export async function saveDownloadedKnowledge(
     localStorage.setItem(DOWNLOADED_KNOWLEDGE_KEY, JSON.stringify(merged));
   }
   return merged;
+}
+
+export async function saveDownloadedArchetypes(archetypes: TeamArchetype[]): Promise<void> {
+  registerDynamicArchetypes(archetypes);
+  if (hasChromeStorage()) {
+    await chrome.storage.local.set({ [DOWNLOADED_ARCHETYPES_KEY]: archetypes });
+  } else if (typeof localStorage !== 'undefined') {
+    localStorage.setItem(DOWNLOADED_ARCHETYPES_KEY, JSON.stringify(archetypes));
+  }
+}
+
+export async function loadDownloadedArchetypes(): Promise<TeamArchetype[]> {
+  let stored: TeamArchetype[] = [];
+  if (hasChromeStorage()) {
+    const res = await chrome.storage.local.get(DOWNLOADED_ARCHETYPES_KEY);
+    stored = (res[DOWNLOADED_ARCHETYPES_KEY] as TeamArchetype[]) ?? [];
+  } else if (typeof localStorage !== 'undefined') {
+    const raw = localStorage.getItem(DOWNLOADED_ARCHETYPES_KEY);
+    if (raw) stored = JSON.parse(raw) as TeamArchetype[];
+  }
+  if (stored.length > 0) registerDynamicArchetypes(stored);
+  return stored;
 }
 
 export async function loadKnowledgeFingerprint(): Promise<string | null> {

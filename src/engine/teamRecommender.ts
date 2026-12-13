@@ -1,5 +1,5 @@
 import { findCharacterKnowledge } from '../data/characters';
-import { TEAM_ARCHETYPES } from '../data/archetypes';
+import { getTeamArchetypes } from '../data/archetypes';
 import type { ArchetypeSlot, CharacterKnowledge, TeamArchetype } from '../types/knowledge';
 import type { OwnedCharacter, PlayerData } from '../types/player';
 
@@ -75,7 +75,7 @@ export function recommendTeams(
   const { focusCharacterId, limit = 8 } = options;
   const results: RecommendedTeam[] = [];
 
-  for (const archetype of TEAM_ARCHETYPES) {
+  for (const archetype of getTeamArchetypes()) {
     const usedIds = new Set<string>();
     const members: RecommendedSlot[] = [];
     let valid = true;
@@ -211,7 +211,7 @@ export function recommendPotentialTeams(
   );
   const potential: PotentialTeam[] = [];
 
-  for (const archetype of TEAM_ARCHETYPES) {
+  for (const archetype of getTeamArchetypes()) {
     if (readyIds.has(archetype.id)) continue;
 
     const usedIds = new Set<string>();

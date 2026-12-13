@@ -1,0 +1,3923 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-13",
+  "characters": {
+    "bennett": {
+      "id": "bennett",
+      "name": "Bennett",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Sword",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "healer"
+      ],
+      "roleSummary": "Premier ATK buffer and healer. His Burst creates an Inspiration Field that massively boosts active character ATK and heals.",
+      "scalingStats": [
+        "ER",
+        "HP"
+      ],
+      "erRequirement": [
+        200,
+        240
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 9
+      },
+      "talentBook": "Resistance",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Everflame Seed",
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Removes the HP threshold on his ATK buff and adds 20% Base ATK.",
+          "impact": "game_changing"
+        },
+        {
+          "level": 5,
+          "summary": "+3 Burst talent levels, directly increasing his ATK buff.",
+          "impact": "high"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Mistsplitter Reforged",
+          "Aquila Favonia",
+          "Skyward Blade"
+        ],
+        "fourStar": [
+          "The Alley Flash",
+          "Sapwood Blade",
+          "Favonius Sword"
+        ],
+        "f2p": [
+          "Sapwood Blade",
+          "Prototype Rancour"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Noblesse Oblige",
+          "4pc Instructor"
+        ],
+        "sands": [
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "Healing Bonus%",
+          "HP%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "HP%"
+        ]
+      },
+      "synergyTags": [
+        "atk_buffer",
+        "healer",
+        "pyro_battery",
+        "national_core"
+      ]
+    },
+    "xiangling": {
+      "id": "xiangling",
+      "name": "Xiangling",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Polearm",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Top-tier off-field Pyro DPS. Pyronado snapshots ATK buffs and has no ICD, making it ideal for Vaporize and Melt.",
+      "scalingStats": [
+        "ATK",
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        180,
+        220
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 9
+      },
+      "talentBook": "Diligence",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Everflame Seed",
+      "keyConstellations": [
+        {
+          "level": 4,
+          "summary": "Increases Pyronado duration by 40% (massive DPS increase).",
+          "impact": "game_changing"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Engulfing Lightning",
+          "Staff of the Scarlet Sands",
+          "Staff of Homa"
+        ],
+        "fourStar": [
+          "The Catch",
+          "Dragon's Bane",
+          "Favonius Lance"
+        ],
+        "f2p": [
+          "The Catch"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Emblem of Severed Fate",
+          "4pc Crimson Witch of Flames"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "Elemental Mastery",
+          "ATK%"
+        ],
+        "goblet": [
+          "Pyro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "off_field_pyro",
+        "vaporize_dps",
+        "national_core",
+        "snapshooter"
+      ]
+    },
+    "xingqiu": {
+      "id": "xingqiu",
+      "name": "Xingqiu",
+      "rarity": 4,
+      "element": "Hydro",
+      "weaponType": "Sword",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "enabler",
+        "shielder"
+      ],
+      "roleSummary": "Backbone off-field Hydro applier with damage reduction, interruption resistance, and strong single-target Burst damage.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        180,
+        220
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Gold",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Cleansing Heart",
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Extends Burst duration by 3s and shreds Hydro RES by 15%.",
+          "impact": "high"
+        },
+        {
+          "level": 6,
+          "summary": "Significantly boosts Burst damage and refunds Energy.",
+          "impact": "game_changing"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Primordial Jade Cutter",
+          "Mistsplitter Reforged"
+        ],
+        "fourStar": [
+          "Sacrificial Sword",
+          "Favonius Sword",
+          "Fleuve Cendre Ferryman"
+        ],
+        "f2p": [
+          "Fleuve Cendre Ferryman",
+          "Amenoma Kageuchi"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Emblem of Severed Fate",
+          "2pc Noblesse + 2pc Heart of Depth"
+        ],
+        "sands": [
+          "ATK%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Hydro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_hydro",
+        "national_core",
+        "hyperbloom_driver",
+        "interruption_res"
+      ]
+    },
+    "fischl": {
+      "id": "fischl",
+      "name": "Fischl",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Bow",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "High-damage off-field Electro turret and battery. Her A4 passive makes her extraordinary in Aggravate teams.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        110,
+        130
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 6
+      },
+      "talentBook": "Ballad",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Lightning Prism",
+      "keyConstellations": [
+        {
+          "level": 6,
+          "summary": "Extends Oz duration and adds coordinated attacks with the active character.",
+          "impact": "game_changing"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Aqua Simulacra",
+          "Polar Star",
+          "Skyward Harp"
+        ],
+        "fourStar": [
+          "The Stringless",
+          "Song of Stillness",
+          "Alley Hunter"
+        ],
+        "f2p": [
+          "The Stringless",
+          "Prototype Crescent"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Golden Troupe",
+          "2pc Thundering Fury + 2pc ATK%"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Electro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "off_field_electro",
+        "aggravate_core",
+        "electro_battery",
+        "overload_core"
+      ]
+    },
+    "sucrose": {
+      "id": "sucrose",
+      "name": "Sucrose",
+      "rarity": 4,
+      "element": "Anemo",
+      "weaponType": "Catalyst",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Anemo grouper, Viridescent Venerer RES shredder, and team-wide Elemental Mastery sharer. Great on-field reaction driver.",
+      "scalingStats": [
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        140,
+        170
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 6
+      },
+      "talentBook": "Freedom",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Hurricane Seed",
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Grants an extra Skill charge for better grouping and Energy.",
+          "impact": "high"
+        },
+        {
+          "level": 6,
+          "summary": "Grants 20% Elemental DMG Bonus to the absorbed element.",
+          "impact": "moderate"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "A Thousand Floating Dreams"
+        ],
+        "fourStar": [
+          "Sacrificial Fragments",
+          "Wandering Evenstar",
+          "Favonius Codex"
+        ],
+        "f2p": [
+          "Thrilling Tales of Dragon Slayers",
+          "Magic Guide"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Viridescent Venerer"
+        ],
+        "sands": [
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Elemental Mastery"
+        ],
+        "circlet": [
+          "Elemental Mastery"
+        ],
+        "substats": [
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "vv_shred",
+        "em_buffer",
+        "grouper",
+        "anemo_driver"
+      ]
+    },
+    "kuki_shinobu": {
+      "id": "kuki_shinobu",
+      "name": "Kuki Shinobu",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Sword",
+      "primaryRole": "enabler",
+      "secondaryRoles": [
+        "healer"
+      ],
+      "roleSummary": "Best-in-slot Hyperbloom trigger and reliable Skill-based healer. Only needs Character Level 90 and Elemental Mastery.",
+      "scalingStats": [
+        "EM",
+        "HP"
+      ],
+      "erRequirement": [
+        100,
+        120
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 1
+      },
+      "talentBook": "Elegance",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Runic Fang",
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Gives 100% uptime on her healing & Electro ring.",
+          "impact": "high"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Freedom-Sworn",
+          "Key of Khaj-Nisut"
+        ],
+        "fourStar": [
+          "Iron Sting",
+          "Toukabou Shigure",
+          "Xiphos Moonlight"
+        ],
+        "f2p": [
+          "Iron Sting",
+          "Dark Iron Sword"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Flower of Paradise Lost",
+          "4pc Gilded Dreams"
+        ],
+        "sands": [
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Elemental Mastery"
+        ],
+        "circlet": [
+          "Elemental Mastery"
+        ],
+        "substats": [
+          "Elemental Mastery",
+          "HP%"
+        ]
+      },
+      "synergyTags": [
+        "hyperbloom_trigger",
+        "healer",
+        "off_field_electro"
+      ]
+    },
+    "chevreuse": {
+      "id": "chevreuse",
+      "name": "Chevreuse",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Polearm",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "healer"
+      ],
+      "roleSummary": "Dedicated Overload buffer who shreds 40% Pyro & Electro RES and grants up to 40% ATK when the team is strictly Pyro + Electro.",
+      "scalingStats": [
+        "HP"
+      ],
+      "erRequirement": [
+        120,
+        150
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 6
+      },
+      "talentBook": "Order",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Fontemer Unihorn",
+      "keyConstellations": [
+        {
+          "level": 6,
+          "summary": "Grants up to 60% Pyro & Electro DMG Bonus after healing.",
+          "impact": "game_changing"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Staff of Homa"
+        ],
+        "fourStar": [
+          "Dialogues of the Desert Sages",
+          "Rightful Reward",
+          "Favonius Lance"
+        ],
+        "f2p": [
+          "Black Tassel",
+          "Rightful Reward"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Song of Days Past",
+          "4pc Noblesse Oblige"
+        ],
+        "sands": [
+          "HP%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "HP%",
+          "Healing Bonus%"
+        ],
+        "substats": [
+          "HP%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "overload_core",
+        "healer",
+        "atk_buffer",
+        "res_shred"
+      ]
+    },
+    "yaoyao": {
+      "id": "yaoyao",
+      "name": "Yaoyao",
+      "rarity": 4,
+      "element": "Dendro",
+      "weaponType": "Polearm",
+      "primaryRole": "healer",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Reliable off-field Dendro applier and strong team-wide healer for Aggravate, Spread, and Bloom teams.",
+      "scalingStats": [
+        "HP",
+        "ER"
+      ],
+      "erRequirement": [
+        150,
+        180
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Diligence",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Quelled Creeper",
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Grants 15% Dendro DMG Bonus to active characters.",
+          "impact": "moderate"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Engulfing Lightning"
+        ],
+        "fourStar": [
+          "Favonius Lance",
+          "Rightful Reward"
+        ],
+        "f2p": [
+          "Black Tassel",
+          "Favonius Lance"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Deepwood Memories",
+          "4pc Tenacity of the Millelith"
+        ],
+        "sands": [
+          "HP%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "Healing Bonus%",
+          "HP%"
+        ],
+        "substats": [
+          "HP%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_dendro",
+        "healer",
+        "deepwood_holder"
+      ]
+    },
+    "gaming": {
+      "id": "gaming",
+      "name": "Gaming",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Claymore",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "High-ceiling 4-star Pyro Plunge DPS who excels in Vaporize and Melt teams.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        130,
+        160
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Prosperity",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Emperor’s Resolution",
+      "keyConstellations": [
+        {
+          "level": 6,
+          "summary": "Increases Skill Plunge CRIT Rate by 20%, CRIT DMG by 40%, and AoE.",
+          "impact": "game_changing"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Beacon of the Reed Sea",
+          "Wolf’s Gravestone"
+        ],
+        "fourStar": [
+          "Serpent Spine",
+          "Rainslasher",
+          "Tidal Shadow"
+        ],
+        "f2p": [
+          "Tidal Shadow",
+          "Rainslasher"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Marechaussee Hunter",
+          "4pc Crimson Witch of Flames"
+        ],
+        "sands": [
+          "Elemental Mastery",
+          "ATK%"
+        ],
+        "goblet": [
+          "Pyro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "pyro_dps",
+        "plunge_dps",
+        "vaporize_dps"
+      ]
+    },
+    "rosaria": {
+      "id": "rosaria",
+      "name": "Rosaria",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Polearm",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "buffer",
+        "enabler"
+      ],
+      "roleSummary": "Versatile off-field Cryo sub-DPS, Reverse Melt carry, and team CRIT Rate buffer.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        140,
+        170
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 8
+      },
+      "talentBook": "Ballad",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Hoarfrost Core",
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Extends Burst duration by 4 seconds.",
+          "impact": "high"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Staff of Homa",
+          "Staff of the Scarlet Sands"
+        ],
+        "fourStar": [
+          "Favonius Lance",
+          "The Catch",
+          "Deathmatch"
+        ],
+        "f2p": [
+          "Favonius Lance",
+          "The Catch"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Emblem of Severed Fate",
+          "4pc Noblesse Oblige"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Cryo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_cryo",
+        "cryo_battery",
+        "crit_buffer"
+      ]
+    },
+    "layla": {
+      "id": "layla",
+      "name": "Layla",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Sword",
+      "primaryRole": "shielder",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Strong Cryo shielder with steady off-field Cryo application and Tenacity uptime.",
+      "scalingStats": [
+        "HP"
+      ],
+      "erRequirement": [
+        120,
+        150
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 6
+      },
+      "talentBook": "Ingenuity",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Perpetual Caliber",
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Increases Shield Absorption by 20% and shields teammates in Co-Op.",
+          "impact": "moderate"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Key of Khaj-Nisut"
+        ],
+        "fourStar": [
+          "Favonius Sword",
+          "Dockhand’s Assistant"
+        ],
+        "f2p": [
+          "Harbinger of Dawn",
+          "Favonius Sword"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Tenacity of the Millelith"
+        ],
+        "sands": [
+          "HP%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "HP%"
+        ],
+        "substats": [
+          "HP%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "shielder",
+        "off_field_cryo"
+      ]
+    },
+    "beidou": {
+      "id": "beidou",
+      "name": "Beidou",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Claymore",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "shielder"
+      ],
+      "roleSummary": "Exceptional AoE off-field Electro sub-DPS (2+ targets) who also provides damage reduction and interruption resistance.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        160,
+        200
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 9
+      },
+      "talentBook": "Gold",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Lightning Prism",
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Burst lightning arcs jump to 2 additional targets (massive AoE spike).",
+          "impact": "game_changing"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Wolf’s Gravestone",
+          "Skyward Pride"
+        ],
+        "fourStar": [
+          "Serpent Spine",
+          "Akuoumaru",
+          "Sacrificial Greatsword"
+        ],
+        "f2p": [
+          "Tidal Shadow",
+          "Luxurious Sea-Lord"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Emblem of Severed Fate"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "ATK%"
+        ],
+        "goblet": [
+          "Electro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_electro",
+        "taser_core",
+        "interruption_res"
+      ]
+    },
+    "raiden_shogun": {
+      "id": "raiden_shogun",
+      "name": "Raiden Shogun",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Polearm",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [
+        "buffer",
+        "enabler"
+      ],
+      "roleSummary": "Dual-role Electro powerhouse: on-field Burst carry who restores team Energy, or full-EM Hyperbloom trigger.",
+      "scalingStats": [
+        "ER",
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        220,
+        270
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Light",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Storm Beads",
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Burst ignores 60% of enemy DEF (~40%+ personal DPS gain).",
+          "impact": "game_changing"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Engulfing Lightning",
+          "Staff of Homa"
+        ],
+        "fourStar": [
+          "The Catch",
+          "Dragon’s Bane (Hyperbloom)"
+        ],
+        "f2p": [
+          "The Catch"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Emblem of Severed Fate",
+          "4pc Flower of Paradise Lost (Hyperbloom)"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "ATK%"
+        ],
+        "goblet": [
+          "Electro DMG Bonus%",
+          "ATK%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "electro_dps",
+        "national_core",
+        "hyperbloom_trigger",
+        "team_battery",
+        "overload_core"
+      ]
+    },
+    "nahida": {
+      "id": "nahida",
+      "name": "Nahida",
+      "rarity": 5,
+      "element": "Dendro",
+      "weaponType": "Catalyst",
+      "primaryRole": "enabler",
+      "secondaryRoles": [
+        "off_field_dps",
+        "buffer"
+      ],
+      "roleSummary": "Best-in-slot Dendro applier and EM buffer. Essential anchor for Hyperbloom, Aggravate, Spread, and Nilou Bloom.",
+      "scalingStats": [
+        "EM"
+      ],
+      "erRequirement": [
+        110,
+        130
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Ingenuity",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Quelled Creeper",
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Allows Bloom/Hyperbloom/Burgeon to CRIT and shreds DEF by 30% on Quicken.",
+          "impact": "game_changing"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "A Thousand Floating Dreams",
+          "Kagura’s Verity"
+        ],
+        "fourStar": [
+          "Sacrificial Fragments",
+          "Wandering Evenstar",
+          "The Widsith"
+        ],
+        "f2p": [
+          "Magic Guide",
+          "Mappa Mare"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Deepwood Memories",
+          "4pc Gilded Dreams"
+        ],
+        "sands": [
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Elemental Mastery",
+          "Dendro DMG Bonus%"
+        ],
+        "circlet": [
+          "Elemental Mastery",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "Elemental Mastery",
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_dendro",
+        "em_buffer",
+        "deepwood_holder",
+        "hyperbloom_core",
+        "aggravate_core"
+      ]
+    },
+    "furina": {
+      "id": "furina",
+      "name": "Furina",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Sword",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "off_field_dps"
+      ],
+      "roleSummary": "Universal DMG% buffer and strong off-field Hydro sub-DPS. Pair with a team-wide healer to stack Fanfare rapidly.",
+      "scalingStats": [
+        "HP",
+        "ER"
+      ],
+      "erRequirement": [
+        160,
+        200
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 9
+      },
+      "talentBook": "Justice",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Water That Failed To Transcend",
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Grants immediate Fanfare stacks and raises the cap.",
+          "impact": "high"
+        },
+        {
+          "level": 2,
+          "summary": "Triples Fanfare gain rate and boosts Furina’s max HP.",
+          "impact": "game_changing"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Splendor of Tranquil Waters",
+          "Primordial Jade Cutter"
+        ],
+        "fourStar": [
+          "Fleuve Cendre Ferryman",
+          "Festering Desire",
+          "Favonius Sword"
+        ],
+        "f2p": [
+          "Fleuve Cendre Ferryman"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Golden Troupe"
+        ],
+        "sands": [
+          "HP%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "HP%",
+          "Hydro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "HP%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_hydro",
+        "dmg_buffer",
+        "needs_healer"
+      ]
+    },
+    "neuvillette": {
+      "id": "neuvillette",
+      "name": "Neuvillette",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Catalyst",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Premier Hydro Charged Attack hypercarry with huge AoE, self-healing, and flexible team building.",
+      "scalingStats": [
+        "HP"
+      ],
+      "erRequirement": [
+        110,
+        130
+      ],
+      "talentPriority": [
+        "normal",
+        "burst",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 6,
+        "burst": 8
+      },
+      "talentBook": "Equity",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Fontemer Unihorn",
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Grants full interruption resistance during Charged Attack and 1 free Draconic stack (ideal with Furina).",
+          "impact": "game_changing"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Tome of the Eternal Flow",
+          "Jadefall’s Splendor"
+        ],
+        "fourStar": [
+          "Sacrificial Jade",
+          "Prototype Amber",
+          "The Widsith"
+        ],
+        "f2p": [
+          "Prototype Amber"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Marechaussee Hunter"
+        ],
+        "sands": [
+          "HP%"
+        ],
+        "goblet": [
+          "Hydro DMG Bonus%",
+          "HP%"
+        ],
+        "circlet": [
+          "CRIT DMG%",
+          "CRIT Rate%",
+          "HP%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "HP%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "hydro_dps",
+        "hypercarry"
+      ]
+    },
+    "arlecchino": {
+      "id": "arlecchino",
+      "name": "Arlecchino",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Polearm",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Front-loaded Pyro Normal Attack hypercarry powered by Bond of Life. Cannot be healed by teammates in combat—prefers shields or Bennett.",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        100,
+        120
+      ],
+      "talentPriority": [
+        "normal",
+        "skill",
+        "burst"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 6,
+        "burst": 6
+      },
+      "talentBook": "Order",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Fragment of a Golden Melody",
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Boosts Masque of the Red Death DMG by 100% and adds interruption resistance.",
+          "impact": "game_changing"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Crimson Moon’s Semblance",
+          "Staff of Homa",
+          "Primordial Jade Winged-Spear"
+        ],
+        "fourStar": [
+          "Deathmatch",
+          "Ballad of the Fjords"
+        ],
+        "f2p": [
+          "White Tassel (R5)"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Fragment of Harmonic Whimsy",
+          "4pc Gladiator’s Finale"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Pyro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "pyro_dps",
+        "vaporize_dps",
+        "overload_core",
+        "hypercarry"
+      ]
+    },
+    "kazuha": {
+      "id": "kazuha",
+      "name": "Kaedehara Kazuha",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Sword",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Top-tier crowd control, Viridescent Venerer RES shredder, and Elemental DMG% buffer.",
+      "scalingStats": [
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        160,
+        180
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Diligence",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Marionette Core",
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Grants +200 Elemental Mastery to Kazuha and the active character inside his Burst.",
+          "impact": "high"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Freedom-Sworn"
+        ],
+        "fourStar": [
+          "Favonius Sword",
+          "Xiphos Moonlight",
+          "Sacrificial Sword"
+        ],
+        "f2p": [
+          "Iron Sting",
+          "Favonius Sword"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Viridescent Venerer"
+        ],
+        "sands": [
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Elemental Mastery"
+        ],
+        "circlet": [
+          "Elemental Mastery"
+        ],
+        "substats": [
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "vv_shred",
+        "dmg_buffer",
+        "grouper"
+      ]
+    },
+    "yelan": {
+      "id": "yelan",
+      "name": "Yelan",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Bow",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "buffer",
+        "enabler"
+      ],
+      "roleSummary": "High-damage off-field Hydro sub-DPS who ramps active character DMG% up to 50%. Pairs amazingly with Xingqiu or Pyro carries.",
+      "scalingStats": [
+        "HP",
+        "ER"
+      ],
+      "erRequirement": [
+        170,
+        210
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Prosperity",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Runic Fang",
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Grants a second Skill charge, drastically lowering ER needs.",
+          "impact": "game_changing"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Aqua Simulacra",
+          "Elegy for the End"
+        ],
+        "fourStar": [
+          "Favonius Warbow",
+          "Sacrificial Bow"
+        ],
+        "f2p": [
+          "Favonius Warbow",
+          "Slingshot"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Emblem of Severed Fate"
+        ],
+        "sands": [
+          "HP%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Hydro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "HP%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_hydro",
+        "dmg_buffer",
+        "vaporize_enabler"
+      ]
+    },
+    "zhongli": {
+      "id": "zhongli",
+      "name": "Zhongli",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Polearm",
+      "primaryRole": "shielder",
+      "secondaryRoles": [
+        "buffer"
+      ],
+      "roleSummary": "Strongest shield in the game with universal 20% Elemental & Physical RES shred.",
+      "scalingStats": [
+        "HP"
+      ],
+      "erRequirement": [
+        100,
+        120
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 6
+      },
+      "talentBook": "Gold",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Basalt Pillar",
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Burst refreshes his shield automatically.",
+          "impact": "moderate"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Staff of Homa"
+        ],
+        "fourStar": [
+          "Favonius Lance"
+        ],
+        "f2p": [
+          "Black Tassel"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Tenacity of the Millelith",
+          "4pc Archaic Petra"
+        ],
+        "sands": [
+          "HP%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "HP%"
+        ],
+        "substats": [
+          "HP%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "shielder",
+        "res_shred",
+        "geo_core"
+      ]
+    },
+    "xilonen": {
+      "id": "xilonen",
+      "name": "Xilonen",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Sword",
+      "primaryRole": "buffer",
+      "secondaryRoles": [
+        "healer"
+      ],
+      "roleSummary": "Premier Geo support who shreds Pyro/Hydro/Electro/Cryo/Geo RES, heals the active character, and holds Cinder City for 40% DMG Bonus.",
+      "scalingStats": [
+        "DEF",
+        "ER"
+      ],
+      "erRequirement": [
+        140,
+        170
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Kindling",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Gold-Inscribed Secret Source Core",
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Massive element-specific buffs (ATK%, HP%, CRIT DMG, Geo DMG, or Energy).",
+          "impact": "game_changing"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Peak Patrol Song"
+        ],
+        "fourStar": [
+          "Favonius Sword",
+          "Flute of Ezpitzal"
+        ],
+        "f2p": [
+          "Flute of Ezpitzal",
+          "Favonius Sword"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Scroll of the Hero of Cinder City"
+        ],
+        "sands": [
+          "DEF%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "DEF%"
+        ],
+        "circlet": [
+          "Healing Bonus%",
+          "DEF%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "DEF%"
+        ]
+      },
+      "synergyTags": [
+        "res_shred",
+        "dmg_buffer",
+        "healer",
+        "cinder_city"
+      ]
+    },
+    "mavuika": {
+      "id": "mavuika",
+      "name": "Mavuika",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Claymore",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [
+        "off_field_dps",
+        "buffer"
+      ],
+      "roleSummary": "Explosive Pyro Archon who functions as both a Melt/Vaporize hypercarry and an off-field Pyro sub-DPS + Cinder City buffer.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        100,
+        100
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 9
+      },
+      "talentBook": "Contention",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Gold-Inscribed Secret Source Core",
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Increases Base ATK, shreds DEF by 20% off-field, and boosts on-field DMG.",
+          "impact": "game_changing"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "A Thousand Blazing Suns",
+          "Beacon of the Reed Sea"
+        ],
+        "fourStar": [
+          "Serpent Spine",
+          "Mailed Flower",
+          "Earth Shaker"
+        ],
+        "f2p": [
+          "Tidal Shadow",
+          "Earth Shaker"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Obsidian Codex",
+          "4pc Scroll of the Hero of Cinder City (Support)"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Pyro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "pyro_dps",
+        "off_field_pyro",
+        "natlan_core"
+      ]
+    },
+    "citlali": {
+      "id": "citlali",
+      "name": "Citlali",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Catalyst",
+      "primaryRole": "shielder",
+      "secondaryRoles": [
+        "buffer",
+        "enabler"
+      ],
+      "roleSummary": "Cryo shielder and off-field Melt enabler who shreds Pyro & Hydro RES and buffs with Cinder City + Thrilling Tales.",
+      "scalingStats": [
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        160,
+        190
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 6
+      },
+      "talentBook": "Kindling",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Talisman of the Enigmatic Land",
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Grants +125 EM to shielded allies and doubles Pyro/Hydro RES shred to 40%.",
+          "impact": "game_changing"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Starcaller’s Watch"
+        ],
+        "fourStar": [
+          "Sacrificial Fragments",
+          "Wandering Evenstar"
+        ],
+        "f2p": [
+          "Thrilling Tales of Dragon Slayers"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Scroll of the Hero of Cinder City"
+        ],
+        "sands": [
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Elemental Mastery"
+        ],
+        "circlet": [
+          "Elemental Mastery"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "shielder",
+        "off_field_cryo",
+        "res_shred",
+        "cinder_city",
+        "natlan_core"
+      ]
+    },
+    "hu_tao": {
+      "id": "hu_tao",
+      "name": "Hu Tao",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Polearm",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Classic single-target Vaporize Pyro hypercarry who converts Max HP into massive ATK.",
+      "scalingStats": [
+        "HP",
+        "EM"
+      ],
+      "erRequirement": [
+        100,
+        120
+      ],
+      "talentPriority": [
+        "normal",
+        "skill",
+        "burst"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Diligence",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Juvenile Jade",
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Removes stamina cost on Charged Attacks during Skill.",
+          "impact": "game_changing"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Staff of Homa",
+          "Staff of the Scarlet Sands"
+        ],
+        "fourStar": [
+          "Dragon's Bane",
+          "Ballad of the Fjords",
+          "Deathmatch"
+        ],
+        "f2p": [
+          "Dragon's Bane",
+          "White Tassel"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Crimson Witch of Flames",
+          "4pc Marechaussee Hunter (with Furina)"
+        ],
+        "sands": [
+          "Elemental Mastery",
+          "HP%"
+        ],
+        "goblet": [
+          "Pyro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Elemental Mastery",
+          "HP%"
+        ]
+      },
+      "synergyTags": [
+        "pyro_dps",
+        "vaporize_dps",
+        "hypercarry"
+      ]
+    },
+    "alhaitham": {
+      "id": "alhaitham",
+      "name": "Alhaitham",
+      "rarity": 5,
+      "element": "Dendro",
+      "weaponType": "Sword",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Top-tier on-field Dendro Spread/Quickbloom DPS with flexible rotation windows.",
+      "scalingStats": [
+        "EM",
+        "ATK"
+      ],
+      "erRequirement": [
+        120,
+        140
+      ],
+      "talentPriority": [
+        "skill",
+        "normal",
+        "burst"
+      ],
+      "targetTalents": {
+        "normal": 8,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Ingenuity",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Pseudo-Stamens",
+      "keyConstellations": [
+        {
+          "level": 6,
+          "summary": "Major CRIT stats boost after generating excess mirrors.",
+          "impact": "high"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Light of Foliar Incision",
+          "Primordial Jade Cutter",
+          "Mistsplitter Reforged"
+        ],
+        "fourStar": [
+          "Wolf-Fang",
+          "Iron Sting",
+          "Toukabou Shigure"
+        ],
+        "f2p": [
+          "Harbinger of Dawn (R5)",
+          "Iron Sting"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Gilded Dreams"
+        ],
+        "sands": [
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Dendro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Elemental Mastery",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "dendro_dps",
+        "aggravate_core",
+        "hyperbloom_driver"
+      ]
+    },
+    "clorinde": {
+      "id": "clorinde",
+      "name": "Clorinde",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Sword",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Fast-paced Electro DPS with built-in self-healing who thrives in Aggravate, Quickbloom, and Chevreuse Overload.",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        100,
+        120
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Justice",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Fontemer Unihorn",
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Adds extra coordinated Electro hits during Skill.",
+          "impact": "high"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Absolution",
+          "Mistsplitter Reforged",
+          "Haran Geppaku Futsu"
+        ],
+        "fourStar": [
+          "Finale of the Deep",
+          "The Black Sword",
+          "Lion’s Roar"
+        ],
+        "f2p": [
+          "Finale of the Deep"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Fragment of Harmonic Whimsy",
+          "4pc Thundering Fury"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "Electro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT DMG%",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "electro_dps",
+        "aggravate_core",
+        "overload_core"
+      ]
+    },
+    "ayaka": {
+      "id": "ayaka",
+      "name": "Kamisato Ayaka",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Sword",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Front-loaded Cryo Burst carry who shines in Freeze teams with Blizzard Strayer.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        130,
+        150
+      ],
+      "talentPriority": [
+        "burst",
+        "normal",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 8,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Elegance",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Perpetual Heart",
+      "keyConstellations": [
+        {
+          "level": 2,
+          "summary": "Spawns two smaller Frostflake Seki no To vortices for +40% Burst damage on large bosses.",
+          "impact": "high"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Mistsplitter Reforged",
+          "Primordial Jade Cutter"
+        ],
+        "fourStar": [
+          "Amenoma Kageuchi",
+          "Finale of the Deep"
+        ],
+        "f2p": [
+          "Amenoma Kageuchi"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Blizzard Strayer"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "Cryo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT DMG%",
+          "ATK%",
+          "Energy Recharge%",
+          "CRIT Rate%"
+        ]
+      },
+      "synergyTags": [
+        "cryo_dps",
+        "freeze_core"
+      ]
+    },
+    "kokomi": {
+      "id": "kokomi",
+      "name": "Sangonomiya Kokomi",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Catalyst",
+      "primaryRole": "healer",
+      "secondaryRoles": [
+        "enabler"
+      ],
+      "roleSummary": "Top-tier off-field Hydro applier and comfort healer for Freeze, Nilou Bloom, and Mono Hydro.",
+      "scalingStats": [
+        "HP",
+        "ER"
+      ],
+      "erRequirement": [
+        150,
+        180
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Transience",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Dew of Repudiation",
+      "keyConstellations": [],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Everlasting Moonglow"
+        ],
+        "fourStar": [
+          "Prototype Amber",
+          "Sacrificial Fragments"
+        ],
+        "f2p": [
+          "Thrilling Tales of Dragon Slayers",
+          "Prototype Amber"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Tenacity of the Millelith",
+          "4pc Ocean-Hued Clam"
+        ],
+        "sands": [
+          "HP%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "Healing Bonus%"
+        ],
+        "substats": [
+          "HP%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_hydro",
+        "healer",
+        "freeze_core"
+      ]
+    },
+    "keqing": {
+      "id": "keqing",
+      "name": "Keqing",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Sword",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Quick-swap Electro DPS who revived with Dendro Aggravate and Fischl A4 synergy.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        100,
+        120
+      ],
+      "talentPriority": [
+        "normal",
+        "burst",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 8,
+        "skill": 8,
+        "burst": 8
+      },
+      "talentBook": "Prosperity",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Lightning Prism",
+      "keyConstellations": [],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Mistsplitter Reforged",
+          "Primordial Jade Cutter"
+        ],
+        "fourStar": [
+          "Lion’s Roar",
+          "The Black Sword",
+          "Wolf-Fang"
+        ],
+        "f2p": [
+          "Lion’s Roar",
+          "Harbinger of Dawn"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Thundering Fury"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Electro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "electro_dps",
+        "aggravate_core"
+      ]
+    },
+    "jean": {
+      "id": "jean",
+      "name": "Jean",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Sword",
+      "primaryRole": "healer",
+      "secondaryRoles": [
+        "buffer"
+      ],
+      "roleSummary": "Instant team-wide Burst healer and Viridescent Venerer holder — one of Furina’s best partners.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        160,
+        200
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 6,
+        "burst": 8
+      },
+      "talentBook": "Resistance",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Hurricane Seed",
+      "keyConstellations": [
+        {
+          "level": 4,
+          "summary": "Shreds Anemo RES by 40% inside her Burst.",
+          "impact": "high"
+        }
+      ],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Skyward Blade"
+        ],
+        "fourStar": [
+          "Favonius Sword",
+          "Amenoma Kageuchi"
+        ],
+        "f2p": [
+          "Amenoma Kageuchi",
+          "Favonius Sword"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Viridescent Venerer"
+        ],
+        "sands": [
+          "Energy Recharge%",
+          "ATK%"
+        ],
+        "goblet": [
+          "ATK%"
+        ],
+        "circlet": [
+          "Healing Bonus%",
+          "ATK%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "vv_shred",
+        "healer",
+        "team_healer"
+      ]
+    },
+    "columbina": {
+      "id": "columbina",
+      "name": "Columbina",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Catalyst",
+      "primaryRole": "enabler",
+      "secondaryRoles": [
+        "buffer",
+        "off_field_dps"
+      ],
+      "roleSummary": "Premier Lunar reaction anchor who enables Lunar-Bloom, Lunar-Charged, and Lunar-Crystallize teams with off-field Hydro and team buffs.",
+      "scalingStats": [
+        "HP",
+        "EM",
+        "ER"
+      ],
+      "erRequirement": [
+        150,
+        180
+      ],
+      "talentPriority": [
+        "burst",
+        "skill",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 9
+      },
+      "talentBook": "Order",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Fontemer Unihorn",
+      "keyConstellations": [],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Splendor of Tranquil Waters",
+          "A Thousand Floating Dreams"
+        ],
+        "fourStar": [
+          "Sacrificial Fragments",
+          "Prototype Amber",
+          "Favonius Codex"
+        ],
+        "f2p": [
+          "Prototype Amber",
+          "Thrilling Tales of Dragon Slayers"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Golden Troupe",
+          "4pc Noblesse Oblige"
+        ],
+        "sands": [
+          "HP%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Hydro DMG Bonus%",
+          "HP%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "HP%",
+          "CRIT Rate%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "off_field_hydro",
+        "lunar_enabler",
+        "dmg_buffer"
+      ]
+    },
+    "zibai": {
+      "id": "zibai",
+      "name": "Zibai",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Sword",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Top-tier Geo carry built around Lunar-Crystallize reactions with strong DEF scaling and high AoE damage.",
+      "scalingStats": [
+        "DEF"
+      ],
+      "erRequirement": [
+        110,
+        130
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 8,
+        "skill": 9,
+        "burst": 9
+      },
+      "talentBook": "Prosperity",
+      "talentDomainDays": "Mon/Thu",
+      "bossMaterial": "Basalt Pillar",
+      "keyConstellations": [],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Uraku Misugiri",
+          "Peak Patrol Song"
+        ],
+        "fourStar": [
+          "Flute of Ezpitzal",
+          "Cinnabar Spindle"
+        ],
+        "f2p": [
+          "Flute of Ezpitzal",
+          "Harbinger of Dawn"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Husk of Opulent Dreams",
+          "4pc Marechaussee Hunter"
+        ],
+        "sands": [
+          "DEF%"
+        ],
+        "goblet": [
+          "Geo DMG Bonus%",
+          "DEF%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "DEF%",
+          "Energy Recharge%"
+        ]
+      },
+      "synergyTags": [
+        "geo_dps",
+        "lunar_crystallize"
+      ]
+    },
+    "nefer": {
+      "id": "nefer",
+      "name": "Nefer",
+      "rarity": 5,
+      "element": "Dendro",
+      "weaponType": "Catalyst",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Premier Dendro carry for Lunar-Bloom teams, capitalizing on Dendro-Hydro Nod Krai reaction scaling.",
+      "scalingStats": [
+        "EM",
+        "ATK"
+      ],
+      "erRequirement": [
+        110,
+        130
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 8,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Ingenuity",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "Quelled Creeper",
+      "keyConstellations": [],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "A Thousand Floating Dreams",
+          "Kagura’s Verity"
+        ],
+        "fourStar": [
+          "Sacrificial Fragments",
+          "The Widsith"
+        ],
+        "f2p": [
+          "Mappa Mare",
+          "Magic Guide"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Gilded Dreams",
+          "4pc Flower of Paradise Lost"
+        ],
+        "sands": [
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Dendro DMG Bonus%",
+          "Elemental Mastery"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Elemental Mastery"
+        ],
+        "substats": [
+          "Elemental Mastery",
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ]
+      },
+      "synergyTags": [
+        "dendro_dps",
+        "lunar_bloom"
+      ]
+    },
+    "flins": {
+      "id": "flins",
+      "name": "Flins",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Polearm",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Electro carry specializing in Lunar-Charged (Electro-Charged) multi-target encounters.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        110,
+        130
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 8,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Light",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Storm Beads",
+      "keyConstellations": [],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Staff of the Scarlet Sands",
+          "Staff of Homa"
+        ],
+        "fourStar": [
+          "Ballad of the Fjords",
+          "Dragon's Bane"
+        ],
+        "f2p": [
+          "Kitain Cross Spear",
+          "The Catch"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Thundering Fury",
+          "4pc Gilded Dreams"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Electro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Elemental Mastery",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "electro_dps",
+        "lunar_charged"
+      ]
+    },
+    "ineffa": {
+      "id": "ineffa",
+      "name": "Ineffa",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Polearm",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "enabler",
+        "shielder"
+      ],
+      "roleSummary": "Core Lunar-Charged off-field Electro enabler and sustain partner.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        150,
+        180
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Light",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Storm Beads",
+      "keyConstellations": [],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Engulfing Lightning",
+          "Staff of the Scarlet Sands"
+        ],
+        "fourStar": [
+          "Favonius Lance",
+          "Ballad of the Fjords"
+        ],
+        "f2p": [
+          "Favonius Lance",
+          "Kitain Cross Spear"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Golden Troupe",
+          "4pc Gilded Dreams"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Electro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "off_field_electro",
+        "lunar_charged"
+      ]
+    },
+    "skirk": {
+      "id": "skirk",
+      "name": "Skirk",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Sword",
+      "primaryRole": "on_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "High-ceiling Cryo hypercarry who excels in Freeze and Cryo-centric compositions.",
+      "scalingStats": [
+        "ATK"
+      ],
+      "erRequirement": [
+        100,
+        120
+      ],
+      "talentPriority": [
+        "normal",
+        "burst",
+        "skill"
+      ],
+      "targetTalents": {
+        "normal": 9,
+        "skill": 8,
+        "burst": 9
+      },
+      "talentBook": "Order",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Fontemer Unihorn",
+      "keyConstellations": [],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Mistsplitter Reforged",
+          "Primordial Jade Cutter"
+        ],
+        "fourStar": [
+          "Finale of the Deep",
+          "The Black Sword"
+        ],
+        "f2p": [
+          "Finale of the Deep",
+          "Amenoma Kageuchi"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Finale of the Deep Galleries",
+          "4pc Blizzard Strayer"
+        ],
+        "sands": [
+          "ATK%"
+        ],
+        "goblet": [
+          "Cryo DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT DMG%",
+          "CRIT Rate%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "cryo_dps",
+        "freeze_core"
+      ]
+    },
+    "nilou": {
+      "id": "nilou",
+      "name": "Nilou",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Sword",
+      "primaryRole": "enabler",
+      "secondaryRoles": [
+        "buffer"
+      ],
+      "roleSummary": "Transforms Dendro-Hydro Bloom reactions into Bountiful Cores and supports Lunar-Bloom setups.",
+      "scalingStats": [
+        "HP"
+      ],
+      "erRequirement": [
+        100,
+        120
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 8,
+        "burst": 6
+      },
+      "talentBook": "Praxis",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Perpetual Caliber",
+      "keyConstellations": [],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Key of Khaj-Nisut"
+        ],
+        "fourStar": [
+          "Dockhand’s Assistant",
+          "Iron Sting"
+        ],
+        "f2p": [
+          "Iron Sting",
+          "Toukabou Shigure"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "2pc Tenacity of the Millelith + 2pc Vourukasha’s Glow"
+        ],
+        "sands": [
+          "HP%"
+        ],
+        "goblet": [
+          "HP%"
+        ],
+        "circlet": [
+          "HP%"
+        ],
+        "substats": [
+          "HP%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "off_field_hydro",
+        "lunar_bloom",
+        "bloom_core"
+      ]
+    },
+    "yae_miko": {
+      "id": "yae_miko",
+      "name": "Yae Miko",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Catalyst",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [],
+      "roleSummary": "Sustained off-field Electro turret DPS for Aggravate, Spread, and Stellar-Conduct teams.",
+      "scalingStats": [
+        "ATK",
+        "EM"
+      ],
+      "erRequirement": [
+        130,
+        150
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 8
+      },
+      "talentBook": "Light",
+      "talentDomainDays": "Wed/Sat",
+      "bossMaterial": "Dragonheir’s False Fin",
+      "keyConstellations": [],
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Kagura’s Verity",
+          "Skyward Atlas"
+        ],
+        "fourStar": [
+          "The Widsith",
+          "Solar Pearl"
+        ],
+        "f2p": [
+          "Hakushin Ring",
+          "Mappa Mare"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Golden Troupe",
+          "4pc Gilded Dreams"
+        ],
+        "sands": [
+          "ATK%",
+          "Elemental Mastery"
+        ],
+        "goblet": [
+          "Electro DMG Bonus%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%",
+          "Elemental Mastery"
+        ]
+      },
+      "synergyTags": [
+        "off_field_electro",
+        "aggravate_core"
+      ]
+    }
+  },
+  "archetypes": [
+    {
+      "id": "rational",
+      "name": "Raiden National (Rational)",
+      "reactionFocus": "Overload + Vaporize",
+      "difficulty": "Beginner-Friendly",
+      "description": "One of the easiest, highest-value teams in Genshin. Raiden fuels everyone’s Bursts while Xiangling and Xingqiu trigger nonstop Vaporize/Overload.",
+      "metaTierScore": 92,
+      "slots": [
+        {
+          "label": "On-Field Driver / Battery",
+          "requiredRoles": [
+            "on_field_dps"
+          ],
+          "preferredIds": [
+            "raiden_shogun"
+          ],
+          "allowedElements": [
+            "Electro"
+          ]
+        },
+        {
+          "label": "Off-Field Pyro DPS",
+          "requiredRoles": [
+            "off_field_dps"
+          ],
+          "preferredIds": [
+            "xiangling"
+          ],
+          "allowedElements": [
+            "Pyro"
+          ]
+        },
+        {
+          "label": "Off-Field Hydro Applier",
+          "requiredRoles": [
+            "off_field_dps",
+            "enabler"
+          ],
+          "preferredIds": [
+            "xingqiu",
+            "yelan"
+          ],
+          "allowedElements": [
+            "Hydro"
+          ]
+        },
+        {
+          "label": "ATK Buffer & Healer",
+          "requiredRoles": [
+            "buffer",
+            "healer"
+          ],
+          "preferredIds": [
+            "bennett"
+          ],
+          "allowedElements": [
+            "Pyro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classic_national",
+      "name": "Classic National (Sucrose/Kazuha)",
+      "reactionFocus": "Vaporize + Swirl",
+      "difficulty": "Intermediate",
+      "description": "Fully 4-star accessible powerhouse. Sucrose swirls Pyro/Hydro and shares EM to supercharge Xiangling’s Vaporize damage.",
+      "metaTierScore": 88,
+      "slots": [
+        {
+          "label": "Anemo VV Grouper / Driver",
+          "requiredRoles": [
+            "buffer",
+            "enabler"
+          ],
+          "preferredIds": [
+            "sucrose",
+            "kazuha"
+          ],
+          "allowedElements": [
+            "Anemo"
+          ]
+        },
+        {
+          "label": "Off-Field Pyro DPS",
+          "requiredRoles": [
+            "off_field_dps"
+          ],
+          "preferredIds": [
+            "xiangling"
+          ],
+          "allowedElements": [
+            "Pyro"
+          ]
+        },
+        {
+          "label": "Off-Field Hydro Applier",
+          "requiredRoles": [
+            "off_field_dps",
+            "enabler"
+          ],
+          "preferredIds": [
+            "xingqiu",
+            "yelan"
+          ],
+          "allowedElements": [
+            "Hydro"
+          ]
+        },
+        {
+          "label": "ATK Buffer & Healer",
+          "requiredRoles": [
+            "buffer",
+            "healer"
+          ],
+          "preferredIds": [
+            "bennett"
+          ],
+          "allowedElements": [
+            "Pyro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hyperbloom",
+      "name": "Hyperbloom Core",
+      "reactionFocus": "Hyperbloom",
+      "difficulty": "Beginner-Friendly",
+      "description": "Extremely resin-efficient team. Kuki Shinobu (or full-EM Raiden) only needs Level 90 and Elemental Mastery to deal massive homing Dendro damage.",
+      "metaTierScore": 95,
+      "slots": [
+        {
+          "label": "Dendro Enabler",
+          "requiredRoles": [
+            "enabler",
+            "on_field_dps",
+            "healer"
+          ],
+          "preferredIds": [
+            "nahida",
+            "alhaitham",
+            "yaoyao"
+          ],
+          "allowedElements": [
+            "Dendro"
+          ]
+        },
+        {
+          "label": "Hydro Applier",
+          "requiredRoles": [
+            "off_field_dps",
+            "enabler",
+            "on_field_dps"
+          ],
+          "preferredIds": [
+            "xingqiu",
+            "yelan",
+            "kokomi",
+            "furina"
+          ],
+          "allowedElements": [
+            "Hydro"
+          ]
+        },
+        {
+          "label": "Electro Hyperbloom Trigger",
+          "requiredRoles": [
+            "enabler",
+            "on_field_dps"
+          ],
+          "preferredIds": [
+            "kuki_shinobu",
+            "raiden_shogun"
+          ],
+          "preferredTags": [
+            "hyperbloom_trigger"
+          ],
+          "allowedElements": [
+            "Electro"
+          ]
+        },
+        {
+          "label": "Flex (Sub-DPS / Sustain / Dendro)",
+          "requiredRoles": [
+            "off_field_dps",
+            "healer",
+            "shielder",
+            "on_field_dps",
+            "enabler"
+          ],
+          "preferredIds": [
+            "yelan",
+            "xingqiu",
+            "alhaitham",
+            "zhongli",
+            "fischl",
+            "yaoyao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neuvillette_hyper",
+      "name": "Neuvillette Furina Hypercarry",
+      "reactionFocus": "Hydro Resonance + Swirl/Cinder",
+      "difficulty": "Beginner-Friendly",
+      "description": "Unmatched AoE comfort and damage. Furina + Xilonen/Kazuha stack massive DMG% and RES shred for Neuvillette.",
+      "metaTierScore": 98,
+      "slots": [
+        {
+          "label": "Hydro Hypercarry",
+          "requiredRoles": [
+            "on_field_dps"
+          ],
+          "preferredIds": [
+            "neuvillette"
+          ],
+          "allowedElements": [
+            "Hydro"
+          ]
+        },
+        {
+          "label": "Hydro Buffer / Sub-DPS",
+          "requiredRoles": [
+            "buffer",
+            "off_field_dps"
+          ],
+          "preferredIds": [
+            "furina",
+            "yelan"
+          ],
+          "allowedElements": [
+            "Hydro"
+          ]
+        },
+        {
+          "label": "RES Shredder / Buffer",
+          "requiredRoles": [
+            "buffer",
+            "healer"
+          ],
+          "preferredIds": [
+            "xilonen",
+            "kazuha",
+            "jean",
+            "sucrose"
+          ],
+          "allowedElements": [
+            "Geo",
+            "Anemo"
+          ]
+        },
+        {
+          "label": "Shielder / Sustain / Flex",
+          "requiredRoles": [
+            "shielder",
+            "healer",
+            "buffer",
+            "off_field_dps"
+          ],
+          "preferredIds": [
+            "zhongli",
+            "citlali",
+            "layla",
+            "fischl",
+            "xiangling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pyro_vape",
+      "name": "Pyro Vaporize Carry",
+      "reactionFocus": "Vaporize",
+      "difficulty": "Intermediate",
+      "description": "Classic single-target boss melter. Pair a Pyro Carry with Hydro application and RES shred/shielding.",
+      "metaTierScore": 91,
+      "slots": [
+        {
+          "label": "On-Field Pyro DPS",
+          "requiredRoles": [
+            "on_field_dps"
+          ],
+          "preferredIds": [
+            "arlecchino",
+            "hu_tao",
+            "mavuika",
+            "gaming"
+          ],
+          "allowedElements": [
+            "Pyro"
+          ]
+        },
+        {
+          "label": "Off-Field Hydro Applier",
+          "requiredRoles": [
+            "off_field_dps",
+            "enabler"
+          ],
+          "preferredIds": [
+            "xingqiu",
+            "yelan",
+            "furina"
+          ],
+          "allowedElements": [
+            "Hydro"
+          ]
+        },
+        {
+          "label": "Buffer / Shredder",
+          "requiredRoles": [
+            "buffer",
+            "healer"
+          ],
+          "preferredIds": [
+            "bennett",
+            "kazuha",
+            "xilonen",
+            "sucrose"
+          ]
+        },
+        {
+          "label": "Shielder / 2nd Hydro",
+          "requiredRoles": [
+            "shielder",
+            "off_field_dps",
+            "healer"
+          ],
+          "preferredIds": [
+            "zhongli",
+            "layla",
+            "citlali",
+            "yelan",
+            "xingqiu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mavuika_melt",
+      "name": "Pyro Melt Carry (Citlali)",
+      "reactionFocus": "Melt",
+      "difficulty": "Intermediate",
+      "description": "High-multiplier Melt composition leveraging Citlali’s Cryo application, shield, and Pyro RES shred.",
+      "metaTierScore": 96,
+      "slots": [
+        {
+          "label": "On-Field Pyro DPS",
+          "requiredRoles": [
+            "on_field_dps"
+          ],
+          "preferredIds": [
+            "mavuika",
+            "arlecchino",
+            "gaming"
+          ],
+          "allowedElements": [
+            "Pyro"
+          ]
+        },
+        {
+          "label": "Cryo Melt Enabler",
+          "requiredRoles": [
+            "shielder",
+            "off_field_dps",
+            "enabler"
+          ],
+          "preferredIds": [
+            "citlali",
+            "rosaria",
+            "layla"
+          ],
+          "allowedElements": [
+            "Cryo"
+          ]
+        },
+        {
+          "label": "RES Shredder / Buffer",
+          "requiredRoles": [
+            "buffer",
+            "healer"
+          ],
+          "preferredIds": [
+            "xilonen",
+            "kazuha",
+            "sucrose"
+          ],
+          "allowedElements": [
+            "Geo",
+            "Anemo"
+          ]
+        },
+        {
+          "label": "ATK Buffer & Healer",
+          "requiredRoles": [
+            "buffer",
+            "healer"
+          ],
+          "preferredIds": [
+            "bennett"
+          ],
+          "allowedElements": [
+            "Pyro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aggravate",
+      "name": "Keqing / Clorinde Aggravate",
+      "reactionFocus": "Quicken / Aggravate",
+      "difficulty": "Intermediate",
+      "description": "Fast, low-Energy quick-swap team. Fischl’s A4 passive triggers on every Aggravate, multiplying team DPS.",
+      "metaTierScore": 89,
+      "slots": [
+        {
+          "label": "On-Field Electro DPS",
+          "requiredRoles": [
+            "on_field_dps"
+          ],
+          "preferredIds": [
+            "clorinde",
+            "keqing"
+          ],
+          "allowedElements": [
+            "Electro"
+          ]
+        },
+        {
+          "label": "Off-Field Electro Battery",
+          "requiredRoles": [
+            "off_field_dps"
+          ],
+          "preferredIds": [
+            "fischl",
+            "beidou"
+          ],
+          "allowedElements": [
+            "Electro"
+          ]
+        },
+        {
+          "label": "Dendro Enabler",
+          "requiredRoles": [
+            "enabler",
+            "healer"
+          ],
+          "preferredIds": [
+            "nahida",
+            "yaoyao"
+          ],
+          "allowedElements": [
+            "Dendro"
+          ]
+        },
+        {
+          "label": "Anemo VV / Geo Buffer",
+          "requiredRoles": [
+            "buffer",
+            "healer",
+            "shielder"
+          ],
+          "preferredIds": [
+            "kazuha",
+            "sucrose",
+            "xilonen",
+            "zhongli",
+            "jean"
+          ],
+          "allowedElements": [
+            "Anemo",
+            "Geo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chevreuse_overload",
+      "name": "Chevreuse Overload",
+      "reactionFocus": "Overload (Pyro + Electro Only)",
+      "difficulty": "Beginner-Friendly",
+      "description": "Restricts the team to Pyro + Electro so Chevreuse provides permanent 40% Pyro/Electro RES shred, healing, and ATK buffs.",
+      "metaTierScore": 90,
+      "slots": [
+        {
+          "label": "On-Field Pyro/Electro DPS",
+          "requiredRoles": [
+            "on_field_dps"
+          ],
+          "preferredIds": [
+            "arlecchino",
+            "clorinde",
+            "raiden_shogun",
+            "mavuika"
+          ],
+          "allowedElements": [
+            "Pyro",
+            "Electro"
+          ]
+        },
+        {
+          "label": "Chevreuse (Overload Anchor)",
+          "requiredRoles": [
+            "buffer",
+            "healer"
+          ],
+          "preferredIds": [
+            "chevreuse"
+          ],
+          "allowedElements": [
+            "Pyro"
+          ]
+        },
+        {
+          "label": "Off-Field Pyro/Electro",
+          "requiredRoles": [
+            "off_field_dps"
+          ],
+          "preferredIds": [
+            "fischl",
+            "xiangling",
+            "beidou",
+            "mavuika"
+          ],
+          "allowedElements": [
+            "Pyro",
+            "Electro"
+          ]
+        },
+        {
+          "label": "ATK Buffer / Sub-DPS",
+          "requiredRoles": [
+            "buffer",
+            "off_field_dps",
+            "healer"
+          ],
+          "preferredIds": [
+            "bennett",
+            "fischl",
+            "beidou",
+            "xiangling"
+          ],
+          "allowedElements": [
+            "Pyro",
+            "Electro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ayaka_freeze",
+      "name": "Ayaka Freeze",
+      "reactionFocus": "Freeze",
+      "difficulty": "Intermediate",
+      "description": "Freezes enemies in place so Ayaka’s Burst lands every tick and Blizzard Strayer grants +40% free CRIT Rate.",
+      "metaTierScore": 84,
+      "slots": [
+        {
+          "label": "On-Field Cryo DPS",
+          "requiredRoles": [
+            "on_field_dps"
+          ],
+          "preferredIds": [
+            "ayaka"
+          ],
+          "allowedElements": [
+            "Cryo"
+          ]
+        },
+        {
+          "label": "Hydro Freeze Enabler",
+          "requiredRoles": [
+            "healer",
+            "buffer",
+            "off_field_dps"
+          ],
+          "preferredIds": [
+            "kokomi",
+            "furina",
+            "xingqiu",
+            "yelan"
+          ],
+          "allowedElements": [
+            "Hydro"
+          ]
+        },
+        {
+          "label": "Anemo VV Grouper",
+          "requiredRoles": [
+            "buffer",
+            "healer"
+          ],
+          "preferredIds": [
+            "kazuha",
+            "sucrose",
+            "jean"
+          ],
+          "allowedElements": [
+            "Anemo"
+          ]
+        },
+        {
+          "label": "Cryo Battery / Sub-DPS",
+          "requiredRoles": [
+            "off_field_dps",
+            "shielder"
+          ],
+          "preferredIds": [
+            "rosaria",
+            "layla",
+            "citlali"
+          ],
+          "allowedElements": [
+            "Cryo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lunar_crystallize",
+      "name": "Lunar-Crystallize (Zibai Carry)",
+      "reactionFocus": "Lunar-Crystallize",
+      "difficulty": "Intermediate",
+      "description": "Top-tier Geo/Hydro reaction team pairing Zibai’s high DEF-scaling AoE damage with Columbina’s Lunar-Crystallize enabling.",
+      "metaTierScore": 98,
+      "slots": [
+        {
+          "label": "On-Field Geo Carry",
+          "requiredRoles": [
+            "on_field_dps"
+          ],
+          "preferredIds": [
+            "zibai"
+          ],
+          "allowedElements": [
+            "Geo"
+          ]
+        },
+        {
+          "label": "Lunar Hydro Enabler",
+          "requiredRoles": [
+            "enabler",
+            "buffer",
+            "off_field_dps"
+          ],
+          "preferredIds": [
+            "columbina",
+            "furina",
+            "yelan"
+          ],
+          "allowedElements": [
+            "Hydro"
+          ]
+        },
+        {
+          "label": "Geo Support / Buffer",
+          "requiredRoles": [
+            "buffer",
+            "shielder",
+            "healer"
+          ],
+          "preferredIds": [
+            "xilonen",
+            "zhongli"
+          ],
+          "allowedElements": [
+            "Geo"
+          ]
+        },
+        {
+          "label": "Flex Buffer / Sustain",
+          "requiredRoles": [
+            "buffer",
+            "healer",
+            "shielder",
+            "off_field_dps"
+          ],
+          "preferredIds": [
+            "bennett",
+            "furina",
+            "fischl",
+            "zhongli"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lunar_bloom",
+      "name": "Lunar-Bloom (Nefer Carry)",
+      "reactionFocus": "Lunar-Bloom",
+      "difficulty": "Intermediate",
+      "description": "Premier Dendro-Hydro Lunar-Bloom composition combining Nefer, Columbina, and Nilou/Nahida.",
+      "metaTierScore": 97,
+      "slots": [
+        {
+          "label": "On-Field Dendro Carry",
+          "requiredRoles": [
+            "on_field_dps"
+          ],
+          "preferredIds": [
+            "nefer",
+            "alhaitham"
+          ],
+          "allowedElements": [
+            "Dendro"
+          ]
+        },
+        {
+          "label": "Lunar Hydro Enabler",
+          "requiredRoles": [
+            "enabler",
+            "buffer",
+            "off_field_dps"
+          ],
+          "preferredIds": [
+            "columbina",
+            "furina",
+            "kokomi",
+            "xingqiu"
+          ],
+          "allowedElements": [
+            "Hydro"
+          ]
+        },
+        {
+          "label": "Bloom / Dendro Buffer",
+          "requiredRoles": [
+            "enabler",
+            "buffer",
+            "healer"
+          ],
+          "preferredIds": [
+            "nilou",
+            "nahida",
+            "yaoyao"
+          ],
+          "allowedElements": [
+            "Hydro",
+            "Dendro"
+          ]
+        },
+        {
+          "label": "Dendro / Sustain Flex",
+          "requiredRoles": [
+            "enabler",
+            "healer",
+            "shielder",
+            "buffer"
+          ],
+          "preferredIds": [
+            "nahida",
+            "yaoyao",
+            "kokomi",
+            "zhongli"
+          ],
+          "allowedElements": [
+            "Dendro",
+            "Hydro",
+            "Geo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lunar_charged",
+      "name": "Lunar-Charged (Flins + Ineffa)",
+      "reactionFocus": "Lunar-Charged (Electro-Charged)",
+      "difficulty": "Beginner-Friendly",
+      "description": "Continuous Electro-Charged AoE team leveraging Flins, Ineffa, Columbina, and Anemo VV shred.",
+      "metaTierScore": 95,
+      "slots": [
+        {
+          "label": "On-Field Electro Carry",
+          "requiredRoles": [
+            "on_field_dps"
+          ],
+          "preferredIds": [
+            "flins",
+            "clorinde",
+            "raiden_shogun"
+          ],
+          "allowedElements": [
+            "Electro"
+          ]
+        },
+        {
+          "label": "Off-Field Electro Enabler",
+          "requiredRoles": [
+            "off_field_dps",
+            "enabler"
+          ],
+          "preferredIds": [
+            "ineffa",
+            "fischl",
+            "beidou",
+            "yae_miko"
+          ],
+          "allowedElements": [
+            "Electro"
+          ]
+        },
+        {
+          "label": "Lunar Hydro Enabler",
+          "requiredRoles": [
+            "enabler",
+            "buffer",
+            "off_field_dps",
+            "healer"
+          ],
+          "preferredIds": [
+            "columbina",
+            "furina",
+            "xingqiu",
+            "yelan",
+            "kokomi"
+          ],
+          "allowedElements": [
+            "Hydro"
+          ]
+        },
+        {
+          "label": "Anemo VV Shredder",
+          "requiredRoles": [
+            "buffer",
+            "healer"
+          ],
+          "preferredIds": [
+            "sucrose",
+            "kazuha",
+            "jean"
+          ],
+          "allowedElements": [
+            "Anemo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skirk_freeze",
+      "name": "Skirk Cryo Freeze",
+      "reactionFocus": "Freeze",
+      "difficulty": "Intermediate",
+      "description": "High-damage Cryo hypercarry composition pairing Skirk with Hydro application and RES shred.",
+      "metaTierScore": 94,
+      "slots": [
+        {
+          "label": "On-Field Cryo Carry",
+          "requiredRoles": [
+            "on_field_dps"
+          ],
+          "preferredIds": [
+            "skirk",
+            "ayaka"
+          ],
+          "allowedElements": [
+            "Cryo"
+          ]
+        },
+        {
+          "label": "Hydro Buffer / Enabler",
+          "requiredRoles": [
+            "buffer",
+            "off_field_dps",
+            "healer",
+            "enabler"
+          ],
+          "preferredIds": [
+            "furina",
+            "columbina",
+            "kokomi",
+            "yelan",
+            "xingqiu"
+          ],
+          "allowedElements": [
+            "Hydro"
+          ]
+        },
+        {
+          "label": "RES Shredder / Healer",
+          "requiredRoles": [
+            "buffer",
+            "healer"
+          ],
+          "preferredIds": [
+            "xilonen",
+            "kazuha",
+            "jean",
+            "sucrose"
+          ],
+          "allowedElements": [
+            "Geo",
+            "Anemo"
+          ]
+        },
+        {
+          "label": "Cryo Sub-DPS / Shielder",
+          "requiredRoles": [
+            "off_field_dps",
+            "shielder",
+            "buffer"
+          ],
+          "preferredIds": [
+            "citlali",
+            "rosaria",
+            "layla"
+          ],
+          "allowedElements": [
+            "Cryo"
+          ]
+        }
+      ]
+    }
+  ]
+}

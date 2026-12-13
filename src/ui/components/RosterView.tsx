@@ -1,8 +1,14 @@
 import { useMemo, useState } from 'react';
 import { Download, LayoutGrid, List, RefreshCw, Search, Users } from 'lucide-react';
 import { findCharacterKnowledge } from '../../data/characters';
-import { downloadCharacterKnowledgeFromGitHub } from '../../services/knowledgeDownloader';
-import { saveDownloadedKnowledge } from '../../storage/knowledgeStore';
+import {
+  downloadCharacterKnowledgeFromGitHub,
+  downloadRemoteMetaFeed,
+} from '../../services/knowledgeDownloader';
+import {
+  saveDownloadedArchetypes,
+  saveDownloadedKnowledge,
+} from '../../storage/knowledgeStore';
 import type { CharacterRole, ElementType } from '../../types/knowledge';
 import type { OwnedCharacter } from '../../types/player';
 import { ELEMENT_STYLES, ROLE_LABELS } from '../utils/elementColors';
@@ -72,12 +78,22 @@ export function RosterView({
 
   const handleKnowledgeSync = async () => {
     if (!canUpdateKnowledge || batchProgress) return;
-    const targets = isInitialDownload && missingChars.length > 0 ? missingChars : characters;
-    let done = 0;
+    setBatchProgress('Fetching latest meta teams...');
+
+    const remoteMeta = await downloadRemoteMetaFeed();
     const downloadedMap: Record<
       string,
       Awaited<ReturnType<typeof downloadCharacterKnowledgeFromGitHub>>
-    > = {};
+    > = { ...(remoteMeta?.characters ?? {}) };
+
+    if (remoteMeta?.archetypes?.length) {
+      await saveDownloadedArchetypes(remoteMeta.archetypes);
+    }
+
+    const targets = characters.filter(
+      (c) => !findCharacterKnowledge(c.id) && !downloadedMap[c.id],
+    );
+    let done = 0;
 
     for (const c of targets) {
       setBatchProgress(`Fetching ${done + 1}/${targets.length}: ${c.name}`);

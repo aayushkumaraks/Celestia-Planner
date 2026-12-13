@@ -6,11 +6,34 @@ import type {
   ElementType,
   ScalingStat,
   TalentKey,
+  TeamArchetype,
   WeaponType,
 } from '../types/knowledge';
 
+const REMOTE_META_FEED_URL =
+  'https://raw.githubusercontent.com/aayushkumaraks/Celestia-Planner/main/public-data/meta.json';
+
 const GENSHIN_DB_BASE =
   'https://raw.githubusercontent.com/theBowja/genshin-db/main/src/data/English';
+
+export interface RemoteMetaFeed {
+  version: number;
+  updatedAt: string;
+  characters: Record<string, CharacterKnowledge>;
+  archetypes: TeamArchetype[];
+}
+
+export async function downloadRemoteMetaFeed(): Promise<RemoteMetaFeed | null> {
+  try {
+    const res = await fetch(REMOTE_META_FEED_URL, { cache: 'no-store' });
+    if (!res.ok) return null;
+    const json = (await res.json()) as RemoteMetaFeed;
+    if (!json || typeof json !== 'object') return null;
+    return json;
+  } catch {
+    return null;
+  }
+}
 
 export interface GenshinDbCharacterRaw {
   name: string;

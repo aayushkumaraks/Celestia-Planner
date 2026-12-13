@@ -313,4 +313,157 @@ export const TEAM_ARCHETYPES: TeamArchetype[] = [
       },
     ],
   },
+  {
+    id: 'lunar_crystallize',
+    name: 'Lunar-Crystallize (Zibai Carry)',
+    reactionFocus: 'Lunar-Crystallize',
+    difficulty: 'Intermediate',
+    description:
+      'Top-tier Geo/Hydro reaction team pairing Zibai’s high DEF-scaling AoE damage with Columbina’s Lunar-Crystallize enabling.',
+    metaTierScore: 98,
+    slots: [
+      {
+        label: 'On-Field Geo Carry',
+        requiredRoles: ['on_field_dps'],
+        preferredIds: ['zibai'],
+        allowedElements: ['Geo'],
+      },
+      {
+        label: 'Lunar Hydro Enabler',
+        requiredRoles: ['enabler', 'buffer', 'off_field_dps'],
+        preferredIds: ['columbina', 'furina', 'yelan'],
+        allowedElements: ['Hydro'],
+      },
+      {
+        label: 'Geo Support / Buffer',
+        requiredRoles: ['buffer', 'shielder', 'healer'],
+        preferredIds: ['xilonen', 'zhongli'],
+        allowedElements: ['Geo'],
+      },
+      {
+        label: 'Flex Buffer / Sustain',
+        requiredRoles: ['buffer', 'healer', 'shielder', 'off_field_dps'],
+        preferredIds: ['bennett', 'furina', 'fischl', 'zhongli'],
+      },
+    ],
+  },
+  {
+    id: 'lunar_bloom',
+    name: 'Lunar-Bloom (Nefer Carry)',
+    reactionFocus: 'Lunar-Bloom',
+    difficulty: 'Intermediate',
+    description:
+      'Premier Dendro-Hydro Lunar-Bloom composition combining Nefer, Columbina, and Nilou/Nahida.',
+    metaTierScore: 97,
+    slots: [
+      {
+        label: 'On-Field Dendro Carry',
+        requiredRoles: ['on_field_dps'],
+        preferredIds: ['nefer', 'alhaitham'],
+        allowedElements: ['Dendro'],
+      },
+      {
+        label: 'Lunar Hydro Enabler',
+        requiredRoles: ['enabler', 'buffer', 'off_field_dps'],
+        preferredIds: ['columbina', 'furina', 'kokomi', 'xingqiu'],
+        allowedElements: ['Hydro'],
+      },
+      {
+        label: 'Bloom / Dendro Buffer',
+        requiredRoles: ['enabler', 'buffer', 'healer'],
+        preferredIds: ['nilou', 'nahida', 'yaoyao'],
+        allowedElements: ['Hydro', 'Dendro'],
+      },
+      {
+        label: 'Dendro / Sustain Flex',
+        requiredRoles: ['enabler', 'healer', 'shielder', 'buffer'],
+        preferredIds: ['nahida', 'yaoyao', 'kokomi', 'zhongli'],
+        allowedElements: ['Dendro', 'Hydro', 'Geo'],
+      },
+    ],
+  },
+  {
+    id: 'lunar_charged',
+    name: 'Lunar-Charged (Flins + Ineffa)',
+    reactionFocus: 'Lunar-Charged (Electro-Charged)',
+    difficulty: 'Beginner-Friendly',
+    description:
+      'Continuous Electro-Charged AoE team leveraging Flins, Ineffa, Columbina, and Anemo VV shred.',
+    metaTierScore: 95,
+    slots: [
+      {
+        label: 'On-Field Electro Carry',
+        requiredRoles: ['on_field_dps'],
+        preferredIds: ['flins', 'clorinde', 'raiden_shogun'],
+        allowedElements: ['Electro'],
+      },
+      {
+        label: 'Off-Field Electro Enabler',
+        requiredRoles: ['off_field_dps', 'enabler'],
+        preferredIds: ['ineffa', 'fischl', 'beidou', 'yae_miko'],
+        allowedElements: ['Electro'],
+      },
+      {
+        label: 'Lunar Hydro Enabler',
+        requiredRoles: ['enabler', 'buffer', 'off_field_dps', 'healer'],
+        preferredIds: ['columbina', 'furina', 'xingqiu', 'yelan', 'kokomi'],
+        allowedElements: ['Hydro'],
+      },
+      {
+        label: 'Anemo VV Shredder',
+        requiredRoles: ['buffer', 'healer'],
+        preferredIds: ['sucrose', 'kazuha', 'jean'],
+        allowedElements: ['Anemo'],
+      },
+    ],
+  },
+  {
+    id: 'skirk_freeze',
+    name: 'Skirk Cryo Freeze',
+    reactionFocus: 'Freeze',
+    difficulty: 'Intermediate',
+    description:
+      'High-damage Cryo hypercarry composition pairing Skirk with Hydro application and RES shred.',
+    metaTierScore: 94,
+    slots: [
+      {
+        label: 'On-Field Cryo Carry',
+        requiredRoles: ['on_field_dps'],
+        preferredIds: ['skirk', 'ayaka'],
+        allowedElements: ['Cryo'],
+      },
+      {
+        label: 'Hydro Buffer / Enabler',
+        requiredRoles: ['buffer', 'off_field_dps', 'healer', 'enabler'],
+        preferredIds: ['furina', 'columbina', 'kokomi', 'yelan', 'xingqiu'],
+        allowedElements: ['Hydro'],
+      },
+      {
+        label: 'RES Shredder / Healer',
+        requiredRoles: ['buffer', 'healer'],
+        preferredIds: ['xilonen', 'kazuha', 'jean', 'sucrose'],
+        allowedElements: ['Geo', 'Anemo'],
+      },
+      {
+        label: 'Cryo Sub-DPS / Shielder',
+        requiredRoles: ['off_field_dps', 'shielder', 'buffer'],
+        preferredIds: ['citlali', 'rosaria', 'layla'],
+        allowedElements: ['Cryo'],
+      },
+    ],
+  },
 ];
+
+let dynamicArchetypes: TeamArchetype[] = [];
+
+export function registerDynamicArchetypes(archetypes: TeamArchetype[]): void {
+  dynamicArchetypes = archetypes;
+}
+
+export function getTeamArchetypes(): TeamArchetype[] {
+  if (dynamicArchetypes.length === 0) return TEAM_ARCHETYPES;
+  const map = new Map<string, TeamArchetype>();
+  for (const a of TEAM_ARCHETYPES) map.set(a.id, a);
+  for (const a of dynamicArchetypes) map.set(a.id, a);
+  return Array.from(map.values());
+}
