@@ -10,7 +10,7 @@
     "build": "wxt build",
     "build:firefox": "wxt build -b firefox",
     "zip": "wxt zip",
-    "compile": "tsc --noEmit",
+    "compile": "wxt prepare && tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest"
   },
