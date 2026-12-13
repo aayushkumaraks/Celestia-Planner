@@ -208,15 +208,24 @@ function inferRoleFromKit(
   if (
     sub.includes('healing') ||
     combined.includes('regenerate hp') ||
+    combined.includes('regenerates hp') ||
     combined.includes('restore hp') ||
     combined.includes('restores hp') ||
     combined.includes('heals')
   ) {
     primaryRole = 'healer';
     scalingStats.splice(0, 1, 'HP', 'ER');
-  } else if (combined.includes('shield') && (sub.includes('hp') || sub.includes('def'))) {
+  } else if (combined.includes('shield') && (sub.includes('hp') || sub.includes('def') || combined.includes('creates a shield'))) {
     primaryRole = 'shielder';
     scalingStats.splice(0, 1, sub.includes('def') ? 'DEF' : 'HP');
+    talentPriority = ['skill', 'burst', 'normal'];
+  } else if (
+    combined.includes('even when not on the field') ||
+    combined.includes('off-field') ||
+    combined.includes('coordinated attack') ||
+    combined.includes('follows the active character')
+  ) {
+    primaryRole = 'off_field_dps';
     talentPriority = ['skill', 'burst', 'normal'];
   } else if (sub.includes('energy recharge')) {
     primaryRole = 'buffer';

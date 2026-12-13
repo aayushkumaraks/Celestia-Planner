@@ -82,6 +82,8 @@ export interface ArchetypeSlot {
   preferredIds?: string[];
   /** Number of leading preferredIds considered Meta Best-in-Slot (default 1) */
   bisCount?: number;
+  /** If true, only characters in preferredIds are allowed in this slot */
+  strictPreferred?: boolean;
 }
 
 export interface TeamArchetype {

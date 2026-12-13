@@ -57,4 +57,12 @@ describe('teamRecommender', () => {
       expect(pt.missingLabel.length).toBeGreaterThan(0);
     }
   });
+
+  it('enforces strictPreferred anchor slots (e.g. Chevreuse Overload requires Chevreuse)', () => {
+    const demo = createDemoPlayerData();
+    // Remove Chevreuse from demo roster
+    demo.characters = demo.characters.filter((c) => c.id !== 'chevreuse');
+    const teams = recommendTeams(demo);
+    expect(teams.some((t) => t.archetype.id === 'chevreuse_overload')).toBe(false);
+  });
 });

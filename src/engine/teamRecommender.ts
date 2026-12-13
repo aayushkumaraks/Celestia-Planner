@@ -27,6 +27,10 @@ function scoreCandidateForSlot(
 ): number {
   let score = 0;
 
+  if (slot.strictPreferred && (!slot.preferredIds || !slot.preferredIds.includes(char.id))) {
+    return -1; // Anchor slot requires one of preferredIds
+  }
+
   if (slot.preferredIds?.includes(char.id)) {
     const idx = slot.preferredIds.indexOf(char.id);
     score += 100 - idx * 8;
