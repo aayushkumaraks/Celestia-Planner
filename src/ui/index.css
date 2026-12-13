@@ -2,13 +2,12 @@
 
 :root {
   color-scheme: dark;
-  --gs-slate-deep: #1e2230;
-  --gs-slate-panel: #2b3145;
-  --gs-slate-card: #323950;
-  --gs-parchment: #f3ede0;
-  --gs-parchment-dark: #e6dcc8;
-  --gs-ink: #3b4252;
-  --gs-ink-muted: #646c80;
+  --gs-slate-deep: #1b1f2c;
+  --gs-slate-panel: #252b3d;
+  --gs-parchment: #f6f1e6;
+  --gs-parchment-soft: #fcf9f2;
+  --gs-ink: #2c3242;
+  --gs-ink-muted: #5c6478;
   --gs-gold: #d3bc8e;
   --gs-gold-bright: #f4d68c;
   --gs-ivory: #f5efe2;
@@ -16,96 +15,98 @@
 
 body {
   margin: 0;
-  background-color: #1c202e;
+  background-color: var(--gs-slate-deep);
   background-image:
-    radial-gradient(ellipse at top, rgba(72, 88, 132, 0.35), transparent 60%),
-    radial-gradient(circle at 80% 85%, rgba(211, 188, 142, 0.12), transparent 45%);
+    radial-gradient(ellipse at top, rgba(72, 88, 132, 0.28), transparent 55%),
+    radial-gradient(circle at 85% 85%, rgba(211, 188, 142, 0.08), transparent 45%);
   background-attachment: fixed;
   color: var(--gs-ivory);
-  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
   -webkit-font-smoothing: antialiased;
 }
 
 .gs-display {
-  font-family: Georgia, 'Palatino Linotype', 'Book Antiqua', serif;
-  letter-spacing: 0.02em;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  letter-spacing: -0.01em;
 }
 
-/* Genshin In-Game Slate Window with Double Gold Frame */
+.gs-num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Twilight Slate Container (Controls, Filters, Headers) */
 .gs-window {
-  background: linear-gradient(180deg, #2d3347 0%, #232838 100%);
-  border: 1.5px solid rgba(211, 188, 142, 0.5);
-  box-shadow:
-    0 6px 20px rgba(0, 0, 0, 0.45),
-    inset 0 0 0 2px rgba(211, 188, 142, 0.12);
+  background: linear-gradient(180deg, #2a3044 0%, #222738 100%);
+  border: 1px solid rgba(211, 188, 142, 0.35);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.28);
 }
 
-/* Genshin Adventurer Handbook Warm Parchment Card */
+/* Warm Parchment Container (60-30-10 readable surface) */
 .gs-parchment {
-  background: linear-gradient(180deg, #f7f2e7 0%, #ebe2cf 100%);
-  color: #3b4252;
-  border: 2px solid #c9b58c;
-  box-shadow:
-    0 4px 14px rgba(0, 0, 0, 0.3),
-    inset 0 0 0 1px rgba(255, 255, 255, 0.6);
+  background-color: var(--gs-parchment);
+  color: var(--gs-ink);
+  border: 1px solid #d5c5a3;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
 }
 
-/* Character Archive Card */
+/* Character Card (Clean 1px border, subtle hover elevation) */
 .gs-char-card {
-  background: linear-gradient(180deg, #f5efe2 0%, #e7decb 100%);
-  color: #333948;
-  border: 2px solid #cbb78e;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  background-color: var(--gs-parchment-soft);
+  color: var(--gs-ink);
+  border: 1px solid #d5c5a3;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.16);
   transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
 }
 
 .gs-char-card:hover {
   transform: translateY(-2px);
-  border-color: #f4d68c;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45), 0 0 0 2px rgba(244, 214, 140, 0.25);
+  border-color: #b89554;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
 }
 
-/* 5-Star & 4-Star In-Game Portrait Backgrounds */
+/* 5-Star & 4-Star Portrait Accent Bars */
 .gs-portrait-5 {
-  background: linear-gradient(135deg, #8c5a2b 0%, #c78b45 55%, #e1ab62 100%);
-  border-bottom: 2px solid #f4d68c;
+  background: linear-gradient(135deg, #9a642e 0%, #c88d44 65%, #dea85e 100%);
+  border-bottom: 1px solid rgba(244, 214, 140, 0.65);
 }
 
 .gs-portrait-4 {
-  background: linear-gradient(135deg, #5a497d 0%, #8369ad 55%, #a084cc 100%);
-  border-bottom: 2px solid #c7b0e8;
+  background: linear-gradient(135deg, #5d4c82 0%, #7f66a8 65%, #9b80c7 100%);
+  border-bottom: 1px solid rgba(199, 176, 232, 0.55);
 }
 
-/* Genshin Primary Cream Confirm Button */
+/* Primary Cream Confirm Button */
 .gs-btn-confirm {
-  background: linear-gradient(180deg, #fbf7ee 0%, #e7dcc5 100%);
-  color: #383e4d;
-  border: 1.5px solid #d3bc8e;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.28), inset 0 1px 0 #ffffff;
-  font-weight: 700;
+  background: linear-gradient(180deg, #fcf8ef 0%, #eadfcb 100%);
+  color: #2c3242;
+  border: 1px solid #cdb484;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2), inset 0 1px 0 #ffffff;
+  font-weight: 600;
 }
 
 .gs-btn-confirm:hover:not(:disabled) {
-  background: linear-gradient(180deg, #ffffff 0%, #f1e8d6 100%);
-  border-color: #f4d68c;
+  background: linear-gradient(180deg, #ffffff 0%, #f3ead8 100%);
+  border-color: #b89554;
 }
 
 .gs-btn-confirm:disabled {
-  opacity: 0.48;
+  opacity: 0.45;
   cursor: not-allowed;
 }
 
-/* Genshin Dark Slate Secondary Button */
+/* Dark Slate Secondary Button */
 .gs-btn-slate {
-  background: linear-gradient(180deg, #3c435b 0%, #2c3246 100%);
+  background: linear-gradient(180deg, #363d54 0%, #292f42 100%);
   color: #f5efe2;
-  border: 1.5px solid rgba(211, 188, 142, 0.55);
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(211, 188, 142, 0.4);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.22);
   font-weight: 600;
 }
 
 .gs-btn-slate:hover:not(:disabled) {
-  background: linear-gradient(180deg, #47506c 0%, #353c54 100%);
+  background: linear-gradient(180deg, #404863 0%, #323950 100%);
   border-color: #f4d68c;
 }
 
@@ -114,24 +115,24 @@ body {
   cursor: not-allowed;
 }
 
-/* Genshin Red Exclamation Notification Pip */
+/* Notification Pip */
 .gs-notif-pip {
-  background: #e14b42;
+  background: #dc443b;
   color: #ffffff;
   border: 1.5px solid #fff5e6;
-  box-shadow: 0 2px 6px rgba(225, 75, 66, 0.65);
+  box-shadow: 0 2px 6px rgba(220, 68, 59, 0.55);
 }
 
 ::-webkit-scrollbar {
-  width: 7px;
-  height: 7px;
+  width: 6px;
+  height: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #1c202e;
+  background: #1b1f2c;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(211, 188, 142, 0.45);
+  background: rgba(211, 188, 142, 0.35);
   border-radius: 9999px;
 }

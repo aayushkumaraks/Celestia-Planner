@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Download, RefreshCw, Search, Users } from 'lucide-react';
+import { Download, LayoutGrid, List, RefreshCw, Search, Users } from 'lucide-react';
 import { findCharacterKnowledge } from '../../data/characters';
 import { downloadCharacterKnowledgeFromGitHub } from '../../services/knowledgeDownloader';
 import { saveDownloadedKnowledge } from '../../storage/knowledgeStore';
@@ -48,6 +48,7 @@ export function RosterView({
   const [query, setQuery] = useState('');
   const [elementFilter, setElementFilter] = useState<ElementType | 'All'>('All');
   const [roleFilter, setRoleFilter] = useState<CharacterRole | 'All'>('All');
+  const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
   const [batchProgress, setBatchProgress] = useState<string | null>(null);
 
   const missingChars = useMemo(
@@ -55,9 +56,17 @@ export function RosterView({
     [characters],
   );
 
-  // If knowledge base has not been downloaded yet (or there are missing characters and never downloaded),
-  // allow "Download Knowledge Base". Once downloaded, show "Update Knowledge Base", which is ONLY
-  // enabled when the user has re-synced new/updated character data!
+  const readyCount = useMemo(
+    () => characters.filter((c) => (c.investmentScore ?? 0) >= 75).length,
+    [characters],
+  );
+
+  const avgReadiness = useMemo(() => {
+    if (characters.length === 0) return 0;
+    const sum = characters.reduce((acc, c) => acc + (c.investmentScore ?? 0), 0);
+    return Math.round(sum / characters.length);
+  }, [characters]);
+
   const isInitialDownload = !hasDownloadedKnowledge;
   const canUpdateKnowledge = isInitialDownload || hasNewSyncData;
 
@@ -109,25 +118,82 @@ export function RosterView({
   }, [characters, query, elementFilter, roleFilter]);
 
   return (
-    <div className="space-y-3">
-      {/* Search, Filters & Knowledge Base Control */}
-      <div className="gs-window space-y-2.5 rounded-xl p-3">
-        <div className="relative">
-          <Search className="pointer-events-none absolute left-3 top-2.5 h-3.5 w-3.5 text-[#d3bc8e]" />
-          <input
-            type="text"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search Character Archive..."
-            className="w-full rounded-full border border-[#d3bc8e]/40 bg-[#1e2230] py-1.5 pl-8 pr-3 text-xs text-[#f5efe2] placeholder:text-[#9ea8bd]/70 focus:border-[#f4d68c] focus:outline-none"
-          />
+    <div className="space-y-4">
+      {/* Top KPI Summary Strip (F-Pattern Scannability) */}
+      <div className="grid grid-cols-3 gap-3">
+        <div className="gs-window rounded-xl px-4 py-3">
+          <div className="text-[11px] font-medium uppercase tracking-wider text-[#b9c0d1]">
+            Companions
+          </div>
+          <div className="gs-num mt-0.5 text-xl font-bold text-[#f5efe2]">
+            {characters.length}
+          </div>
+        </div>
+        <div className="gs-window rounded-xl px-4 py-3">
+          <div className="text-[11px] font-medium uppercase tracking-wider text-[#b9c0d1]">
+            Abyss-Ready (75%+)
+          </div>
+          <div className="gs-num mt-0.5 text-xl font-bold text-emerald-300">
+            {readyCount}
+          </div>
+        </div>
+        <div className="gs-window rounded-xl px-4 py-3">
+          <div className="text-[11px] font-medium uppercase tracking-wider text-[#b9c0d1]">
+            Avg Readiness
+          </div>
+          <div className="gs-num mt-0.5 text-xl font-bold text-[#f4d68c]">
+            {avgReadiness}%
+          </div>
+        </div>
+      </div>
+
+      {/* Search, Filters & View Controls */}
+      <div className="gs-window space-y-3 rounded-xl p-4">
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="relative min-w-[200px] flex-1">
+            <Search className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-[#d3bc8e]" />
+            <input
+              type="text"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search Character Archive..."
+              className="w-full rounded-lg border border-[#d3bc8e]/35 bg-[#1b1f2c] py-2 pl-9 pr-3 text-[13px] text-[#f5efe2] placeholder:text-[#9ea8bd]/70 focus:border-[#f4d68c] focus:outline-none"
+            />
+          </div>
+
+          <div className="flex items-center rounded-lg border border-[#d3bc8e]/30 bg-[#1b1f2c] p-0.5">
+            <button
+              type="button"
+              onClick={() => setViewMode('grid')}
+              className={`rounded-md p-1.5 transition cursor-pointer ${
+                viewMode === 'grid'
+                  ? 'bg-[#363d54] text-[#f4d68c]'
+                  : 'text-[#9ea8bd] hover:text-[#f5efe2]'
+              }`}
+              title="Card Grid View"
+            >
+              <LayoutGrid className="h-4 w-4" />
+            </button>
+            <button
+              type="button"
+              onClick={() => setViewMode('list')}
+              className={`rounded-md p-1.5 transition cursor-pointer ${
+                viewMode === 'list'
+                  ? 'bg-[#363d54] text-[#f4d68c]'
+                  : 'text-[#9ea8bd] hover:text-[#f5efe2]'
+              }`}
+              title="Compact List View"
+            >
+              <List className="h-4 w-4" />
+            </button>
+          </div>
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
           <select
             value={elementFilter}
             onChange={(e) => setElementFilter(e.target.value as ElementType | 'All')}
-            className="rounded-full border border-[#d3bc8e]/35 bg-[#1e2230] px-2.5 py-1 text-[11px] text-[#f5efe2] focus:border-[#f4d68c] focus:outline-none"
+            className="rounded-lg border border-[#d3bc8e]/30 bg-[#1b1f2c] px-3 py-1.5 text-xs font-medium text-[#f5efe2] focus:border-[#f4d68c] focus:outline-none"
           >
             {ELEMENTS.map((el) => (
               <option key={el} value={el}>
@@ -139,7 +205,7 @@ export function RosterView({
           <select
             value={roleFilter}
             onChange={(e) => setRoleFilter(e.target.value as CharacterRole | 'All')}
-            className="rounded-full border border-[#d3bc8e]/35 bg-[#1e2230] px-2.5 py-1 text-[11px] text-[#f5efe2] focus:border-[#f4d68c] focus:outline-none"
+            className="rounded-lg border border-[#d3bc8e]/30 bg-[#1b1f2c] px-3 py-1.5 text-xs font-medium text-[#f5efe2] focus:border-[#f4d68c] focus:outline-none"
           >
             {ROLES.map((r) => (
               <option key={r} value={r}>
@@ -162,12 +228,12 @@ export function RosterView({
               }
               className={`${
                 isInitialDownload || hasNewSyncData ? 'gs-btn-confirm' : 'gs-btn-slate'
-              } inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] transition cursor-pointer`}
+              } inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs transition cursor-pointer`}
             >
               {isInitialDownload ? (
-                <Download className="h-3 w-3" />
+                <Download className="h-3.5 w-3.5" />
               ) : (
-                <RefreshCw className={`h-3 w-3 ${batchProgress ? 'animate-spin' : ''}`} />
+                <RefreshCw className={`h-3.5 w-3.5 ${batchProgress ? 'animate-spin' : ''}`} />
               )}
               <span>
                 {batchProgress ??
@@ -175,7 +241,6 @@ export function RosterView({
               </span>
             </button>
 
-            {/* Genshin Red Exclamation Notification Pip when new sync data is available */}
             {!isInitialDownload && hasNewSyncData && !batchProgress && (
               <span
                 className="gs-notif-pip absolute -right-1.5 -top-1.5 flex h-4 w-4 items-center justify-center rounded-full text-[10px] font-extrabold animate-bounce"
@@ -188,105 +253,172 @@ export function RosterView({
         </div>
       </div>
 
-      {/* Character Archive Cards (Parchment + 5★/4★ Portrait Header) */}
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {filtered.map((char) => {
-          const know = findCharacterKnowledge(char.id);
-          const elStyle = ELEMENT_STYLES[char.element];
-          const readiness = char.investmentScore ?? 0;
+      {/* Grid View */}
+      {viewMode === 'grid' && (
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {filtered.map((char) => {
+            const know = findCharacterKnowledge(char.id);
+            const elStyle = ELEMENT_STYLES[char.element];
+            const readiness = char.investmentScore ?? 0;
 
-          return (
-            <div
-              key={char.id}
-              onClick={() => onSelectCharacter(char)}
-              className="gs-char-card group flex cursor-pointer flex-col justify-between overflow-hidden rounded-xl"
-            >
-              {/* Rarity Top Banner */}
+            return (
               <div
-                className={`flex items-center justify-between px-3 py-2 ${
-                  char.rarity === 5 ? 'gs-portrait-5' : 'gs-portrait-4'
-                }`}
+                key={char.id}
+                onClick={() => onSelectCharacter(char)}
+                className="gs-char-card group flex cursor-pointer flex-col justify-between overflow-hidden rounded-xl"
               >
-                <div className="min-w-0">
-                  <div className="flex items-center gap-1.5">
-                    <span className="text-xs" aria-hidden="true">
-                      {elStyle.icon}
-                    </span>
-                    <h3 className="gs-display truncate text-sm font-bold text-[#fffaf0] drop-shadow-xs">
-                      {char.name}
-                    </h3>
+                {/* Rarity Header */}
+                <div
+                  className={`flex items-center justify-between px-4 py-2.5 ${
+                    char.rarity === 5 ? 'gs-portrait-5' : 'gs-portrait-4'
+                  }`}
+                >
+                  <div className="min-w-0">
+                    <div className="flex items-center gap-1.5">
+                      <span className="text-xs" aria-hidden="true">
+                        {elStyle.icon}
+                      </span>
+                      <h3 className="truncate text-sm font-bold text-[#fffaf0]">
+                        {char.name}
+                      </h3>
+                    </div>
+                    <div className="text-[11px] tracking-wider text-[#fff2cc]">
+                      {'★'.repeat(char.rarity)}
+                    </div>
                   </div>
-                  <div className="text-[10px] tracking-wider text-[#fff2cc]">
-                    {'★'.repeat(char.rarity)}
-                  </div>
+
+                  <span className="gs-num shrink-0 rounded-md bg-black/30 px-2 py-0.5 text-xs font-semibold text-[#fffaf0]">
+                    Lv.{char.level} • C{char.constellation}
+                  </span>
                 </div>
 
-                <span className="shrink-0 rounded-full border border-[#fff2cc]/40 bg-black/30 px-2 py-0.5 text-[10px] font-bold text-[#fffaf0]">
-                  Lv.{char.level} • C{char.constellation}
-                </span>
-              </div>
-
-              <div className="flex flex-1 flex-col justify-between p-3">
-                <div>
-                  <div className="flex items-center justify-between gap-2">
-                    <span className={`text-[11px] font-bold ${elStyle.text}`}>
-                      {char.element}
-                    </span>
-                    {know && (
-                      <span
-                        className={`rounded-full border px-2 py-0.5 text-[10px] font-bold ${elStyle.badge}`}
-                      >
-                        {ROLE_LABELS[know.primaryRole]}
+                <div className="flex flex-1 flex-col justify-between p-4">
+                  <div>
+                    <div className="flex items-center justify-between gap-2">
+                      <span className={`text-xs font-semibold ${elStyle.text}`}>
+                        {char.element}
                       </span>
+                      {know && (
+                        <span
+                          className={`rounded-md border px-2 py-0.5 text-[11px] font-semibold ${elStyle.badge}`}
+                        >
+                          {ROLE_LABELS[know.primaryRole]}
+                        </span>
+                      )}
+                    </div>
+
+                    {know && (
+                      <p className="mt-2 line-clamp-2 text-xs leading-relaxed text-[#525a6e]">
+                        {know.roleSummary}
+                      </p>
                     )}
                   </div>
 
-                  {know && (
-                    <p className="mt-1.5 line-clamp-2 text-[11px] leading-relaxed text-[#525a6e]">
-                      {know.roleSummary}
-                    </p>
-                  )}
-                </div>
-
-                <div className="mt-3 space-y-2">
-                  <div>
-                    <div className="mb-1 flex items-center justify-between text-[10px] font-semibold text-[#525a6e]">
-                      <span>Build Readiness</span>
-                      <span className="text-[#8a5b11]">{readiness}%</span>
+                  <div className="mt-4 space-y-3">
+                    <div>
+                      <div className="mb-1 flex items-center justify-between text-xs font-medium text-[#525a6e]">
+                        <span>Readiness</span>
+                        <span className="gs-num font-bold text-[#8a5b11]">{readiness}%</span>
+                      </div>
+                      <div className="h-2 w-full overflow-hidden rounded-full bg-[#e2d7c2]">
+                        <div
+                          className="h-full rounded-full bg-gradient-to-r from-[#b88635] to-[#dca94a] transition-all"
+                          style={{ width: `${readiness}%` }}
+                        />
+                      </div>
                     </div>
-                    <div className="h-2 w-full overflow-hidden rounded-full border border-[#c9b58c] bg-[#dfd3bc]">
-                      <div
-                        className="h-full rounded-full bg-gradient-to-r from-[#b88635] to-[#e0b254] transition-all"
-                        style={{ width: `${readiness}%` }}
-                      />
+
+                    <div className="flex items-center justify-between gap-2 border-t border-[#dfd3bc] pt-2.5">
+                      <span className="gs-num truncate text-xs text-[#5c6478]">
+                        {char.weapon ? `${char.weapon.name} (Lv.${char.weapon.level})` : 'No weapon'}
+                      </span>
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          onBuildAround(char.id);
+                        }}
+                        className="gs-btn-slate inline-flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1 text-xs transition cursor-pointer"
+                      >
+                        <Users className="h-3.5 w-3.5" />
+                        <span>Party</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      )}
+
+      {/* Compact Scannable List View */}
+      {viewMode === 'list' && (
+        <div className="gs-parchment overflow-hidden rounded-xl">
+          <div className="grid grid-cols-12 items-center border-b border-[#d5c5a3] bg-[#ebe2cf] px-4 py-2 text-[11px] font-bold uppercase tracking-wider text-[#5c6478]">
+            <div className="col-span-5">Companion</div>
+            <div className="col-span-3">Weapon</div>
+            <div className="col-span-2 text-right">Lv / Con</div>
+            <div className="col-span-2 text-right">Ready</div>
+          </div>
+          <div className="divide-y divide-[#e4d9c3]">
+            {filtered.map((char) => {
+              const know = findCharacterKnowledge(char.id);
+              const elStyle = ELEMENT_STYLES[char.element];
+              const readiness = char.investmentScore ?? 0;
+
+              return (
+                <div
+                  key={char.id}
+                  onClick={() => onSelectCharacter(char)}
+                  className="grid cursor-pointer grid-cols-12 items-center gap-2 px-4 py-2.5 transition hover:bg-[#fffaf0]"
+                >
+                  <div className="col-span-5 flex items-center gap-2 min-w-0">
+                    <span className="text-sm shrink-0" aria-hidden="true">
+                      {elStyle.icon}
+                    </span>
+                    <div className="min-w-0">
+                      <div className="truncate text-[13px] font-bold text-[#2c3242]">
+                        {char.name}
+                      </div>
+                      <div className="text-[11px] text-[#5c6478]">
+                        {char.rarity}★ {char.element}
+                        {know ? ` • ${ROLE_LABELS[know.primaryRole]}` : ''}
+                      </div>
                     </div>
                   </div>
 
-                  <div className="flex items-center justify-between gap-2 border-t border-[#c9b58c]/60 pt-2">
-                    <span className="truncate text-[10px] font-medium text-[#5e667a]">
-                      {char.weapon ? `${char.weapon.name} (Lv.${char.weapon.level})` : 'No weapon'}
-                    </span>
+                  <div className="col-span-3 truncate text-xs text-[#4b5367]">
+                    {char.weapon ? `${char.weapon.name}` : '—'}
+                  </div>
+
+                  <div className="gs-num col-span-2 text-right text-xs font-semibold text-[#2c3242]">
+                    Lv.{char.level} • C{char.constellation}
+                  </div>
+
+                  <div className="col-span-2 flex items-center justify-end gap-2">
+                    <span className="gs-num text-xs font-bold text-[#8a5b11]">{readiness}%</span>
                     <button
                       type="button"
                       onClick={(e) => {
                         e.stopPropagation();
                         onBuildAround(char.id);
                       }}
-                      className="gs-btn-slate inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-[10px] transition cursor-pointer"
+                      className="rounded-md border border-[#cdb484] bg-[#fffaf0] p-1 text-[#2c3242] hover:border-[#8a5b11] cursor-pointer"
+                      title={`Build party around ${char.name}`}
                     >
-                      <Users className="h-3 w-3" />
-                      <span>Party</span>
+                      <Users className="h-3.5 w-3.5" />
                     </button>
                   </div>
                 </div>
-              </div>
-            </div>
-          );
-        })}
-      </div>
+              );
+            })}
+          </div>
+        </div>
+      )}
 
       {filtered.length === 0 && (
-        <div className="gs-parchment rounded-xl py-10 text-center text-xs text-[#646c80]">
+        <div className="gs-parchment rounded-xl py-10 text-center text-sm text-[#5c6478]">
           No companions match your Archive filters.
         </div>
       )}
