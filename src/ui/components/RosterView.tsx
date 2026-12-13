@@ -4,6 +4,7 @@ import { findCharacterKnowledge } from '../../data/characters';
 import {
   downloadCharacterKnowledgeFromGitHub,
   downloadRemoteMetaFeed,
+  mergeMetaFeedToKnowledge,
 } from '../../services/knowledgeDownloader';
 import {
   saveDownloadedArchetypes,
@@ -84,7 +85,7 @@ export function RosterView({
     const downloadedMap: Record<
       string,
       Awaited<ReturnType<typeof downloadCharacterKnowledgeFromGitHub>>
-    > = { ...(remoteMeta?.characters ?? {}) };
+    > = remoteMeta ? mergeMetaFeedToKnowledge(remoteMeta) : {};
 
     if (remoteMeta?.archetypes?.length) {
       await saveDownloadedArchetypes(remoteMeta.archetypes);

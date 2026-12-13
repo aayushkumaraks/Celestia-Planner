@@ -1,7 +1,22 @@
-import { describe, expect, it } from 'vitest';
+import fs from 'node:fs';
+import { beforeAll, describe, expect, it } from 'vitest';
+import { registerDynamicArchetypes } from '../src/data/archetypes';
+import { registerDynamicKnowledge } from '../src/data/characters';
 import { generateLevelUpPlan, getTodayDomainSchedule } from '../src/engine/levelUpPlanner';
 import { createDemoPlayerData } from '../src/engine/normalizer';
 import { recommendTeams } from '../src/engine/teamRecommender';
+import {
+  mergeMetaFeedToKnowledge,
+  type RemoteMetaFeed,
+} from '../src/services/knowledgeDownloader';
+
+beforeAll(() => {
+  const meta = JSON.parse(
+    fs.readFileSync('public-data/meta.json', 'utf8'),
+  ) as RemoteMetaFeed;
+  registerDynamicKnowledge(mergeMetaFeedToKnowledge(meta));
+  registerDynamicArchetypes(meta.archetypes);
+});
 
 describe('levelUpPlanner', () => {
   it('generates a prioritized level-up plan for a recommended team', () => {

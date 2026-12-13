@@ -1,7 +1,9 @@
+import { findCharacterKnowledge } from '../data/characters';
 import { normalizeCharacterId } from '../engine/normalizer';
 import type {
   CharacterKnowledge,
   CharacterRole,
+  ConstellationBreakpoint,
   DomainDay,
   ElementType,
   ScalingStat,
@@ -19,8 +21,29 @@ const GENSHIN_DB_BASE =
 export interface RemoteMetaFeed {
   version: number;
   updatedAt: string;
-  characters: Record<string, CharacterKnowledge>;
   archetypes: TeamArchetype[];
+  artifactConfigs?: Record<string, Omit<CharacterKnowledge, 'keyConstellations'> & { keyConstellations?: ConstellationBreakpoint[] }>;
+  constellationConfigs?: Record<string, ConstellationBreakpoint[]>;
+  characters?: Record<string, CharacterKnowledge>;
+}
+
+export function mergeMetaFeedToKnowledge(
+  meta: RemoteMetaFeed,
+): Record<string, CharacterKnowledge> {
+  const result: Record<string, CharacterKnowledge> = {};
+  const sourceMap = meta.artifactConfigs ?? meta.characters ?? {};
+  const constMap = meta.constellationConfigs ?? {};
+
+  for (const [id, entry] of Object.entries(sourceMap)) {
+    result[id] = {
+      ...entry,
+      talentBook: entry.talentBook ?? 'Unknown',
+      talentDomainDays: entry.talentDomainDays ?? 'Daily',
+      bossMaterial: entry.bossMaterial ?? 'World Boss Material',
+      keyConstellations: constMap[id] ?? entry.keyConstellations ?? [],
+    };
+  }
+  return result;
 }
 
 export async function downloadRemoteMetaFeed(): Promise<RemoteMetaFeed | null> {
@@ -245,12 +268,23 @@ export function parseGenshinDbToKnowledge(
   };
 }
 
+export interface GenshinDbConstellationsRaw {
+  name: string;
+  c1?: { name: string; description: string };
+  c2?: { name: string; description: string };
+  c3?: { name: string; description: string };
+  c4?: { name: string; description: string };
+  c5?: { name: string; description: string };
+  c6?: { name: string; description: string };
+}
+
 export async function downloadCharacterKnowledgeFromGitHub(
   characterName: string,
 ): Promise<CharacterKnowledge> {
   const slug = toGenshinDbSlug(characterName);
   const charUrl = `${GENSHIN_DB_BASE}/characters/${slug}.json`;
   const talentUrl = `${GENSHIN_DB_BASE}/talents/${slug}.json`;
+  const constUrl = `${GENSHIN_DB_BASE}/constellations/${slug}.json`;
 
   const charRes = await fetch(charUrl);
   if (!charRes.ok) {
@@ -268,5 +302,54 @@ export async function downloadCharacterKnowledgeFromGitHub(
     // Talents file optional
   }
 
-  return parseGenshinDbToKnowledge(charRaw, talentsRaw);
+  let constRaw: GenshinDbConstellationsRaw | null = null;
+  try {
+    const constRes = await fetch(constUrl);
+    if (constRes.ok) {
+      constRaw = (await constRes.json()) as GenshinDbConstellationsRaw;
+    }
+  } catch {
+    // Constellations file optional
+  }
+
+  const parsed = parseGenshinDbToKnowledge(charRaw, talentsRaw);
+  const existingMeta = findCharacterKnowledge(parsed.id);
+
+  // Merge official genshin-db details (books, boss, C1-C6) with curated meta.json configs if present
+  const dbConstellations: ConstellationBreakpoint[] = [];
+  if (constRaw) {
+    for (const [idx, key] of (['c1', 'c2', 'c4', 'c6'] as const).entries()) {
+      const level = key === 'c1' ? 1 : key === 'c2' ? 2 : key === 'c4' ? 4 : 6;
+      const c = constRaw[key];
+      if (c && idx >= 0) {
+        dbConstellations.push({
+          level,
+          summary: `${c.name}: ${c.description.slice(0, 120)}${c.description.length > 120 ? '…' : ''}`,
+          impact: level === 2 || level === 6 ? 'high' : 'moderate',
+        });
+      }
+    }
+  }
+
+  if (existingMeta) {
+    return {
+      ...existingMeta,
+      talentBook: parsed.talentBook !== 'Unknown' ? parsed.talentBook : existingMeta.talentBook,
+      talentDomainDays:
+        parsed.talentBook !== 'Unknown' ? parsed.talentDomainDays : existingMeta.talentDomainDays,
+      bossMaterial:
+        parsed.bossMaterial !== 'World Boss Material'
+          ? parsed.bossMaterial
+          : existingMeta.bossMaterial,
+      keyConstellations:
+        existingMeta.keyConstellations.length > 0
+          ? existingMeta.keyConstellations
+          : dbConstellations,
+    };
+  }
+
+  return {
+    ...parsed,
+    keyConstellations: dbConstellations,
+  };
 }

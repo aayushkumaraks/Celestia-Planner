@@ -25,7 +25,10 @@ import {
   saveKnowledgeFingerprint,
   shouldAutoRefreshMeta,
 } from '../storage/knowledgeStore';
-import { downloadRemoteMetaFeed } from '../services/knowledgeDownloader';
+import {
+  downloadRemoteMetaFeed,
+  mergeMetaFeedToKnowledge,
+} from '../services/knowledgeDownloader';
 import type { OwnedCharacter, PlayerData } from '../types/player';
 import { CharacterDrawer } from './components/CharacterDrawer';
 import { LegalModal } from './components/LegalModal';
@@ -69,8 +72,9 @@ export function App({ mode }: AppProps) {
       if (needsMetaRefresh) {
         downloadRemoteMetaFeed().then(async (meta) => {
           if (!meta) return;
-          if (meta.characters && Object.keys(meta.characters).length > 0) {
-            await saveDownloadedKnowledge(meta.characters);
+          const mergedChars = mergeMetaFeedToKnowledge(meta);
+          if (Object.keys(mergedChars).length > 0) {
+            await saveDownloadedKnowledge(mergedChars);
           }
           if (meta.archetypes?.length) {
             await saveDownloadedArchetypes(meta.archetypes);
