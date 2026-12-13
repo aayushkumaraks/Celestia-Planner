@@ -6,6 +6,8 @@ import type { PlayerData } from '../types/player';
 const DOWNLOADED_KNOWLEDGE_KEY = 'genshin_helper_downloaded_knowledge';
 const DOWNLOADED_ARCHETYPES_KEY = 'genshin_helper_downloaded_archetypes';
 const KNOWLEDGE_FINGERPRINT_KEY = 'genshin_helper_knowledge_fingerprint';
+const META_LAST_CHECKED_KEY = 'genshin_helper_meta_last_checked';
+const META_REFRESH_TTL_MS = 12 * 60 * 60 * 1000;
 
 function hasChromeStorage(): boolean {
   return typeof chrome !== 'undefined' && Boolean(chrome.storage?.local);
@@ -92,5 +94,27 @@ export async function saveKnowledgeFingerprint(fingerprint: string): Promise<voi
     await chrome.storage.local.set({ [KNOWLEDGE_FINGERPRINT_KEY]: fingerprint });
   } else if (typeof localStorage !== 'undefined') {
     localStorage.setItem(KNOWLEDGE_FINGERPRINT_KEY, fingerprint);
+  }
+}
+
+export async function shouldAutoRefreshMeta(nowMs = Date.now()): Promise<boolean> {
+  let lastStr: string | null = null;
+  if (hasChromeStorage()) {
+    const res = await chrome.storage.local.get(META_LAST_CHECKED_KEY);
+    lastStr = (res[META_LAST_CHECKED_KEY] as string | undefined) ?? null;
+  } else if (typeof localStorage !== 'undefined') {
+    lastStr = localStorage.getItem(META_LAST_CHECKED_KEY);
+  }
+  if (!lastStr) return true;
+  const lastMs = Number(lastStr);
+  return !Number.isFinite(lastMs) || nowMs - lastMs >= META_REFRESH_TTL_MS;
+}
+
+export async function markMetaRefreshed(nowMs = Date.now()): Promise<void> {
+  const val = String(nowMs);
+  if (hasChromeStorage()) {
+    await chrome.storage.local.set({ [META_LAST_CHECKED_KEY]: val });
+  } else if (typeof localStorage !== 'undefined') {
+    localStorage.setItem(META_LAST_CHECKED_KEY, val);
   }
 }

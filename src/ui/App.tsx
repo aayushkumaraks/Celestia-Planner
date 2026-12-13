@@ -19,8 +19,13 @@ import {
   loadDownloadedArchetypes,
   loadDownloadedKnowledge,
   loadKnowledgeFingerprint,
+  markMetaRefreshed,
+  saveDownloadedArchetypes,
+  saveDownloadedKnowledge,
   saveKnowledgeFingerprint,
+  shouldAutoRefreshMeta,
 } from '../storage/knowledgeStore';
+import { downloadRemoteMetaFeed } from '../services/knowledgeDownloader';
 import type { OwnedCharacter, PlayerData } from '../types/player';
 import { CharacterDrawer } from './components/CharacterDrawer';
 import { LegalModal } from './components/LegalModal';
@@ -54,13 +59,27 @@ export function App({ mode }: AppProps) {
       loadDownloadedKnowledge(),
       loadDownloadedArchetypes(),
       loadKnowledgeFingerprint(),
-    ]).then(([downloaded, _archetypes, fp]) => {
-        setHasDownloadedAnyKnowledge(Object.keys(downloaded).length > 0 || fp !== null);
-        setLastKnowledgeFingerprint(fp);
-        setKnowledgeVersion((v) => v + 1);
-        loadPlayerData().then(setPlayerData);
-      },
-    );
+      shouldAutoRefreshMeta(),
+    ]).then(([downloaded, _archetypes, fp, needsMetaRefresh]) => {
+      setHasDownloadedAnyKnowledge(Object.keys(downloaded).length > 0 || fp !== null);
+      setLastKnowledgeFingerprint(fp);
+      setKnowledgeVersion((v) => v + 1);
+      loadPlayerData().then(setPlayerData);
+
+      if (needsMetaRefresh) {
+        downloadRemoteMetaFeed().then(async (meta) => {
+          if (!meta) return;
+          if (meta.characters && Object.keys(meta.characters).length > 0) {
+            await saveDownloadedKnowledge(meta.characters);
+          }
+          if (meta.archetypes?.length) {
+            await saveDownloadedArchetypes(meta.archetypes);
+          }
+          await markMetaRefreshed();
+          setKnowledgeVersion((v) => v + 1);
+        });
+      }
+    });
     loadCompletedSteps().then(setCompletedSteps);
 
     if (typeof chrome !== 'undefined' && chrome.runtime?.onMessage) {
