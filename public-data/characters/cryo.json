@@ -643,6 +643,104 @@
           "file": "teams.json"
         }
       ]
+    },
+    "escoffier": {
+      "id": "escoffier",
+      "name": "Escoffier",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Polearm",
+      "primaryRole": "off_field_dps",
+      "secondaryRoles": [
+        "healer",
+        "buffer"
+      ],
+      "roleSummary": "Premier off-field Cryo Sub-DPS, team-wide healer, and Freeze Cryo/Hydro RES shredder—Best-in-Slot partner for Skirk.",
+      "scalingStats": [
+        "ATK",
+        "ER"
+      ],
+      "erRequirement": [
+        140,
+        170
+      ],
+      "talentPriority": [
+        "skill",
+        "burst",
+        "normal"
+      ],
+      "targetTalents": {
+        "normal": 1,
+        "skill": 9,
+        "burst": 9
+      },
+      "talentBook": "Justice",
+      "talentDomainDays": "Tue/Fri",
+      "bossMaterial": "World Boss Material",
+      "recommendedWeapons": {
+        "fiveStar": [
+          "Symphonist of Scents",
+          "Staff of Homa",
+          "Engulfing Lightning"
+        ],
+        "fourStar": [
+          "Favonius Lance",
+          "Deathmatch",
+          "Tamayuratei no Ohanashi"
+        ],
+        "f2p": [
+          "Favonius Lance",
+          "The Catch"
+        ]
+      },
+      "artifacts": {
+        "sets": [
+          "4pc Golden Troupe",
+          "4pc Noblesse Oblige"
+        ],
+        "sands": [
+          "ATK%",
+          "Energy Recharge%"
+        ],
+        "goblet": [
+          "Cryo DMG Bonus%",
+          "ATK%"
+        ],
+        "circlet": [
+          "CRIT Rate%",
+          "CRIT DMG%"
+        ],
+        "substats": [
+          "Energy Recharge%",
+          "CRIT Rate%",
+          "CRIT DMG%",
+          "ATK%"
+        ]
+      },
+      "synergyTags": [
+        "off_field_cryo",
+        "team_healer",
+        "freeze_core",
+        "res_shred"
+      ],
+      "keyConstellations": [
+        {
+          "level": 1,
+          "summary": "Grants +60% Cryo CRIT DMG to Freeze-focused parties.",
+          "impact": "game_changing"
+        },
+        {
+          "level": 2,
+          "summary": "Adds Flat DMG bonus to Cryo attacks via Cold Dish stacks.",
+          "impact": "high"
+        }
+      ],
+      "bestTeams": [
+        {
+          "id": "skirk_freeze",
+          "file": "teams.json"
+        }
+      ]
     }
   }
 }

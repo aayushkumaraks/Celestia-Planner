@@ -1,4 +1,5 @@
 import { Info, Maximize2, RefreshCw } from 'lucide-react';
+import { getExtApi } from '../../storage/extApi';
 import type { PlayerProfile } from '../../types/player';
 
 interface ProfileHeaderProps {
@@ -17,8 +18,9 @@ export function ProfileHeader({
   onOpenLegal,
 }: ProfileHeaderProps) {
   const openFullDashboard = () => {
-    if (typeof chrome !== 'undefined' && chrome.runtime?.sendMessage) {
-      chrome.runtime.sendMessage({ type: 'OPEN_DASHBOARD' }).catch(() => {});
+    const ext = getExtApi();
+    if (ext?.runtime?.sendMessage) {
+      Promise.resolve(ext.runtime.sendMessage({ type: 'OPEN_DASHBOARD' })).catch(() => {});
     }
   };
 

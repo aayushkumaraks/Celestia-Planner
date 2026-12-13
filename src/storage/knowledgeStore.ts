@@ -1,5 +1,6 @@
 import { registerDynamicArchetypes } from '../data/archetypes';
 import { registerDynamicKnowledge } from '../data/characters';
+import { getExtApi } from './extApi';
 import type { CharacterKnowledge, TeamArchetype } from '../types/knowledge';
 import type { PlayerData } from '../types/player';
 
@@ -9,8 +10,8 @@ const KNOWLEDGE_FINGERPRINT_KEY = 'genshin_helper_knowledge_fingerprint';
 const META_LAST_CHECKED_KEY = 'genshin_helper_meta_last_checked';
 const META_REFRESH_TTL_MS = 12 * 60 * 60 * 1000;
 
-function hasChromeStorage(): boolean {
-  return typeof chrome !== 'undefined' && Boolean(chrome.storage?.local);
+function getStorageLocal() {
+  return getExtApi()?.storage?.local;
 }
 
 /**
@@ -30,8 +31,9 @@ export function computeRosterFingerprint(playerData: PlayerData): string {
 
 export async function loadDownloadedKnowledge(): Promise<Record<string, CharacterKnowledge>> {
   let stored: Record<string, CharacterKnowledge> = {};
-  if (hasChromeStorage()) {
-    const res = await chrome.storage.local.get(DOWNLOADED_KNOWLEDGE_KEY);
+  const storage = getStorageLocal();
+  if (storage) {
+    const res = await storage.get(DOWNLOADED_KNOWLEDGE_KEY);
     stored = (res[DOWNLOADED_KNOWLEDGE_KEY] as Record<string, CharacterKnowledge>) ?? {};
   } else if (typeof localStorage !== 'undefined') {
     const raw = localStorage.getItem(DOWNLOADED_KNOWLEDGE_KEY);
@@ -48,8 +50,9 @@ export async function saveDownloadedKnowledge(
   const merged = { ...existing, ...entries };
   registerDynamicKnowledge(merged);
 
-  if (hasChromeStorage()) {
-    await chrome.storage.local.set({ [DOWNLOADED_KNOWLEDGE_KEY]: merged });
+  const storage = getStorageLocal();
+  if (storage) {
+    await storage.set({ [DOWNLOADED_KNOWLEDGE_KEY]: merged });
   } else if (typeof localStorage !== 'undefined') {
     localStorage.setItem(DOWNLOADED_KNOWLEDGE_KEY, JSON.stringify(merged));
   }
@@ -58,8 +61,9 @@ export async function saveDownloadedKnowledge(
 
 export async function saveDownloadedArchetypes(archetypes: TeamArchetype[]): Promise<void> {
   registerDynamicArchetypes(archetypes);
-  if (hasChromeStorage()) {
-    await chrome.storage.local.set({ [DOWNLOADED_ARCHETYPES_KEY]: archetypes });
+  const storage = getStorageLocal();
+  if (storage) {
+    await storage.set({ [DOWNLOADED_ARCHETYPES_KEY]: archetypes });
   } else if (typeof localStorage !== 'undefined') {
     localStorage.setItem(DOWNLOADED_ARCHETYPES_KEY, JSON.stringify(archetypes));
   }
@@ -67,8 +71,9 @@ export async function saveDownloadedArchetypes(archetypes: TeamArchetype[]): Pro
 
 export async function loadDownloadedArchetypes(): Promise<TeamArchetype[]> {
   let stored: TeamArchetype[] = [];
-  if (hasChromeStorage()) {
-    const res = await chrome.storage.local.get(DOWNLOADED_ARCHETYPES_KEY);
+  const storage = getStorageLocal();
+  if (storage) {
+    const res = await storage.get(DOWNLOADED_ARCHETYPES_KEY);
     stored = (res[DOWNLOADED_ARCHETYPES_KEY] as TeamArchetype[]) ?? [];
   } else if (typeof localStorage !== 'undefined') {
     const raw = localStorage.getItem(DOWNLOADED_ARCHETYPES_KEY);
@@ -79,8 +84,9 @@ export async function loadDownloadedArchetypes(): Promise<TeamArchetype[]> {
 }
 
 export async function loadKnowledgeFingerprint(): Promise<string | null> {
-  if (hasChromeStorage()) {
-    const res = await chrome.storage.local.get(KNOWLEDGE_FINGERPRINT_KEY);
+  const storage = getStorageLocal();
+  if (storage) {
+    const res = await storage.get(KNOWLEDGE_FINGERPRINT_KEY);
     return (res[KNOWLEDGE_FINGERPRINT_KEY] as string | undefined) ?? null;
   }
   if (typeof localStorage !== 'undefined') {
@@ -90,8 +96,9 @@ export async function loadKnowledgeFingerprint(): Promise<string | null> {
 }
 
 export async function saveKnowledgeFingerprint(fingerprint: string): Promise<void> {
-  if (hasChromeStorage()) {
-    await chrome.storage.local.set({ [KNOWLEDGE_FINGERPRINT_KEY]: fingerprint });
+  const storage = getStorageLocal();
+  if (storage) {
+    await storage.set({ [KNOWLEDGE_FINGERPRINT_KEY]: fingerprint });
   } else if (typeof localStorage !== 'undefined') {
     localStorage.setItem(KNOWLEDGE_FINGERPRINT_KEY, fingerprint);
   }
@@ -99,8 +106,9 @@ export async function saveKnowledgeFingerprint(fingerprint: string): Promise<voi
 
 export async function shouldAutoRefreshMeta(nowMs = Date.now()): Promise<boolean> {
   let lastStr: string | null = null;
-  if (hasChromeStorage()) {
-    const res = await chrome.storage.local.get(META_LAST_CHECKED_KEY);
+  const storage = getStorageLocal();
+  if (storage) {
+    const res = await storage.get(META_LAST_CHECKED_KEY);
     lastStr = (res[META_LAST_CHECKED_KEY] as string | undefined) ?? null;
   } else if (typeof localStorage !== 'undefined') {
     lastStr = localStorage.getItem(META_LAST_CHECKED_KEY);
@@ -112,8 +120,9 @@ export async function shouldAutoRefreshMeta(nowMs = Date.now()): Promise<boolean
 
 export async function markMetaRefreshed(nowMs = Date.now()): Promise<void> {
   const val = String(nowMs);
-  if (hasChromeStorage()) {
-    await chrome.storage.local.set({ [META_LAST_CHECKED_KEY]: val });
+  const storage = getStorageLocal();
+  if (storage) {
+    await storage.set({ [META_LAST_CHECKED_KEY]: val });
   } else if (typeof localStorage !== 'undefined') {
     localStorage.setItem(META_LAST_CHECKED_KEY, val);
   }

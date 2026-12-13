@@ -29,6 +29,7 @@ import {
   downloadRemoteMetaFeed,
   mergeMetaFeedToKnowledge,
 } from '../services/knowledgeDownloader';
+import { getExtApi } from '../storage/extApi';
 import type { OwnedCharacter, PlayerData } from '../types/player';
 import { CharacterDrawer } from './components/CharacterDrawer';
 import { LegalModal } from './components/LegalModal';
@@ -86,14 +87,15 @@ export function App({ mode }: AppProps) {
     });
     loadCompletedSteps().then(setCompletedSteps);
 
-    if (typeof chrome !== 'undefined' && chrome.runtime?.onMessage) {
+    const ext = getExtApi();
+    if (ext?.runtime?.onMessage) {
       const listener = (msg: { type?: string; payload?: PlayerData }) => {
         if (msg?.type === 'PLAYER_DATA_UPDATED' && msg.payload) {
           setPlayerData(msg.payload);
         }
       };
-      chrome.runtime.onMessage.addListener(listener);
-      return () => chrome.runtime.onMessage.removeListener(listener);
+      ext.runtime.onMessage.addListener(listener);
+      return () => ext.runtime.onMessage.removeListener(listener);
     }
   }, []);
 

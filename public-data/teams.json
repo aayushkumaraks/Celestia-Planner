@@ -869,7 +869,7 @@
       "name": "Skirk Cryo Freeze",
       "reactionFocus": "Freeze",
       "difficulty": "Intermediate",
-      "description": "High-damage Cryo hypercarry composition pairing Skirk with Hydro application and RES shred.",
+      "description": "High-damage Cryo Freeze hypercarry pairing Skirk with Furina, Escoffier (Cryo RES shred + team heal), and Hydro/Anemo/Geo support.",
       "metaTierScore": 94,
       "slots": [
         {
@@ -922,13 +922,15 @@
           ]
         },
         {
-          "label": "Cryo Sub-DPS / Shielder",
+          "label": "Cryo Sub-DPS / Healer",
           "requiredRoles": [
             "off_field_dps",
+            "healer",
             "shielder",
             "buffer"
           ],
           "preferredIds": [
+            "escoffier",
             "citlali",
             "rosaria",
             "layla",

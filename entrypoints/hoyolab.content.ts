@@ -1,4 +1,5 @@
 import { normalizeHoYoLabData } from '../src/engine/normalizer';
+import { getExtApi } from '../src/storage/extApi';
 import type { HoYoLabBattleChroniclePayload, HoYoLabRawCharacter } from '../src/types/hoyolab';
 
 const POST_SOURCE = 'GENSHIN_HELPER_INTERCEPT';
@@ -128,7 +129,8 @@ function injectSyncButton() {
     btn.textContent = '⟳ Saving roster...';
     btn.disabled = true;
     try {
-      if (typeof chrome === 'undefined' || !chrome.runtime?.id) {
+      const ext = getExtApi();
+      if (!ext?.runtime?.id) {
         btn.textContent = '⟳ Extension reloaded — refresh page';
         return;
       }
@@ -143,13 +145,14 @@ function injectSyncButton() {
         avatars: captured.avatars,
       };
       const normalized = normalizeHoYoLabData(payload);
-      const resp = await chrome.runtime.sendMessage({
+      const resp = (await ext.runtime.sendMessage({
         type: 'SYNC_PLAYER_DATA',
         payload: normalized,
-      });
+      })) as { ok?: boolean; count?: number; error?: string } | undefined;
       if (resp?.ok) {
         btn.textContent = `✓ Synced ${resp.count} characters`;
       } else {
+        console.error('[Celestia Planner] Save failed:', resp?.error);
         btn.textContent = '⚠ Save failed — retry';
       }
     } catch (err) {

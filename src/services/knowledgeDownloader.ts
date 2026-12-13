@@ -205,7 +205,13 @@ function inferRoleFromKit(
   const scalingStats: ScalingStat[] = ['ATK'];
   let talentPriority: TalentKey[] = ['burst', 'skill', 'normal'];
 
-  if (sub.includes('healing') || combined.includes('regenerate hp') || combined.includes('heals')) {
+  if (
+    sub.includes('healing') ||
+    combined.includes('regenerate hp') ||
+    combined.includes('restore hp') ||
+    combined.includes('restores hp') ||
+    combined.includes('heals')
+  ) {
     primaryRole = 'healer';
     scalingStats.splice(0, 1, 'HP', 'ER');
   } else if (combined.includes('shield') && (sub.includes('hp') || sub.includes('def'))) {

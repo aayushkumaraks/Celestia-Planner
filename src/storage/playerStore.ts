@@ -1,16 +1,18 @@
 import { createDemoPlayerData } from '../engine/normalizer';
+import { getExtApi } from './extApi';
 import type { PlayerData } from '../types/player';
 
 const PLAYER_DATA_KEY = 'genshin_helper_player_data';
 const COMPLETED_STEPS_KEY = 'genshin_helper_completed_steps';
 
-function hasChromeStorage(): boolean {
-  return typeof chrome !== 'undefined' && Boolean(chrome.storage?.local);
+function getStorageLocal() {
+  return getExtApi()?.storage?.local;
 }
 
 export async function loadPlayerData(): Promise<PlayerData> {
-  if (hasChromeStorage()) {
-    const res = await chrome.storage.local.get(PLAYER_DATA_KEY);
+  const storage = getStorageLocal();
+  if (storage) {
+    const res = await storage.get(PLAYER_DATA_KEY);
     if (res[PLAYER_DATA_KEY]) {
       return res[PLAYER_DATA_KEY] as PlayerData;
     }
@@ -27,16 +29,18 @@ export async function loadPlayerData(): Promise<PlayerData> {
 }
 
 export async function savePlayerData(data: PlayerData): Promise<void> {
-  if (hasChromeStorage()) {
-    await chrome.storage.local.set({ [PLAYER_DATA_KEY]: data });
+  const storage = getStorageLocal();
+  if (storage) {
+    await storage.set({ [PLAYER_DATA_KEY]: data });
   } else if (typeof localStorage !== 'undefined') {
     localStorage.setItem(PLAYER_DATA_KEY, JSON.stringify(data));
   }
 }
 
 export async function loadCompletedSteps(): Promise<string[]> {
-  if (hasChromeStorage()) {
-    const res = await chrome.storage.local.get(COMPLETED_STEPS_KEY);
+  const storage = getStorageLocal();
+  if (storage) {
+    const res = await storage.get(COMPLETED_STEPS_KEY);
     return (res[COMPLETED_STEPS_KEY] as string[] | undefined) ?? [];
   }
   if (typeof localStorage !== 'undefined') {
@@ -47,16 +51,18 @@ export async function loadCompletedSteps(): Promise<string[]> {
 }
 
 export async function saveCompletedSteps(stepIds: string[]): Promise<void> {
-  if (hasChromeStorage()) {
-    await chrome.storage.local.set({ [COMPLETED_STEPS_KEY]: stepIds });
+  const storage = getStorageLocal();
+  if (storage) {
+    await storage.set({ [COMPLETED_STEPS_KEY]: stepIds });
   } else if (typeof localStorage !== 'undefined') {
     localStorage.setItem(COMPLETED_STEPS_KEY, JSON.stringify(stepIds));
   }
 }
 
 export async function clearAllLocalData(): Promise<void> {
-  if (hasChromeStorage()) {
-    await chrome.storage.local.clear();
+  const storage = getStorageLocal();
+  if (storage) {
+    await storage.clear();
   }
   if (typeof localStorage !== 'undefined') {
     localStorage.removeItem(PLAYER_DATA_KEY);
