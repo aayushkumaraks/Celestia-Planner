@@ -76,5 +76,6 @@ npm run zip
 
 ## Documentation
 
+- [Contributing Guide](CONTRIBUTING.md)
 - [Privacy Policy](PRIVACY_POLICY.md)
 - [Publishing Checklist](PUBLISHING_CHECKLIST.md)
