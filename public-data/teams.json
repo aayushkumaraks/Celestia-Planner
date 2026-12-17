@@ -1043,6 +1043,107 @@
           ]
         }
       ]
+    },
+    {
+      "id": "tsaritsa_stellar_glimmer",
+      "name": "Tsaritsa Stellar Glimmer (7.3)",
+      "reactionFocus": "Stellar Glimmer / Stellar-Conduct (Cryo + Electro)",
+      "difficulty": "Intermediate",
+      "description": "Version 7.3 flagship Cryo Archon team pairing The Tsaritsa with Danica's Storm Anchor, Odette, and an Electro/Hydro flex.",
+      "metaTierScore": 98,
+      "slots": [
+        {
+          "label": "Cryo Archon Carry",
+          "requiredRoles": [
+            "on_field_dps",
+            "buffer"
+          ],
+          "preferredIds": [
+            "tsaritsa"
+          ],
+          "bisCount": 1,
+          "allowedElements": [
+            "Cryo"
+          ],
+          "strictPreferred": true
+        },
+        {
+          "label": "Electro Support / Storm Anchor",
+          "requiredRoles": [
+            "off_field_dps",
+            "shielder",
+            "buffer"
+          ],
+          "preferredIds": [
+            "danica",
+            "valeriy",
+            "ineffa",
+            "fischl",
+            "yae_miko",
+            "kuki_shinobu",
+            "ororon",
+            "beidou",
+            "alyosha"
+          ],
+          "bisCount": 1,
+          "allowedElements": [
+            "Electro"
+          ]
+        },
+        {
+          "label": "Cryo Sub-DPS / Enabler",
+          "requiredRoles": [
+            "off_field_dps",
+            "buffer",
+            "enabler",
+            "healer"
+          ],
+          "preferredIds": [
+            "odette",
+            "escoffier",
+            "shenhe",
+            "rosaria",
+            "citlali",
+            "kaeya",
+            "layla",
+            "charlotte",
+            "diona"
+          ],
+          "bisCount": 1,
+          "allowedElements": [
+            "Cryo"
+          ]
+        },
+        {
+          "label": "Electro / Hydro / Anemo Flex",
+          "requiredRoles": [
+            "off_field_dps",
+            "on_field_dps",
+            "healer",
+            "buffer",
+            "enabler"
+          ],
+          "preferredIds": [
+            "yae_miko",
+            "mitya",
+            "fischl",
+            "vodyanitsa",
+            "kazuha",
+            "xilonen",
+            "sucrose",
+            "jean",
+            "kokomi",
+            "furina"
+          ],
+          "bisCount": 2,
+          "allowedElements": [
+            "Electro",
+            "Hydro",
+            "Anemo",
+            "Geo"
+          ]
+        }
+      ]
     }
   ]
 }

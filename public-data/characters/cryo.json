@@ -1615,6 +1615,10 @@
       "keyConstellations": [],
       "bestTeams": [
         {
+          "id": "tsaritsa_stellar_glimmer",
+          "file": "teams.json"
+        },
+        {
           "id": "stellar_conduct",
           "file": "teams.json"
         }
@@ -1709,13 +1713,13 @@
       "secondaryRoles": [
         "buffer"
       ],
-      "roleSummary": "Cryo Archon who flexes between team-wide Stellar Glimmer support and Cryo Bow hypercarry.",
+      "roleSummary": "Cryo Archon (Version 7.3) who flexes between Love Mode team-wide Stellar Glimmer support and Honor Mode Cryo Bow hypercarry.",
       "scalingStats": [
         "ATK"
       ],
       "erRequirement": [
         120,
-        150
+        145
       ],
       "talentPriority": [
         "skill",
@@ -1748,8 +1752,9 @@
       },
       "artifacts": {
         "sets": [
-          "4pc Starspark",
-          "4pc Disenchantment in Deep Shadow"
+          "4pc Epochal Advent",
+          "4pc Disenchantment in Deep Shadow",
+          "4pc Blizzard Strayer"
         ],
         "sands": [
           "ATK%"
@@ -1772,10 +1777,15 @@
       "synergyTags": [
         "cryo_dps",
         "dmg_buffer",
-        "stellar_conduct"
+        "stellar_conduct",
+        "stellar_glimmer"
       ],
       "keyConstellations": [],
       "bestTeams": [
+        {
+          "id": "tsaritsa_stellar_glimmer",
+          "file": "teams.json"
+        },
         {
           "id": "stellar_conduct",
           "file": "teams.json"

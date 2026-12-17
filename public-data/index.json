@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updatedAt": "2026-12-13",
+  "version": 8,
+  "updatedAt": "2026-12-17",
   "teamFile": "teams.json",
   "elementFiles": {
     "pyro": "characters/pyro.json",
@@ -394,6 +394,7 @@
       "element": "Electro",
       "file": "characters/electro.json",
       "bestTeams": [
+        "tsaritsa_stellar_glimmer",
         "stellar_conduct",
         "lunar_charged"
       ]
@@ -609,6 +610,7 @@
       "element": "Hydro",
       "file": "characters/hydro.json",
       "bestTeams": [
+        "tsaritsa_stellar_glimmer",
         "stellar_conduct",
         "neuvillette_hyper"
       ]
@@ -692,6 +694,7 @@
       "element": "Electro",
       "file": "characters/electro.json",
       "bestTeams": [
+        "tsaritsa_stellar_glimmer",
         "stellar_conduct"
       ]
     },
@@ -760,6 +763,7 @@
       "element": "Cryo",
       "file": "characters/cryo.json",
       "bestTeams": [
+        "tsaritsa_stellar_glimmer",
         "stellar_conduct"
       ]
     },
@@ -774,6 +778,7 @@
       "element": "Cryo",
       "file": "characters/cryo.json",
       "bestTeams": [
+        "tsaritsa_stellar_glimmer",
         "stellar_conduct",
         "skirk_freeze"
       ]

@@ -1573,6 +1573,10 @@
       "keyConstellations": [],
       "bestTeams": [
         {
+          "id": "tsaritsa_stellar_glimmer",
+          "file": "teams.json"
+        },
+        {
           "id": "stellar_conduct",
           "file": "teams.json"
         },

@@ -836,6 +836,10 @@
       "keyConstellations": [],
       "bestTeams": [
         {
+          "id": "tsaritsa_stellar_glimmer",
+          "file": "teams.json"
+        },
+        {
           "id": "stellar_conduct",
           "file": "teams.json"
         },
@@ -1857,14 +1861,14 @@
         "shielder",
         "buffer"
       ],
-      "roleSummary": "Snezhnayan ATK-scaling Electro Claymore sub-DPS and shielder for Stellar-Conduct teams.",
+      "roleSummary": "Version 7.3 ATK-scaling Electro Claymore sub-DPS & support whose Storm Anchor shreds resistance and powers Tsaritsa Stellar Glimmer teams.",
       "scalingStats": [
         "ATK",
         "ER"
       ],
       "erRequirement": [
-        140,
-        170
+        160,
+        200
       ],
       "talentPriority": [
         "skill",
@@ -1882,21 +1886,24 @@
       "recommendedWeapons": {
         "fiveStar": [
           "Torrents of Spring",
+          "The Unforged",
           "Wolf's Gravestone",
           "Beacon of the Reed Sea"
         ],
         "fourStar": [
-          "Favonius Greatsword",
-          "Serpent Spine"
+          "Blazing Lionfang",
+          "Ultimate Overlord's Mega Magic Sword",
+          "Favonius Greatsword"
         ],
         "f2p": [
-          "Favonius Greatsword",
-          "Tidal Shadow"
+          "Blazing Lionfang",
+          "Favonius Greatsword"
         ]
       },
       "artifacts": {
         "sets": [
-          "4pc Heart of the Furnace",
+          "4pc Tenacity of the Millelith",
+          "4pc Empyrean Sojourn",
           "4pc Emblem of Severed Fate"
         ],
         "sands": [
@@ -1904,27 +1911,32 @@
           "Energy Recharge%"
         ],
         "goblet": [
-          "ATK%",
-          "Electro DMG Bonus%"
+          "ATK%"
         ],
         "circlet": [
           "ATK%",
           "CRIT Rate%"
         ],
         "substats": [
+          "Energy Recharge%",
           "ATK%",
+          "Flat ATK",
           "CRIT Rate%",
-          "CRIT DMG%",
-          "Energy Recharge%"
+          "CRIT DMG%"
         ]
       },
       "synergyTags": [
         "off_field_electro",
         "shielder",
-        "stellar_conduct"
+        "stellar_conduct",
+        "stellar_glimmer"
       ],
       "keyConstellations": [],
       "bestTeams": [
+        {
+          "id": "tsaritsa_stellar_glimmer",
+          "file": "teams.json"
+        },
         {
           "id": "stellar_conduct",
           "file": "teams.json"
