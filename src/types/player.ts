@@ -32,6 +32,8 @@ export interface OwnedCharacter {
   talents: Record<TalentKey, number>;
   weapon?: OwnedWeapon;
   artifacts: EquippedArtifact[];
+  /** True when full talent/gear details were synced (character_detail, GOOD, or demo) */
+  detailsSynced?: boolean;
   /** Computed 0-100 readiness score for current AR */
   investmentScore?: number;
 }

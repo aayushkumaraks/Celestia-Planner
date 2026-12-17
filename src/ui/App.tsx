@@ -88,15 +88,42 @@ export function App({ mode }: AppProps) {
     loadCompletedSteps().then(setCompletedSteps);
 
     const ext = getExtApi();
+    const handleMessage = (msg: { type?: string; payload?: PlayerData }) => {
+      if (msg?.type === 'PLAYER_DATA_UPDATED' && msg.payload) {
+        setPlayerData(msg.payload);
+      }
+    };
+    const handleStorageChange = (
+      changes: Record<string, { newValue?: unknown }>,
+      areaName: string,
+    ) => {
+      if (areaName === 'local' && changes.genshin_helper_player_data?.newValue) {
+        setPlayerData(changes.genshin_helper_player_data.newValue as PlayerData);
+      }
+    };
+    const handleVisibilityChange = () => {
+      if (document.visibilityState === 'visible') {
+        loadPlayerData().then(setPlayerData);
+      }
+    };
+
     if (ext?.runtime?.onMessage) {
-      const listener = (msg: { type?: string; payload?: PlayerData }) => {
-        if (msg?.type === 'PLAYER_DATA_UPDATED' && msg.payload) {
-          setPlayerData(msg.payload);
-        }
-      };
-      ext.runtime.onMessage.addListener(listener);
-      return () => ext.runtime.onMessage.removeListener(listener);
+      ext.runtime.onMessage.addListener(handleMessage);
     }
+    if (ext?.storage?.onChanged) {
+      ext.storage.onChanged.addListener(handleStorageChange);
+    }
+    document.addEventListener('visibilitychange', handleVisibilityChange);
+
+    return () => {
+      if (ext?.runtime?.onMessage) {
+        ext.runtime.onMessage.removeListener(handleMessage);
+      }
+      if (ext?.storage?.onChanged) {
+        ext.storage.onChanged.removeListener(handleStorageChange);
+      }
+      document.removeEventListener('visibilitychange', handleVisibilityChange);
+    };
   }, []);
 
   const currentFingerprint = useMemo(
@@ -151,6 +178,11 @@ export function App({ mode }: AppProps) {
     if (!playerData || !activePlanTeam) return null;
     return generateLevelUpPlan(playerData, activePlanTeam);
   }, [playerData, activePlanTeam]);
+
+  const activeSelectedChar = useMemo(() => {
+    if (!selectedChar || !playerData) return selectedChar;
+    return playerData.characters.find((c) => c.id === selectedChar.id) ?? selectedChar;
+  }, [selectedChar, playerData]);
 
   const handleBuildAround = (charId: string) => {
     setFocusCharId(charId);
@@ -273,7 +305,7 @@ export function App({ mode }: AppProps) {
       </main>
 
       <CharacterDrawer
-        character={selectedChar}
+        character={activeSelectedChar}
         inventoryWeapons={playerData.weapons}
         inventoryArtifacts={playerData.artifacts ?? []}
         syncSource={playerData.profile.syncSource}
@@ -286,6 +318,9 @@ export function App({ mode }: AppProps) {
         isOpen={isSyncOpen}
         onClose={() => setIsSyncOpen(false)}
         onDataImported={handleDataImported}
+        syncSource={playerData.profile.syncSource}
+        characterCount={playerData.characters.length}
+        detailedCount={playerData.characters.filter((c) => c.detailsSynced).length}
       />
 
       <LegalModal

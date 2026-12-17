@@ -158,6 +158,7 @@ export function normalizeHoYoLabData(
       talents,
       weapon,
       artifacts,
+      detailsSynced: skills.length > 0,
     };
 
     characters.push({
@@ -264,6 +265,7 @@ export function normalizeGOODData(good: GOODFormat, adventureRank = 55): PlayerD
       },
       weapon,
       artifacts: artifactsByLocation.get(locKey) ?? [],
+      detailsSynced: true,
     };
 
     return {
@@ -545,5 +547,106 @@ export function createDemoPlayerData(): PlayerData {
       hero_s_wit: { id: '104003', name: "Hero's Wit", count: 145, category: 'xp' },
       mora: { id: '202', name: 'Mora', count: 2450000, category: 'mora' },
     },
+  };
+}
+
+export interface MergePlayerDataOptions {
+  detailedCharIds?: Set<string>;
+  partial?: boolean;
+}
+
+function hasExistingCharacterDetails(c: OwnedCharacter): boolean {
+  return (
+    Boolean(c.detailsSynced) ||
+    c.talents.normal > 1 ||
+    c.talents.skill > 1 ||
+    c.talents.burst > 1 ||
+    c.artifacts.length > 0
+  );
+}
+
+/**
+ * Merges an incoming HoYoLAB sync with previously stored PlayerData for the same account,
+ * preserving detailed talents/artifacts for characters that were only captured as summary items.
+ */
+export function mergePlayerData(
+  existing: PlayerData,
+  incoming: PlayerData,
+  options: MergePlayerDataOptions = {},
+): PlayerData {
+  if (existing.profile.syncSource !== 'hoyolab' || incoming.profile.syncSource !== 'hoyolab') {
+    return incoming;
+  }
+
+  const sameUid =
+    existing.profile.uid === 'Unknown' ||
+    incoming.profile.uid === 'Unknown' ||
+    existing.profile.uid === incoming.profile.uid;
+  if (!sameUid) {
+    return incoming;
+  }
+
+  const adventureRank =
+    incoming.profile.adventureRank || existing.profile.adventureRank || 55;
+  const existingById = new Map(existing.characters.map((c) => [c.id, c]));
+  const detailedIds = options.detailedCharIds;
+
+  const mergeOne = (char: OwnedCharacter): OwnedCharacter => {
+    const isFreshDetail = Boolean(char.detailsSynced) || Boolean(detailedIds?.has(char.id));
+    if (isFreshDetail) {
+      return { ...char, detailsSynced: true };
+    }
+
+    const prev = existingById.get(char.id);
+    if (!prev || !hasExistingCharacterDetails(prev)) {
+      return char;
+    }
+
+    const mergedBase: Omit<OwnedCharacter, 'investmentScore'> = {
+      ...char,
+      talents: prev.talents,
+      weapon: char.weapon ?? prev.weapon,
+      artifacts: char.artifacts.length > 0 ? char.artifacts : prev.artifacts,
+      detailsSynced: prev.detailsSynced ?? true,
+    };
+
+    return {
+      ...mergedBase,
+      investmentScore: computeInvestmentScore(mergedBase, adventureRank),
+    };
+  };
+
+  let characters: OwnedCharacter[];
+  if (options.partial) {
+    const byId = new Map(existing.characters.map((c) => [c.id, c]));
+    for (const char of incoming.characters) {
+      byId.set(char.id, mergeOne(char));
+    }
+    characters = Array.from(byId.values());
+  } else {
+    characters = incoming.characters.map(mergeOne);
+  }
+
+  const weapons = characters.flatMap((c) => (c.weapon ? [c.weapon] : []));
+  const artifacts = characters.flatMap((c) => c.artifacts);
+
+  return {
+    profile: {
+      uid: incoming.profile.uid !== 'Unknown' ? incoming.profile.uid : existing.profile.uid,
+      nickname:
+        incoming.profile.nickname !== 'Traveler'
+          ? incoming.profile.nickname
+          : existing.profile.nickname,
+      server:
+        incoming.profile.server !== 'Global' ? incoming.profile.server : existing.profile.server,
+      adventureRank,
+      lastSyncedAt: incoming.profile.lastSyncedAt,
+      syncSource: 'hoyolab',
+    },
+    characters,
+    weapons,
+    artifacts,
+    materials:
+      Object.keys(incoming.materials).length > 0 ? incoming.materials : existing.materials,
   };
 }

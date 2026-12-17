@@ -347,9 +347,16 @@ export function RosterView({
                     </div>
 
                     <div className="flex items-center justify-between gap-2 border-t border-[#dfd3bc] pt-2.5">
-                      <span className="gs-num truncate text-xs text-[#5c6478]">
-                        {char.weapon ? `${char.weapon.name} (Lv.${char.weapon.level})` : 'No weapon'}
-                      </span>
+                      <div className="min-w-0 flex-1">
+                        <div className="gs-num truncate text-xs text-[#5c6478]">
+                          {char.weapon ? `${char.weapon.name} (Lv.${char.weapon.level})` : 'No weapon'}
+                        </div>
+                        <div className="gs-num truncate text-[11px] text-[#7a6b52]">
+                          {char.artifacts.length > 0
+                            ? `${char.artifacts.length}/5 Artifacts`
+                            : 'No artifacts'}
+                        </div>
+                      </div>
                       <button
                         type="button"
                         onClick={(e) => {
