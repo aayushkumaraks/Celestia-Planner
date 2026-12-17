@@ -1,6 +1,6 @@
 {
   "name": "celestia-planner",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Privacy-first browser extension for Genshin Impact roster analysis, team building, and resin-efficient level-up planning.",
   "type": "module",
